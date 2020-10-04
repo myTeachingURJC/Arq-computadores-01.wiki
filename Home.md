@@ -34,6 +34,7 @@ Teoría de **Arquitectura de Computadores** que se imparte en la asignatura **Ar
 
 # Enlaces
 
+* [Guía docente](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Curso-2020-2021/GuiaDocente_ARQUITECTURA%20DE%20SISTEMAS%20AUDIOVISUALES%20II.pdf)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 
