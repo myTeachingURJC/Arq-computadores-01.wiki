@@ -1,8 +1,10 @@
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Portada/portada.png)
 
-# Arquitectura de computadores. Teoría  
+# Información
 
-## Temario
+Teoría de **Arquitectura de Computadores** que se imparte en la asignatura **Arquitectura de Sistemas Audiovisuales II** (ASA-II) en el grado de [Ingeniería de Sistemas Audiovisuales y Multimedia](https://www.urjc.es/estudios/grado/637-ingenieria-en-sistemas-audiovisuales-y-multimedia). 4º curso. 1er cuatrimestre (Q1). 6 créditos
+
+# Temario
 
 1. Abstracciones y Tecnología ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/01_Intro.pdf)) 
 2. Lenguaje ensamblador  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/02_LenguajeEnsamblador.pdf))
@@ -11,10 +13,27 @@
 5. Jerarquía de memorias  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/05_Memoria.pdf))
 6. Entrada/Salida  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/06_Entrada_Salida.pdf))
 
+
+
 ## Bibliografía
 
 1. **Computer organization and design. The hardware/software interface, RISC-V Edition**. David A. Patterson, John L. Hennessy,  Morgan Kaufmann, 2018.  
 
 2. **Guia Practica de RISC-V: El Atlas de una Arquitectura Abierta** [PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Portada/guia-practica-de-risc-v-1.0.5.pdf). David A. Patterson, Andrew Waterman. Descargado de [http://riscvbook.com/spanish/](http://riscvbook.com/spanish/) 
 
+# Autores
+
+* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 
