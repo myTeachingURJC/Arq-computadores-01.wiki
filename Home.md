@@ -1,3 +1,5 @@
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Portada/portada.png)
+
 # Arquitectura de computadores. Teoría  
 
 ## Temario
