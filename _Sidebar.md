@@ -14,6 +14,4 @@
  
 ### SOLUCIONES  
 
-### Sesiones de Laboratorio
-
-[wiki](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki)
+### [Sesiones de Laboratorio](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki)
