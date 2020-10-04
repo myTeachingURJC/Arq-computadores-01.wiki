@@ -1,4 +1,4 @@
-[Página principal](https://github.com/myTeachingURJC/Arq-computadores-01/wiki)
+### [Página principal](https://github.com/myTeachingURJC/Arq-computadores-01/wiki)
 
 ---
 
