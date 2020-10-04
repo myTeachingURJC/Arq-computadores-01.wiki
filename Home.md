@@ -9,4 +9,7 @@
 5. Jerarquía de memorias  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/05_Memoria.pdf))
 6. Entrada/Salida  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/06_Entrada_Salida.pdf))
 
+## Bibliografía
 
+1. **Computer organization and design. The hardware/software interface, RISC-V Edition**. David A. Patterson, John L. Hennessy,  Morgan Kaufmann, 2018.  
+2. “Guia Practica de RISC-V: El Atlas de una Arquitectura Abierta”: se puede descargar gratuitamente en http://riscvbook.com/spanish/ 
