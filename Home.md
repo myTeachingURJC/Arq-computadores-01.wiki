@@ -22,6 +22,8 @@ Teoría de **Arquitectura de Computadores** que se imparte en la asignatura **Ar
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Portada/Hennessy-Patterson-01.jpg)
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Portada/Hennessy-Patterson-02.jpg)
 
+Es el **libro de referencia** en arquitectura de computadores. Será el que se utilicemoso en la asignatura. Todo el contenido está basado en él (diapositivas y esta wiki)
+
 2. **Guia Practica de RISC-V: El Atlas de una Arquitectura Abierta** ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Portada/guia-practica-de-risc-v-1.0.5.pdf)). David A. Patterson, Andrew Waterman. Descargado de [http://riscvbook.com/spanish/](http://riscvbook.com/spanish/) 
 
 # Autores
