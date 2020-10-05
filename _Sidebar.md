@@ -6,7 +6,7 @@
 
 ### Tema 1: Abstracciones y Tecnología 
 
-[S1: Presentación. Introducción](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S01)
+[S1: Introducción a los computadores](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S01)
 
 ### Tema 2:
 
