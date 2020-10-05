@@ -19,7 +19,7 @@ Teoría de **Arquitectura de Computadores** que se imparte en la asignatura **Ar
 
 1. **Computer organization and design. The hardware/software interface, RISC-V Edition**. David A. Patterson, John L. Hennessy,  Morgan Kaufmann, 2018.  
 
-2. **Guia Practica de RISC-V: El Atlas de una Arquitectura Abierta** [PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Portada/guia-practica-de-risc-v-1.0.5.pdf). David A. Patterson, Andrew Waterman. Descargado de [http://riscvbook.com/spanish/](http://riscvbook.com/spanish/) 
+2. **Guia Practica de RISC-V: El Atlas de una Arquitectura Abierta** ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Portada/guia-practica-de-risc-v-1.0.5.pdf)). David A. Patterson, Andrew Waterman. Descargado de [http://riscvbook.com/spanish/](http://riscvbook.com/spanish/) 
 
 # Autores
 
