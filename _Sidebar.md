@@ -8,8 +8,6 @@
 
 [S1: Introducción a los computadores](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S01)
 
-### Tema 2:
-
 ### Ejercicios de examen
  
 ### SOLUCIONES  
