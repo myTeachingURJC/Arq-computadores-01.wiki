@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S01/Portada/portada.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/Portada/Portada.png)
 
 # Soluciones a los ejercicios del Tema 1: Abstracciones y Tecnología
 
