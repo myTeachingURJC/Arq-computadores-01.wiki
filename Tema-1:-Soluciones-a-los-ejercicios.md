@@ -6,13 +6,18 @@
 
 ## Contenido
 
-* 
+* [Sesión 2: Computadores y rendimiento](#sesi%C3%B3n-2-computadores-y-rendimiento)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
 
 ## Sesión 2: Computadores y rendimiento
+
+Soluciones a los ejercicios propuestos en la [sesión 2: Computadores y rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S02)
+
+### Ejercicio 1
+
 
 
 # Autores
