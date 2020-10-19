@@ -19,6 +19,19 @@ Soluciones a los ejercicios propuestos en la [sesión 2: Computadores y rendimie
 
 ### Ejercicio 1
 
+Datos del enunciado:
+
+* Procesador que tiene una frecuencia de reloj de 3 GHz
+* El CPI es de 1.5
+
+Con la ecuación 4 calculamos el tiempo de CPU a partir de los ciclos de reloj que tarda un programa. Si sólo tenemos una instrucción, sabemos por definición de CPI que tardará 1.5 ciclos de reloj. Aplicando la ecuación 4 obtenemos el tiempo que tarda en ejecutarse una instrucción:
+
+Una instrucción del procesador P1 tarda:  CPI * Tclk = CPI / Fclk = 1.5 / (3 * 10e9) = 0.5 * 10e9 segundos/instrucción = 0.5 ps
+
+Calculando su invesa tenemos las instrucciones por segundo (Inst/seg). Lo podemos hacer a partir del dato numérico o inviertiendo la fórmula anterior:
+
+Velocidad (Instrucciones/seg) = Fclk / CPI = 3 Ghz / 1.5 = 2 * 10e9 = 2 billones de instrucciones por segundo
+
 
 
 # Autores
