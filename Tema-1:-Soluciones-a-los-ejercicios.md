@@ -50,7 +50,9 @@ El procesador P3 ejecuta **¡¡1.8 billones de instrucciones por segundo!!**
 
 * **Apartado b)**
 
-
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S02/Ejercicio-03-2.png)
+ 
+El mejor rendimiento es el del procesador P2, que ejecuta **2500 Millones de instrucciones por segundo**, a pesar de tener **la frecuencia de funcionamiento más baja**
 
 # Autores
 
