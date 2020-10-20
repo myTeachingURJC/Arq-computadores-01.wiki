@@ -42,6 +42,16 @@ El procesador P2 ejecuta **¡¡2.5 billones de instrucciones por segundo!!**
 
 * **Apartado a)**
 
+Se calcula igual que en los ejercicios 1 y 2
+
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S02/Ejercicio-03-1.png)
+
+El procesador P3 ejecuta **¡¡1.8 billones de instrucciones por segundo!!**
+
+* **Apartado b)**
+
+
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
