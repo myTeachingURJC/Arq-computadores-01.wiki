@@ -54,6 +54,12 @@ El procesador P3 ejecuta **¡¡1.8 billones de instrucciones por segundo!!**
  
 El mejor rendimiento es el del procesador P2, que ejecuta **2500 Millones de instrucciones por segundo**, a pesar de tener **la frecuencia de funcionamiento más baja**
 
+### Ejercicio 4
+
+* **Apartado a)**
+
+
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
