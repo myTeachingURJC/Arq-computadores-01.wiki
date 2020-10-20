@@ -37,6 +37,10 @@ Se resuelve igual que el ejercicio 1, pero con otros datos
 
 El procesador P2 ejecuta **¡¡2.5 billones de instrucciones por segundo!!**
 
+### Ejercicio 3
+
+* **Apartado a)**
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
