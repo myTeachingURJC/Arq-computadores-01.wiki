@@ -17,14 +17,11 @@ Soluciones a los ejercicios propuestos en la [sesión 2: Computadores y rendimie
 
 ### Ejercicio 1
 
-Datos del enunciado:
+A partir de la **ecuación 4** calculamos el tiempo que tarda en ejecutarse una instrucción: Hay que multiplicar el CPI por el perido de Reloj
 
-* Procesador que tiene una frecuencia de reloj de 3 GHz
-* El CPI es de 1.5
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S02/Ejercicio-01-1.png)
 
-Con la ecuación 4 calculamos el tiempo de CPU a partir de los ciclos de reloj que tarda un programa. Si sólo tenemos una instrucción, sabemos por definición de CPI que tardará 1.5 ciclos de reloj. Aplicando la ecuación 4 obtenemos el tiempo que tarda en ejecutarse una instrucción:
-
-Una instrucción del procesador P1 tarda:  CPI * Tclk = CPI / Fclk = 1.5 / (3 * 10e9) = 0.5 * 10e9 segundos/instrucción = 0.5 ps
+El **rendimiento** es la inversa del tiempo (**Ecuación 1**):
 
 Calculando su invesa tenemos las instrucciones por segundo (Inst/seg). Lo podemos hacer a partir del dato numérico o inviertiendo la fórmula anterior:
 
