@@ -2,8 +2,6 @@
 
 # Soluciones a los ejercicios del Tema 1: Abstracciones y Tecnología
 
-* TODO
-
 ## Contenido
 
 * [Sesión 2: Computadores y rendimiento](#sesi%C3%B3n-2-computadores-y-rendimiento)  
