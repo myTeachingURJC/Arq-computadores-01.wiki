@@ -23,10 +23,9 @@ A partir de la **ecuación 4** calculamos el tiempo que tarda en ejecutarse una 
 
 El **rendimiento** es la inversa del tiempo (**Ecuación 1**):
 
-Calculando su invesa tenemos las instrucciones por segundo (Inst/seg). Lo podemos hacer a partir del dato numérico o inviertiendo la fórmula anterior:
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S02/Ejercicio-01-2.png)
 
-Velocidad (Instrucciones/seg) = Fclk / CPI = 3 Ghz / 1.5 = 2 * 10e9 = 2 billones de instrucciones por segundo
-
+El procesador P1 ejecuta **¡¡2 billones de instrucciones por segundo!!**
 
 
 # Autores
