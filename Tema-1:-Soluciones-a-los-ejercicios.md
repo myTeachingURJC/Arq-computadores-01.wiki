@@ -56,7 +56,9 @@ El mejor rendimiento es el del procesador P2, que ejecuta **2500 Millones de ins
 
 ### Ejercicio 4
 
-* **Apartado a)**
+* **Apartado a)** ¿Cuantos ciclos de reloj ha tardado en ejecutar el programa?
+
+El **número de ciclos** los obtenemos directamente aplicando la **ecuación 4**:
 
 
 
