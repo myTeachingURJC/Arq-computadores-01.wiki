@@ -28,6 +28,14 @@ El **rendimiento** es la inversa del tiempo (**Ecuación 1**):
 El procesador P1 ejecuta **¡¡2 billones de instrucciones por segundo!!**
 
 
+### Ejercicio 2
+
+Se resuelve igual que el ejercicio 1, pero con otros datos
+
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S02/Ejercicio-02-1.png) 
+
+El procesador P2 ejecuta **¡¡2.5 billones de instrucciones por segundo!!**
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
