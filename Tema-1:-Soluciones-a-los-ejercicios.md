@@ -76,6 +76,10 @@ El numero de instrucciones ejecutadas de aproximadamente **18.2 Billones**
 
 ### Ejercicio 5
 
+En la situación original, el tiempo de CPU es de 10. Lo denotaremos por TCPU1.  En la nueva situación, el tiempo de CPU se quiere reducir en un 30%, es decir, que el programa tarde **7 segundos**. Entre una situación y otra cambia la frecuencia del reloj y el CPI. El número de instrucciones es el mismo. Aplicando la **ecuación 6** para calcular el **TCPU2**:
+
+
+
 
 # Autores
 
