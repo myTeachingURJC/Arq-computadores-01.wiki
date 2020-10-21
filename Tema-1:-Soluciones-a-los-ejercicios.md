@@ -67,6 +67,7 @@ En total ha tardado **40 Billones de ciclos**
 
 * **Apartado b)** ¿Cuantas instrucciones ha ejecutado en total?
 
+Aplicando la **ecuación 5**:
 
 
 # Autores
