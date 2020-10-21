@@ -80,6 +80,8 @@ En la situación original, el **tiempo de CPU** es de **10** (TCPU1 = 10). En la
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/Soluciones/S02/Ejercicio-05-1.png)
 
+Tenemos que la nueva frecuencia es de **6.9 GHz**. El nuevo procesador con esa frecuencia tarda 7 segundos en ejecutar el programa
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
