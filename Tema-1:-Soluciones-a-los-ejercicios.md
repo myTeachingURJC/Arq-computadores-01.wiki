@@ -69,6 +69,7 @@ En total ha tardado **40 Billones de ciclos**
 
 Aplicando la **ecuación 5**:
 
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S02/Ejercicio-04-2.png)
 
 # Autores
 
