@@ -61,6 +61,12 @@ El mejor rendimiento es el del procesador P2, que ejecuta **2500 Millones de ins
 
 El **número de ciclos** los obtenemos directamente aplicando la **ecuación 4**:
 
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S02/Ejercicio-04-1.png)
+
+En total ha tardado **40 Billones de ciclos**
+
+* **Apartado b)** ¿Cuantas instrucciones ha ejecutado en total?
+
 
 
 # Autores
