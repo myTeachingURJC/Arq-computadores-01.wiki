@@ -6,7 +6,7 @@ Teoría de **Arquitectura de Computadores** que se imparte en la asignatura **Ar
 
 # Temario
 
-* Tema 1: Abstracciones y Tecnología ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/01_Intro.pdf)) 
+* **Tema 1**: Abstracciones y Tecnología ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/01_Intro.pdf)) 
   * [S1: Introducción a los computadores](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S01)  
   * [S2: Computadores y rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S02)  
 2. Diseño de un repertorio de instrucciones  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/02_LenguajeEnsamblador.pdf))
