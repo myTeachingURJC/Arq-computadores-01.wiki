@@ -9,6 +9,8 @@
 [S1: Introducción a los computadores](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S01)  
 [S2: Computadores y Rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S02)  
 
+### Tema 2: Diseño de un repertorio de instrucciones
+
 ### Ejercicios de examen
  
 ### SOLUCIONES  
