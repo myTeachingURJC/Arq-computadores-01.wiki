@@ -21,7 +21,7 @@ Soluciones a los ejercicios propuestos en la [sesión 2: Computadores y rendimie
 
 ### Ejercicio 1
 
-A partir de la **ecuación 4** calculamos el tiempo que tarda en ejecutarse una instrucción: Hay que multiplicar el CPI por el perido de Reloj
+A partir de la **ecuación 6** calculamos el tiempo que tarda en ejecutarse una instrucción: Hay que multiplicar el CPI por el perido de Reloj
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S02/Ejercicio-01-1.png)
 
