@@ -21,7 +21,9 @@ Soluciones a los ejercicios propuestos en la [sesión 3: ISA. Repertorios CISC y
 
 ### Ejercicio 1
 
-* **Apartado a)**
+* **Apartado a)** ¿Cuantas instrucciones como máximo se pueden tener en esta arquitectura?
+
+En el **formato de la instrucción** observamos que el **campo opcodes** es de **5 bits**. Esto significa que hay un total de 32 posibles valores. Por tanto, este procesador sólo puede tener **32 instrucciones** como máximo
 
 
 ### Ejercicio 2
