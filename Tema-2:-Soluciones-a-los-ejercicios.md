@@ -31,6 +31,31 @@ El bit del campo T nos define el tamaño del operando: pequeño o grande. Es dec
 
 El campo **Dirección del dato** contiene la dirección del operando en memoria. Este campo tiene 10 bits, por lo que sólo puede haber 2 elevado a 10 = 1024 direcciones posibles. Sólo tenemos acceso a 1024 palabras desde las instrucciones. Por tanto, el tamaño máximo de la memoria será de **1024 palabras**
 
+* **Apartado c)** Si en la posición de memoria 921 está almacenada la palabra 30 (de 17 bits), y el código de operación de la instrucción de suma es el 11100 en binario, escribe la instrucción en código máquina que hace la operación: A = A + 30, donde A es el registro acumulador del EDSAC
+
+Lo que se quiere hacer es sumar una variable al acumulador. Llamemos a esta variable var1. La operación a realizar es:  
+
+```
+A = A + var1
+```
+
+Utilizando el formato de las instrucciones del EDSAC, asignamos los valores correspondientes a cada campo:
+
+* Opcode = 11100 (binario)
+* R = 0 (Bit reservador, lo ponemos a 0)
+* Dirección del dato: 921 en decimal = 1110011001 binario (10 bits)
+* Tamaño: 17 bits. Por tanto el bit lo ponemos a cero
+
+| Opcode | R | Direccion  | T |
+|--------|---|------------|---|
+| 11100  | 0 | 1110011001 | 0 |
+
+Por tanto, la instrucción en código máquina es:
+
+```
+11100011100110010
+```
+
 ### Ejercicio 2
 
 
