@@ -25,6 +25,11 @@ Soluciones a los ejercicios propuestos en la [sesión 3: ISA. Repertorios CISC y
 
 En el **formato de la instrucción** observamos que el **campo opcodes** es de **5 bits**. Esto significa que hay un total de 32 posibles valores. Por tanto, este procesador sólo puede tener **32 instrucciones** como máximo
 
+* **Apartado b)** ¿Cual es el tamaño máximo de la memoria del EDSAC (en palabras)? Supón que todos los datos son palabras de 17 bits 
+
+El bit del campo T nos define el tamaño del operando: pequeño o grande. Es decir, que las instrucciones pueden trabajar con palabras de 17 bits ó de 35 bits. Para hacer este apartado nos indican que supongamos que las palabras son de 17 bits solamente
+
+El campo **Dirección del dato** contiene la dirección del operando en memoria. Este campo tiene 10 bits, por lo que sólo puede haber 2 elevado a 10 = 1024 direcciones posibles. Sólo tenemos acceso a 1024 palabras desde las instrucciones. Por tanto, el tamaño máximo de la memoria será de **1024 palabras**
 
 ### Ejercicio 2
 
