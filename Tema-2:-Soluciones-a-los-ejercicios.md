@@ -124,7 +124,17 @@ El programa en código máquina es:
 0x00F78F93
 ```
 
-* **Apartado b)**: 
+* **Apartado b)**: **Desensambla** este programa en código máquina y obtén su equivalente en lenguaje ensamblador. ¿Qué hace el programa?
+
+```
+0x00100193
+0x00218193
+```
+
+Hacemos las operaciones inversas. Primero lo ponemos en binario y luego lo agrupamos en sus campos. Por el **código de operación** vemos que se trata de **instrucciones addi**, así que el formato es el mismo indicado en el enunciado
+
+(Dibujo 1)
+(Dibujo 2)
 
 ### Ejercicio 4
 
