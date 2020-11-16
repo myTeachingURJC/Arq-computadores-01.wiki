@@ -100,7 +100,31 @@ Como las direcciones son de 12 bits se representan exactamente con **3 dígitos 
 
 ### Ejercicio 3
 
+* **Apartado a)**: Obtén el **código máquina** (en hexadecimal) del siguiente programa:
+
+```
+addi x0, x0, 0
+addi x31, x15, 0x0F
+```
+
+Ponemos las instrucciones en el formato de la instrucción, descomponiéndola en sus campos y luego agrupamos los bits de 4 en 4 para obtener su número hexadecimal
+
+Instrucción `addi x0, x0, 0`:
+
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S03/Ej03-1-RISCV.png) 
+
+Instrucción `addi x31, x15, 0x0F`:
+
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S03/Ej03-2-RISCV.png)
+
+El prograna en código máquina es:
+
+```
+0x00000013
+0x00F78F93
+```
+
+* **Apartado b)**: 
 
 ### Ejercicio 4
 
