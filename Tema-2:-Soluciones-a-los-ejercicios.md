@@ -133,8 +133,23 @@ El programa en código máquina es:
 
 Hacemos las operaciones inversas. Primero lo ponemos en binario y luego lo agrupamos en sus campos. Por el **código de operación** vemos que se trata de **instrucciones addi**, así que el formato es el mismo indicado en el enunciado
 
-(Dibujo 1)
-(Dibujo 2)
+La instrucción `0x00100193` la decodificamos así:
+
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S03/Ej03-3-RISCV.png)
+
+La instrucción `0x00218193` se codifica así:
+
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S03/Ej03-4-RISCV.png)
+
+Por tanto, el programa en ensamblador es:
+
+```asm
+addi x3, x0, 1
+addi x3, x3, 2
+```
+
+Este programa calcula la expresión `x3 = 1 + 2`
+
 
 ### Ejercicio 4
 
