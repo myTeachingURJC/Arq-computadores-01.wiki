@@ -100,6 +100,8 @@ Como las direcciones son de 12 bits se representan exactamente con **3 dígitos 
 
 ### Ejercicio 3
 
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S03/Ej03-1-RISCV.png) 
+
 ### Ejercicio 4
 
 ### Ejercicio 5
