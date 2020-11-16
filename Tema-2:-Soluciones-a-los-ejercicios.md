@@ -117,7 +117,7 @@ Instrucción `addi x31, x15, 0x0F`:
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S03/Ej03-2-RISCV.png)
 
-El prograna en código máquina es:
+El programa en código máquina es:
 
 ```
 0x00000013
