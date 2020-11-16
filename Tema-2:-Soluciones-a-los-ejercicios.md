@@ -63,6 +63,15 @@ El campo **Dirección del dato** contiene la dirección del operando en memoria.
 
 Como curiosidad, en la **actualidad**, la **unidad mínima** de almacenamiento es de **1 byte**, por eso cada **dirección de memoria** se refiere un byte. Un dato de 16 bits ocupa **2 posiciones de memoria**. No es así en el computador del Apollo, ya que la unidad mínima de intercambio son de 16 bits
 
+* **Apartado c)** [...] Escribe las **instrucciones en ensamblador** del AGCC para calcular **A = var1 + var2**
+
+La instrución **AD** hace la operación **A = A + var**. Sabemos que inicialmente A=0, por lo tanto la instrucción `AD var1` lee el valor de la primera variable y lo guarda en el acumulador. Con la instruccion `AD var2` se le suma `var2` al resultado anterior, obteniéndose la suma pedida. Por tanto, el programa es el siguiente:
+
+```
+AD var1
+AD var2
+```
+
 ### Ejercicio 3
 
 ### Ejercicio 4
