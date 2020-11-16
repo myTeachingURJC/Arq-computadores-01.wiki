@@ -38,13 +38,13 @@ Utilizando el formato de las instrucciones del EDSAC, asignamos los valores corr
 * Opcode = 11100 (binario)
 * R = 0 (Bit reservador, lo ponemos a 0)
 * Dirección del dato: 921 en decimal = 1110011001 binario (10 bits)
-* Tamaño: 17 bits. Por tanto el bit lo ponemos a cero
+* Tamaño: 17 bits. Por tanto el bit T lo ponemos a cero
 
 | Opcode | R | Direccion  | T |
 |--------|---|------------|---|
 | 11100  | 0 | 1110011001 | 0 |
 
-Por tanto, la instrucción en código máquina es:
+Por tanto, la instrucción en **código máquina** es:
 
 ```
 11100011100110010
