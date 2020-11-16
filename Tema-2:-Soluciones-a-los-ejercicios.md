@@ -52,6 +52,10 @@ Por tanto, la instrucción en **código máquina** es:
 
 ### Ejercicio 2
 
+* **Apartado a)** ¿Cuantas instrucciones como máximo se pueden tener en esta arquitectura?
+
+En el **formato de la instrucción** observamos que el **campo opcodes** es de **3 bits**. Esto significa que hay un total de 2 elevado a 3 posibles valores. Por tanto, este procesador sólo puede tener **8 instrucciones** como máximo. ¡Con un computador de sólo 8 tipos de instrucciones llegamos a la luna! Bueno, en realidad, 8 son las instrucciones implementadas por hardware, sin embargo se crearon más implementadas por software
+
 
 ### Ejercicio 3
 
