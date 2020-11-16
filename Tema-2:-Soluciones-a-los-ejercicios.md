@@ -57,6 +57,12 @@ Por tanto, la instrucción en **código máquina** es:
 En el **formato de la instrucción** observamos que el **campo opcodes** es de **3 bits**. Esto significa que hay un total de 2 elevado a 3 posibles valores. Por tanto, este procesador sólo puede tener **8 instrucciones** como máximo. ¡Con un computador de sólo 8 tipos de instrucciones llegamos a la luna! Bueno, en realidad, 8 son las instrucciones implementadas por hardware, sin embargo se crearon más implementadas por software
 
 
+* **Apartado b)** ¿Cual es el tamaño máximo de la memoria del AGC (en unidades de 16 bits)? 
+
+El campo **Dirección del dato** contiene la dirección del operando en memoria. Este campo tiene 12 bits, por lo que sólo puede haber 2 elevado a 12 = 4096 direcciones posibles. Sólo tenemos acceso a 4096 posiciones de 16 bits desde las instrucciones. Por tanto, el tamaño máximo de la memoria será de **4096 palabras**
+
+Como curiosidad, en la **actualidad**, la **unidad mínima** de almacenamiento es de **1 byte**, por eso cada **dirección de memoria** se refiere un byte. Un dato de 16 bits ocupa **2 posiciones de memoria**. No es así en el computador del Apollo, ya que la unidad mínima de intercambio son de 16 bits
+
 ### Ejercicio 3
 
 ### Ejercicio 4
