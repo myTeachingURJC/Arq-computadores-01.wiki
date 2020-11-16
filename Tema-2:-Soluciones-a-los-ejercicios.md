@@ -72,6 +72,32 @@ AD var1
 AD var2
 ```
 
+* **Apartado d)** [...] escribe en **código máquina** (en hexadecimal) el programa del apartado c (var1 = 0x080, var2=0x1F0)
+
+Siguiendo el formato descrito, colocamos los dos campos de las instrucciones, en binario
+
+| Opcode (3 bits) | Dir del Dato (12bits) |
+|-----------------|-----------------------|
+| 011             | 000010000000 (0x080)  |
+| 011             | 000111110000 (0x1F0)  |
+
+Así, el programa en código máquina (en binario) sería:
+
+```
+011000010000000
+011000111110000
+```
+
+Ahora lo pasamos a hexadecimal (el enunciado nos lo piden en hexadecimal):
+
+```
+0x3080
+0x31F0
+```
+
+Como las direcciones son de 12 bits se representan exactamente con **3 dígitos hexadecimales**. Así, el código máquina del Apolo es **muy fácil de leer**: El **primer dígito** en hexadecimal sólo vale 0 - 7 e indica la **instruccion** (3 para AD). Los siguientes **3 dígitos** son las **dirección** de acceso a memoria
+
+
 ### Ejercicio 3
 
 ### Ejercicio 4
