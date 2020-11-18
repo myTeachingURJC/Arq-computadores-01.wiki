@@ -176,6 +176,26 @@ store x5, f
 
 El programa tiene 8 instrucciones en total
 
+**Apartado b)** Calcula el tráfico total (en bytes) entre el procesador y la memoria cuando se ejecuta este programa
+
+Las instrucciones de `load` y `store` ocupan **5 bytes** (40 bits) y al ejecutarse realizan la lectura/escritura de un dato de **4 bytes** (32 bits)
+
+Las instrucciones `add` y `sub` ocupan **2 bytes** (16 bits) y al ejecurse no acceden a memoria por lo que no generan tráfico de datos
+
+En esta tabla se resumen el **tráfico total** de bytes con la memoria, dividido en el tráfico debido a la lectura de las **instrucciones** más el tráfico debido a los **datos**
+
+| Instruccion | Trafico Instruciones (bytes) | Trafico datos (Bytes) | Total (bytes) |
+|-----------------|--------------------------|-----------------------|---------------|
+| load x1, a      | 5                        | 4                     |   9           |
+| load x2, b      | 5                        | 4                     |   9           |
+| load x3, c      | 5                        | 4                     |   9           |
+| load x4, d      | 5                        | 4                     |   9           |
+| add x5, x1, x2  | 2                        | 0                     |   2           |
+| sub x5, x5, x3  | 2                        | 0                     |   2           |
+| add x5, x5, x4  | 2                        | 0                     |   2           |
+| store x5, f     | 5                        | 4                     |   9           |
+| **Total**       | **31**                   | **20**                | **51**        |
+
 
 ### Ejercicio 5
 
