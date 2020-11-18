@@ -199,6 +199,29 @@ En esta tabla se resumen el **tráfico total** de bytes con la memoria, dividido
 
 ### Ejercicio 5
 
+* **Apartado a)** Escribe el programa en ensamblador del computador B que realiza esta operación
+
+Este computador tiene una arquitectura registro - memoria, por lo que las instrucciones de suma y resta tienen un operando en un registro y el otro en la memoria. Teniendo en cuanta que inicialmente los registros está inicializados a 0, este programa realiza la operación pedida:
+
+```asm
+#-- Realizar las operaciones
+add x1, a  #-- x1 = 0 + a
+add x1, b  #-- x1 = (a + b)
+sub x1, c  #-- x1 = (a + b) - c
+add x1, d  #-- x1 = (a + b) - c + d
+
+#-- Almacenar el resultado en memoria
+store x1, f
+```
+
+En total hay 5 instrucciones
+
+* **Apartado b**: Calcula el tráfico total (en bytes) entre el procesador y la memoria cuando se ejecuta este programa
+
+Todas las instrucciones ocupan 5 bytes (40 bits), y todas realizan acceso a memoria, por lo que su tráfico de datos es de 4 bytes
+
+El tráfico total debido a la lectura de las **instrucciones** es de 5 * 5 = **25 bytes**. El trafíco debido a los **datos** es de 5 * 4 = **20 bytes**. El tráfico total es de 25 + 20 = **45 bytes**
+
 
 # Autores
 
