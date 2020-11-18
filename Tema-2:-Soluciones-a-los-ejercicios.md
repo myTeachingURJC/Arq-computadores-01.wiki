@@ -153,6 +153,30 @@ Este programa calcula la expresión `x3 = 1 + 2`
 
 ### Ejercicio 4
 
+* **Apartado a)** Escribe el programa en ensamblador del computador A que realiza esta operación 
+
+ Como el computador A tiene una **arquitectura Registro-Registro+*, lo primero es **cargar** en los registros las variables. Luego se realizan las operaciones y finalmente se **almacena** el resultado en la **variable f**, en la memoria principal. Los registros los denominamos `x0 - x15` y como son de **propósito general**, podemos usar los que queramos para el almacenamiento de los cálculos intermedios
+
+
+```asm
+# -- Llevar las variables en memoria a registros
+load x1, a
+load x2, b
+load x3, c
+load x4, d
+
+# -- Realizar las operaciones intermedias
+add x5, x1, x2  #-- x5 = (a + b)
+sub x5, x5, x3  #-- x5 = (a + b) - c
+add x5, x5, x4  #-- x5 = (a + b) - c + d
+
+# -- Almacenar el resultado en f
+store x5, f
+```
+
+El programa tiene 8 instrucciones en total
+
+
 ### Ejercicio 5
 
 
