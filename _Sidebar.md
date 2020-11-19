@@ -19,6 +19,6 @@
 ### SOLUCIONES  
 
 [Tema 1: Sesiones S1 y S2](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-1:-Soluciones-a-los-ejercicios)  
-[Tema 2](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-2:-Soluciones-a-los-ejercicios)  
+[Tema 2: Sesiones S3 y S4](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-2:-Soluciones-a-los-ejercicios)  
 
 ### [Sesiones de Laboratorio](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki)
