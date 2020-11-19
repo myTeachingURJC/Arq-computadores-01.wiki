@@ -11,7 +11,8 @@
 
 ### Tema 2: Diseño de un repertorio de instrucciones
 
-[S3: ISA. Repertorios CISC y RISC](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S03)
+[S3: ISA. Repertorios CISC y RISC](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S03)  
+[S4: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04)  
 
 ### Ejercicios de examen
  
