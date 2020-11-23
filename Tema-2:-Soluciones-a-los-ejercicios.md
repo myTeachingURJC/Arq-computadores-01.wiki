@@ -295,6 +295,10 @@ Para poder ejecutarse cada una de las instrucciones será necesario primero un a
 
 ### Ejercicio 4
 
+* **Apartado a)**
+
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S04/Ej04-1.png)
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
