@@ -264,6 +264,19 @@ Las dobles palabras ocupan **8 bytes**. Con esta intrucción se leen los 8 bytes
 
 **x1 = 0xDEFEBACA001D2C3B**
 
+### Ejercicio 2
+
+* a) Como los bytes son unidades atómicas, el ordenamiento no les afecta por lo que: **x1 = 0x1D**
+* b) **x1 = 0xCA**
+* c) Se construye a partir de los 2 bytes situados en 0x10010003 y 0x10010004. El primero es el de mayor peso y el segundo el de menor:
+  **x1 = 0x1D00**
+* d) **x1 = 0xCABA**
+* e) Se construye a partir de los 4 bytes situados en las direcciones 0x10010002, 0x10010003, 0x10010004 y 0x10010005  
+**x1=0x2C1D00CA**  
+* f) **x1 = 0xCABAFEDE**  
+* g) Se construye a partir de los 8 bytes situados desde la dirección 0x10010001 en adelante  
+  **x1 = 0x3B2C1D00CABAFEDE**
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
