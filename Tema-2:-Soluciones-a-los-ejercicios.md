@@ -10,6 +10,7 @@
   * [Ejercicio 3](#ejercicio-3)  
   * [Ejercicio 4](#ejercicio-4)  
   * [Ejercicio 5](#ejercicio-5)  
+* [Sesión 4: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -221,6 +222,12 @@ En total hay 5 instrucciones
 Todas las instrucciones ocupan 5 bytes (40 bits), y todas realizan acceso a memoria, por lo que su tráfico de datos es de 4 bytes
 
 El tráfico total debido a la lectura de las **instrucciones** es de 5 * 5 = **25 bytes**. El trafíco debido a los **datos** es de 5 * 4 = **20 bytes**. El tráfico total es de 25 + 20 = **45 bytes**
+
+## Sesión 4: Modos de direccionamiento. Tipos de instrucciones
+
+Soluciones a los ejercicios propuestos en la [sesión 4: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04)
+
+### Ejercicio 1
 
 
 # Autores
