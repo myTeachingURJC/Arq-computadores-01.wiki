@@ -230,6 +230,39 @@ Soluciones a los ejercicios propuestos en la [sesión 4: Modos de direccionamien
 
 ### Ejercicio 1
 
+* a) load_byte x1, 0x10010003  
+
+Los bytes se leen tal cual. Al ser las unidades mínimas de almacenamiento tienen que estar ordenadas de ninguna forma. Así que el valor de x1 es de **0x1D**
+
+* b) load_byte x1, 0x10010005  
+
+**x1 = 0xCA**
+
+* c) load_half x1, 0x10010003  
+
+Cuando se cargan datos mayores que un bytes, siempre se especifica la dirección del primer byte del dato. En las direcciones consecutivas se almacenan el resto de bytes. En este caso, queremos leer una media palabra (16-bits, 2 bytes) situada a partir de la dirección 0x10010003. Los bytes de esta media palabrá están almacenados por tanto en las direcciones 0x10010003 y 0x10010004. Pero... ¿En qué orden? En este computador nos dicen que la ordenación es *little endian* por lo que **primero** está el **byte de menos peso**, y luego el de **mayor**
+
+**x1 = 0x001D**
+
+* d) load_half x1, 0x10010005  
+
+**x1 = 0xBACA**
+
+* e) load_word x1, 0x10010002
+
+Las palabras ocupan **4 bytes**. Con la instrucción dada se leen 4 bytes, de las posiciones de memoria 0x10010002, 0x10010003, 0x10010004 y 0x10010005. ¿En qué orden? Igual que antes. Este computador tiene ordenación **little endian** por lo el primer byte es el de menor peso y el último el de mayor
+
+**x1 = 0xCA001D2C**
+
+* f) load_word x1, 0x10010005
+
+**x1 = 0xDEFEBACA**
+
+* g) load_dword x1, 0x10010001
+
+Las dobles palabras ocupan **8 bytes**. Con esta intrucción se leen los 8 bytes a partir de la dirección 0x10010001. Sabemos que el priimer byte (el de la dirección 0x10010001 será el de menor peso)
+
+**x1 = 0xDEFEBACA001D2C3B**
 
 # Autores
 
