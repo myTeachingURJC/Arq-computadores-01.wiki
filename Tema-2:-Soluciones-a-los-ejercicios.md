@@ -11,6 +11,7 @@
   * [Ejercicio 4](#ejercicio-4)  
   * [Ejercicio 5](#ejercicio-5)  
 * [Sesión 4: Modos de direccionamiento. Tipos de instrucciones](#sesi%C3%B3n-4-modos-de-direccionamiento-tipos-de-instrucciones)
+  * [Ejercicio 1](#ejercicio-1-1)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
