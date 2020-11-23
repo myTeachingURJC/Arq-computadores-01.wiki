@@ -232,7 +232,7 @@ Soluciones a los ejercicios propuestos en la [sesión 4: Modos de direccionamien
 
 * a) load_byte x1, 0x10010003  
 
-Los bytes se leen tal cual. Al ser las unidades mínimas de almacenamiento tienen que estar ordenadas de ninguna forma. Así que el valor de x1 es de **0x1D**
+Los bytes se leen tal cual. Al ser las unidades mínimas de almacenamiento son atómicas y NO se aplica el concepto de ordenación. Así que el valor de x1 es de **0x1D**
 
 * b) load_byte x1, 0x10010005  
 
