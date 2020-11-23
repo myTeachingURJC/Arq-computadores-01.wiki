@@ -296,9 +296,28 @@ Para poder ejecutarse cada una de las instrucciones será necesario primero un a
 
 ### Ejercicio 4
 
-* **Apartado a)**
+* **Apartado a)** Los valores que se han almacenado en cada posición de memoria (Rellena el dibujo)
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S04/Ej04-1.png)
+
+* **Apartado b)** ¿Cuantos accesos de escritura a memoria se han realizado en total?
+
+Nos piden accesos de escritura, por tanto la lectura de las instrucciones está descartada. El número de accesos en escritura depende del dato utilizado y si es una dirección alineada o no (para ese dato). Si es alineada, cada instrucción provoca 1 acceso de escritura, mientras que si no es alineada se realizan 2 accesos de escritura
+
+En esta tabla se resume toda la información:
+
+|  Instrucción          |  Dir alineada |  Accesos escritura |
+|-----------------------|---------------|--------------------|
+| store_byte x1, 0xBA05 | si            | 1                  |
+| store_byte x1, 0xBA1F | si            | 1                  |
+| store_byte x2, 0xBA10 | si            | 1                  |
+| store_half x3, 0xBA07 | no            | 2                  |
+| store_half x4, 0xBA0A | si            | 1                  |
+| store_half x5, 0xBA1D | no            | 2                  |
+| store_word x6, 0xBA01 | no            | 2                  |
+| store_word x7, 0xBA0F | no            | 2                  |
+| store_word x8, 0xBA18 | si            | 1                  |
+| **Total**             |               | 13 accesos         |
 
 # Autores
 
