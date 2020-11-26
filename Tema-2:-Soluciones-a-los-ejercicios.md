@@ -349,7 +349,27 @@ sd t0, 96(s0)    #-- A[12] = h + A[8]
 
 ### Ejercicio 6
 
-a) Los elementos del array son dobles palabras   
+El código será muy parecido en todos los casos: las acciones a realizar son las mimas, pero cambian los valores a multiplicar los índices de los arrays para acceder a los elementos. Hay que **multiplicar** por el **tamaño en bytes de cada tipo de dato**. En el caso de **dobles palabras** se multiplica por **8**, para las **palabras** por **4**, para las **medias palabras** por **2** y se multiplica por **1** para los bytes
+
+* **Apartado a)** Los elementos del array son dobles palabras   
+
+```
+#-- Datos enunciado: 
+# -- s1 = i
+#-- s2 = h
+#-- s3 = A
+
+li t0, 8
+mul t1, s1, t0  #-- t1 = i * 8
+
+add s4, s3, t1  #-- s4 = A + i * 8
+ld t2, 0(s4)    #-- t2 = A[i*8]
+add t3, s2, t2  #-- t3 = h + A[i*8]
+sd t3, 96(s3)   #-- A[12] = h + A[i*8]
+```
+
+
+
 b) Los elementos del array son palabras  
 c) Los elementos del array son medias palabras  
 d) Los elementos del array son bytes  
