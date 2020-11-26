@@ -409,6 +409,21 @@ sh t3, 24(s3)   #-- A[12] = h + A[i*2]
 
 * **Apartado d)** Los elementos del array son bytes
 
+No se multiplica (se usa el indice directamente). Usamos las instrucciones lb (load-byte) y sb (store-byte)
+
+```asm
+#-- Datos enunciado: 
+# -- s1 = i
+#-- s2 = h
+#-- s3 = A
+
+li t0, 2
+mv t1, s1,      #-- t1 = i
+add s4, s3, t1  #-- s4 = A + i * 2
+lb t2, 0(s4)    #-- t2 = A[i*2]
+add t3, s2, t2  #-- t3 = h + A[i*2]
+sb t3, 12(s3)   #-- A[12] = h + A[i*2]
+```
 
 ### Ejercicio 7
 
