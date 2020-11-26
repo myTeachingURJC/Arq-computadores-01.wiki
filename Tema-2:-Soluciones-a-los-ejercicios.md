@@ -380,9 +380,9 @@ sd t3, 96(s3)   #-- A[12] = h + A[i*8]
 li t0, 4
 mul t1, s1, t0  #-- t1 = i * 4
 add s4, s3, t1  #-- s4 = A + i * 4
-ld t2, 0(s4)    #-- t2 = A[i*4]
+lw t2, 0(s4)    #-- t2 = A[i*4]
 add t3, s2, t2  #-- t3 = h + A[i*4]
-sd t3, 48(s3)   #-- A[12] = h + A[i*4]
+sw t3, 48(s3)   #-- A[12] = h + A[i*4]
 ```
 
 
