@@ -354,6 +354,8 @@ El código será muy parecido en todos los casos: las acciones a realizar son la
 
 * **Apartado a)** Los elementos del array son dobles palabras   
 
+Multiplicamos por 8. Usamos las instrucciones ld (load-double) y sd (store-double)
+
 ```asm
 #-- Datos enunciado: 
 # -- s1 = i
@@ -371,6 +373,8 @@ sd t3, 96(s3)   #-- A[12] = h + A[i*8]
 
 * **Apartado b)** Los elementos del array son palabras 
 
+Multiplicamos por 4. Usamos las instrucciones lw (load-word) y sw (store-word)
+
 ```asm
 #-- Datos enunciado: 
 # -- s1 = i
@@ -385,8 +389,24 @@ add t3, s2, t2  #-- t3 = h + A[i*4]
 sw t3, 48(s3)   #-- A[12] = h + A[i*4]
 ```
 
-
 * **Apartado c)** Los elementos del array son medias palabras
+
+Multiplicamos por 2. Usamos las instrucciones lh (load-half) y sh (store-half)
+
+```asm
+#-- Datos enunciado: 
+# -- s1 = i
+#-- s2 = h
+#-- s3 = A
+
+li t0, 4
+mul t1, s1, t0  #-- t1 = i * 4
+add s4, s3, t1  #-- s4 = A + i * 4
+lw t2, 0(s4)    #-- t2 = A[i*4]
+add t3, s2, t2  #-- t3 = h + A[i*4]
+sw t3, 48(s3)   #-- A[12] = h + A[i*4]
+```
+
 * **Apartado d)** Los elementos del array son bytes
 
 
@@ -395,6 +415,8 @@ sw t3, 48(s3)   #-- A[12] = h + A[i*4]
 El código será muy parecido en todos los casos: las acciones a realizar son las mismas, pero cambian los valores a multiplicar los índices de los arrays para acceder a los elementos. Hay que **multiplicar** por el **tamaño en bytes de cada tipo de dato**. En el caso de **dobles palabras** se multiplica por **8**, para las **palabras** por **4**, para las **medias palabras** por **2** y se multiplica por **1** para los bytes
 
 * **Apartado a)** Los elementos del array son dobles palabras   
+
+Multiplicamos por 8. Usamos las instrucciones ld (load-double) y sd (store-double)
 
 ```asm
 #-- Datos enunciado:
