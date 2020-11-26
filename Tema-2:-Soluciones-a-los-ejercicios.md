@@ -399,12 +399,12 @@ Multiplicamos por 2. Usamos las instrucciones lh (load-half) y sh (store-half)
 #-- s2 = h
 #-- s3 = A
 
-li t0, 4
-mul t1, s1, t0  #-- t1 = i * 4
-add s4, s3, t1  #-- s4 = A + i * 4
-lw t2, 0(s4)    #-- t2 = A[i*4]
-add t3, s2, t2  #-- t3 = h + A[i*4]
-sw t3, 48(s3)   #-- A[12] = h + A[i*4]
+li t0, 2
+mul t1, s1, t0  #-- t1 = i * 2
+add s4, s3, t1  #-- s4 = A + i * 2
+lh t2, 0(s4)    #-- t2 = A[i*2]
+add t3, s2, t2  #-- t3 = h + A[i*2]
+sh t3, 24(s3)   #-- A[12] = h + A[i*2]
 ```
 
 * **Apartado d)** Los elementos del array son bytes
