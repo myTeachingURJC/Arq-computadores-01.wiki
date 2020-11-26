@@ -419,10 +419,10 @@ No se multiplica (se usa el indice directamente). Usamos las instrucciones lb (l
 
 li t0, 2
 mv t1, s1,      #-- t1 = i
-add s4, s3, t1  #-- s4 = A + i * 2
-lb t2, 0(s4)    #-- t2 = A[i*2]
-add t3, s2, t2  #-- t3 = h + A[i*2]
-sb t3, 12(s3)   #-- A[12] = h + A[i*2]
+add s4, s3, t1  #-- s4 = A + i
+lb t2, 0(s4)    #-- t2 = A[i]
+add t3, s2, t2  #-- t3 = h + A[i]
+sb t3, 12(s3)   #-- A[12] = h + A[i]
 ```
 
 ### Ejercicio 7
@@ -446,10 +446,37 @@ ld t2, 0(s5)    #-- t2 = A[i*8]
 sub t3, s2, t2  #-- t3 = h - A[i*8]
 sd t3, 96(s4)   #-- B[12] = h - A[i*8]
 ```
+* **Apartado b)** Los elementos del array son palabras 
+
+Multiplicamos por 4. Usamos las instrucciones lw (load-word) y sw (store-word)
+
+```asm
+#-- Datos enunciado:
+#-- s1 = i
+#-- s2 = h
+#-- s3 = A
+#-- s4 = B
+li t0, 4
+mul t1, s1, t0  #-- t1 = i * 4
+add s5, s3, t1  #-- s5 = A + i * 4
+lw t2, 0(s5)    #-- t2 = A[i*4]
+sub t3, s2, t2  #-- t3 = h - A[i*4]
+sw t3, 48(s4)   #-- B[12] = h - A[i*4]
+```
+
+* **Apartado c)** Los elementos del array son medias palabras
+
+Multiplicamos por 2. Usamos las instrucciones lh (load-half) y sh (store-half)
+
+```asm
+#-- Datos enunciado:
+#-- s1 = i
+#-- s2 = h
+#-- s3 = A
+#-- s4 = B
 
 
-b) Los elementos del array son palabras  
-c) Los elementos del array son medias palabras  
+
 d) Los elementos del array son bytes 
 
 # Autores
