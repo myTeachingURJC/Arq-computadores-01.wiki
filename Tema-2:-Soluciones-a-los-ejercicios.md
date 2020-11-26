@@ -342,7 +342,7 @@ addi t0, s1, t1  #-- t0 = h + A[8]
 
 Para almacenar `h + A[8]` en la posición 12 del array hay que obtener su dirección: A + 12 * 8 = A + 96.  En el apartado anterir ya tenemos en el registro t0 el resultado `h + A[8]`, así que simplemente habrá que guardar t0 en la dirección A + 96 usando la instrucción store-double-word (sd). El programa completo es:
 
-```
+```asm
 ld t1, 64(s0)    #-- t1 = A[8]
 addi t0, s1, t1  #-- t0 = h + A[8]
 sd t0, 96(s0)    #-- A[12] = h + A[8]
@@ -354,7 +354,7 @@ El código será muy parecido en todos los casos: las acciones a realizar son la
 
 * **Apartado a)** Los elementos del array son dobles palabras   
 
-```
+```asm
 #-- Datos enunciado: 
 # -- s1 = i
 #-- s2 = h
