@@ -369,11 +369,26 @@ add t3, s2, t2  #-- t3 = h + A[i*8]
 sd t3, 96(s3)   #-- A[12] = h + A[i*8]
 ```
 
+* **Apartado b)** Los elementos del array son palabras 
+
+```asm
+#-- Datos enunciado: 
+# -- s1 = i
+#-- s2 = h
+#-- s3 = A
+
+li t0, 4
+mul t1, s1, t0  #-- t1 = i * 4
+add s4, s3, t1  #-- s4 = A + i * 4
+ld t2, 0(s4)    #-- t2 = A[i*4]
+add t3, s2, t2  #-- t3 = h + A[i*4]
+sd t3, 48(s3)   #-- A[12] = h + A[i*4]
+```
 
 
-b) Los elementos del array son palabras  
-c) Los elementos del array son medias palabras  
-d) Los elementos del array son bytes  
+* **Apartado c)** Los elementos del array son medias palabras
+* **Apartado d)** Los elementos del array son bytes
+
 
 ### Ejercicio 7
 
