@@ -474,8 +474,13 @@ Multiplicamos por 2. Usamos las instrucciones lh (load-half) y sh (store-half)
 #-- s2 = h
 #-- s3 = A
 #-- s4 = B
-
-
+li t0, 2
+mul t1, s1, t0  #-- t1 = i * 2
+add s5, s3, t1  #-- s5 = A + i * 2
+lh t2, 0(s5)    #-- t2 = A[i*2]
+sub t3, s2, t2  #-- t3 = h - A[i*2]
+sh t3, 24(s4)   #-- B[12] = h - A[i*2]
+```
 
 d) Los elementos del array son bytes 
 
