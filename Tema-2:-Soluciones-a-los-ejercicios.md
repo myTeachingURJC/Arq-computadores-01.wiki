@@ -346,6 +346,20 @@ addi t0, s1, t1  #-- t0 = h + A[8]
 sd t0, 96(s0)    #-- A[12] = h + A[8]
 ```
 
+### Ejercicio 6
+
+a) Los elementos del array son dobles palabras   
+b) Los elementos del array son palabras  
+c) Los elementos del array son medias palabras  
+d) Los elementos del array son bytes  
+
+### Ejercicio 7
+
+a) Los elementos del array son dobles palabras   
+b) Los elementos del array son palabras  
+c) Los elementos del array son medias palabras  
+d) Los elementos del array son bytes 
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
