@@ -319,6 +319,24 @@ En esta tabla se resume toda la información:
 | store_word x8, 0xBA18 | si            | 1                  |
 | **Total**             |               | 13 accesos         |
 
+### Ejercicio 5
+
+En los ejercicios de teoría que haya que programar un Risc-V, no se pide el programa completo, sino sólo la parte del programa con las instrucciones que implementan lo pedido
+
+* a)  `a = h + A[8]`. Utiliza el **registro t0** para la variable **a**  
+
+El enunciado nos proporciona la dirección base del array, que está en s0 y también la variable h, que está en el registro s1. Para implementar la expresión lo primero es obtener el elemento A[8] que está en memoria. Esto lo hacemos una instrucción de load-doble word (ld). El elemento del array a leer es el que tiene **índice 8**. Como es un **array de dobles palabras**, este elemento se encuentra en la **dirección A + 8 * 8** (ya que una doble palabra son 8 bytes)
+
+El **código** pedido es el siguiente:
+
+```asm
+ld t1, 64(s0)    #-- t1 = A[8]
+addi t0, s1, t1  #-- t0 = h + A[8]
+```
+
+
+* b)  `A[12] = h + A[8]`.  El resultado de h + A[8] se almacena en el propio array A, en el índice 12
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
