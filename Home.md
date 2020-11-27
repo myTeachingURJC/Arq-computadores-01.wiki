@@ -12,7 +12,8 @@ Teoría de **Arquitectura de Computadores** que se imparte en la asignatura **Ar
 * **Tema 2**: Diseño de un repertorio de instrucciones  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/02_LenguajeEnsamblador.pdf))   
   * [S3: ISA. Repertorios CISC y RISC](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S03)  
   * [S4: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04)  
-3. Procesador monociclo y multiciclo  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/03_Procesador.pdf))
+* **Tema 3**: El procesador([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/03_Procesador.pdf))  
+
 4. Segmentación  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/04_Segmentacio%CC%81n.pdf))
 5. Jerarquía de memorias  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/05_Memoria.pdf))
 6. Entrada/Salida  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/06_Entrada_Salida.pdf))
