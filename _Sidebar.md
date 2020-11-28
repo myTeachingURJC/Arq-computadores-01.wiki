@@ -14,8 +14,9 @@
 [S3: ISA. Repertorios CISC y RISC](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S03)  
 [S4: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04)  
 
-### Tema 3: El Procesador
-S5  
+### Tema 3: El Procesador  
+
+[S5](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05)  
 TODO
 
 ### Ejercicios de examen
