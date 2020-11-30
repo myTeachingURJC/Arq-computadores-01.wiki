@@ -16,7 +16,7 @@
 
 ### Tema 3: El Procesador  
 
-[S5](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05)  
+[S5: NanoRisc-V monociclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05)  
 TODO
 
 ### Ejercicios de examen
