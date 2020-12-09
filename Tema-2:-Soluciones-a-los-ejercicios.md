@@ -228,7 +228,7 @@ En total hay 5 instrucciones
 
 Todas las instrucciones ocupan 5 bytes (40 bits), y todas realizan acceso a memoria, por lo que su tráfico de datos es de 4 bytes
 
-El tráfico total debido a la lectura de las **instrucciones** es de 5 * 5 = **25 bytes**. El trafíco debido a los **datos** es de 5 * 4 = **20 bytes**. El tráfico total es de 25 + 20 = **45 bytes**
+El tráfico total debido a la lectura de las **instrucciones** es de 5 * 5 = **25 bytes**. El trafíco debido a los **datos** es de 5 * 5 = **20 bytes**. El tráfico total es de 25 + 25 = **50 bytes**
 
 ## Sesión 4: Modos de direccionamiento. Tipos de instrucciones
 
