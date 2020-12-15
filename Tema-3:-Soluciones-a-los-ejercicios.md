@@ -67,7 +67,15 @@ Los caminos críticos siguen siendo los mismos, pero ahora el retardo ha bajado 
 
 * **Apartado b)** Cuando el registro captura un bit, al cabo de 5ns (su retardo) este nueva valor está presente en la entrada de la puerta NOT y al cabo de 1ns adicional (retardo de la NOT) está presente en la entrada del registro. Por tanto, hasta que no transcurre un tiempo igual a 5ns + 1ns no hay un valor estable que se pueda capturar. El periodo mínimo es de 6ns. Lo que nos da una **frecuencia máxima** de funcionamiento de 1/6ns = **166.7MHz** (aprox)  
 
-* **Apartado c)** 
+* **Apartado c)** Analizamos el funcionamiento del circuito. Partimos de la situación inicial en la que hay un 0 almacenado en el registro, que al pasar por la puerta NOT se convierte en 1. Por la entrada del registro llega un 1, que queda a la espera de capturarse en el próximo flanco de reloj
+
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S05/Ej03-1.png)
+
+Al llegar el siguiente ciclo, se captura este 1, pasa por la NOT, se convierte en 0 que queda a la espera en la entrada del registro. Al llegar el siguiente ciclo se captura y se estamos en la misma situación anterior (igual que al inicio)
+
+En este dibujo vemos lo que ocurre durante los primeros **5 ciclos de reloj**. Se ha representado con una flecha curva la llegada de un flanco de reloj (un ciclo nuevo), que hace que se produzca una **transición** al **siguiente estado**
+
+(Dibujo)
 
 ### Ejercicio 4
 
