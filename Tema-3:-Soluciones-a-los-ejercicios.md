@@ -75,7 +75,12 @@ Al llegar el siguiente ciclo, se captura este 1, pasa por la NOT, se convierte e
 
 En este dibujo vemos lo que ocurre durante los primeros **5 ciclos de reloj**. Se ha representado con una flecha curva la llegada de un flanco de reloj (un ciclo nuevo), que hace que se produzca una **transición** al **siguiente estado**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S05/Ej03-2.png)
+
+Al cabo de **5 ciclos** de reloj el registro tiene el valor **1**
+
+* **Apartado d)** TODO
+
 
 ### Ejercicio 4
 
