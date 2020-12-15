@@ -45,7 +45,7 @@ Soluciones a los ejercicios propuestos en la [sesión 5: El computador NanoRISC-
 
 En el caso de este circuito, para mejorar el retardo nos fijamos en el **camino crítico**, que está formado por las puertas `AND1` y `NOT2`. Observamos que el retardo de la puerta NOT2 es muy alto (10ns). En el circuito tenemos otra puerta NOT, la `NOT1`, que tiene un retardo mucho menor (1ns). Como ingenieros nos deberíamos preguntar **por qué hay dos puertas NOT diferentes**. Posiblemente cada una se ha comprado a un fabricante diferente, por personas del departamento de compras. O puede ser que que la NOT2 tenga otras características (como bajo consumo) y por eso tiene un retardo mayor. Una posible mejora sería **sustituir la puerta NOT2 por una puerta NOT1**. Tal vez no sea posible, porque hay más factores implicados, pero como ingenieros nuestro trabajo es aportar soluciones que mejoren el circuito
 
-Esta es la mejora que se analiza en el ejercicio 2
+Esta es la mejora que se analiza en el ejercicio 2. Al hacer el cambio, el camino 1 deja de ser el crítico. Y ahora los críticos son el C3 y el C4, ambos con 7ns de retardo. Tendríamos una mejora de 11-7 = 4ns
 
 ### Ejercicio 2
 
