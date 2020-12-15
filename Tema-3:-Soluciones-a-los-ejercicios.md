@@ -21,7 +21,12 @@ Soluciones a los ejercicios propuestos en la [sesión 5: El computador NanoRISC-
 
 ### Ejercicio 1
 
-* **Apartado a)**  
+* **Apartado a)**  Es un circuito combinacional porque está formado por la unión de puertas lógicas, que son combinacionales. En cuanto se produzca un cambio cualquiera de las entradas se propagará hacia las salidas, que se actualizarán transcurrido un tiempo  
+* **Apartado b)**  El circuito tiene dos entradas de 1 bit, y dos salidas de 1 bit  
+
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S05/Ej01-1.png)
+
+* **Apartado c)**  
 
 
 
