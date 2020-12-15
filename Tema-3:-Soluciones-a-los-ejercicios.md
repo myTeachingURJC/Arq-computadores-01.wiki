@@ -61,9 +61,13 @@ Los caminos **C3** y **C4** tienen ambos un retardo de 7ns, por lo que son los n
 
 Los caminos críticos siguen siendo los mismos, pero ahora el retardo ha bajado a **4ns**
 
-
 ### Ejercicio 3
 
+* **Apartado a)** El circuito está formado por la **conexión en anillo** de un **circuito secuencial** y uno **combinacional**. El secuencial es un **registro de 1 bit** y el combinacional la **puerta NOT**  
+
+* **Apartado b)** Cuando el registro captura un bit, al cabo de 5ns (su retardo) este nueva valor está presente en la entrada de la puerta NOT y al cabo de 1ns adicional (retardo de la NOT) está presente en la entrada del registro. Por tanto, hasta que no transcurre un tiempo igual a 5ns + 1ns no hay un valor estable que se pueda capturar. El periodo mínimo es de 6ns. Lo que nos da una **frecuencia máxima** de funcionamiento de 1/6ns = **166.7MHz** (aprox)  
+
+* **Apartado c)** 
 
 ### Ejercicio 4
 
