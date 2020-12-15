@@ -39,7 +39,13 @@ Soluciones a los ejercicios propuestos en la [sesión 5: El computador NanoRISC-
 
 * **Apartado e)** El **retardo del circuito** siempre es el de su **camino crítico**. Por tanto el retardo de este circuito es de **11ns**. Una vez caracterizado, lo podemos sustituir por un **bloque genérico**, con dos entradas, dos salidas y un retardo de 11ns. Así lo podemos usar para calcular los retardos de otros circuitos
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S05/Ej01-3.png)
+
+* **Apartado f)** Esta es la típica pregunta que te harán como ingeniero/a. Tenemos este sistema, ¿Cómo podemos mejorarlo?. Suelen ser **preguntas complicadas** que dependen de muchos factores. Y muchas veces como ingenieros no podemos cambiar todo lo que queramos. Pero esto te lo encontrarás en la vida real muchísimo
+
+En el caso de este circuito, para mejorar el retardo nos fijamos en el **camino crítico**, que está formado por las puertas `AND1` y `NOT2`. Observamos que el retardo de la puerta NOT2 es muy alto (10ns). En el circuito tenemos otra puerta NOT, la `NOT1`, que tiene un retardo mucho menor (1ns). Como ingenieros nos deberíamos preguntar **por qué hay dos puertas NOT diferentes**. Posiblemente cada una se ha comprado a un fabricante diferente, por personas del departamento de compras. O puede ser que que la NOT2 tenga otras características (como bajo consumo) y por eso tiene un retardo mayor. Una posible mejora sería **sustituir la puerta NOT2 por una puerta NOT1**. Tal vez no sea posible, porque hay más factores implicados, pero como ingenieros nuestro trabajo es aportar soluciones que mejoren el circuito
+
+Esta es la mejora que se analiza en el ejercicio 2
 
 ### Ejercicio 2
 
