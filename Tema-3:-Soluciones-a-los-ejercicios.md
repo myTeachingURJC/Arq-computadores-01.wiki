@@ -26,9 +26,20 @@ Soluciones a los ejercicios propuestos en la [sesión 5: El computador NanoRISC-
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S05/Ej01-1.png)
 
-* **Apartado c)**  
+* **Apartado c)**  En total hay 4 caminos. El retardo de cada camino lo obtenemos sumando los retardos de las puertas que atraviesa
 
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S05/Ej01-2.png)
 
+* Camino 1: `AND1` y `NOT2`. Retardo: **C1 = 1 + 10 = 11ns**
+* Camino 2: `AND1`, y `AND2`. Retardo: **C2 = 1 + 4 = 5ns**
+* Camimo 3: `AND1`, `OR` y `AND2`. Retardo: **C3 = 1 + 2 + 4 = 7ns**
+* Camino 4: `NOT1`, `OR` y `AND2`. Retardo: **C4 = 1 + 2 + 4 = 7ns**
+
+* **Apartado d)**  El camino crítico es el que tiene un retardo mayor. En este caso es debido al camino 1, con un retardo de 11ns
+
+* **Apartado e)** El **retardo del circuito** siempre es el de su **camino crítico**. Por tanto el retardo de este circuito es de **11ns**. Una vez caracterizado, lo podemos sustituir por un **bloque genérico**, con dos entradas, dos salidas y un retardo de 11ns. Así lo podemos usar para calcular los retardos de otros circuitos
+
+(Dibujo)
 
 ### Ejercicio 2
 
