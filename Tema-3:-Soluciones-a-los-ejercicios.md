@@ -55,7 +55,12 @@ Esta es la mejora que se analiza en el ejercicio 2. Al hacer el cambio, el camin
 
 Los caminos **C3** y **C4** tienen ambos un retardo de 7ns, por lo que son los nuevos caminos críticos. El **retardo** de este nuevo circuito es de **7ns**
 
-* **Apartado b)**
+* **Apartado b)** Estos son los nuevos retardos:
+
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S05/Ej02-2.png)
+
+Los caminos críticos siguen siendo los mismos, pero ahora el retardo ha bajado a **4ns**
+
 
 ### Ejercicio 3
 
