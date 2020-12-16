@@ -79,8 +79,11 @@ En este dibujo vemos lo que ocurre durante los primeros **5 ciclos de reloj**. S
 
 Al cabo de **5 ciclos** de reloj el registro tiene el valor **1**
 
-* **Apartado d)** TODO
+* **Apartado d)** Si nos fijamos en el estado del registro (q), vemos que en cada ciclo de reloj su valor cambia de 0 a 1 y de 1 a 0. Lo representamos en un cronograma:
 
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S05/Ej03-3.png)
+
+Observamos que el **periodo de la señal q** es justo **el doble** del periodo del reloj del sistema. Es decir, su **frecuencia es la mitad**. Este circuito es un **divisor de frecuencia**: genera una señal cuadrada que tiene la frecuencia mitad del reloj del sistema. Como este componente se usa mucho, tiene nombre propio: **biestable T**
 
 ### Ejercicio 4
 
