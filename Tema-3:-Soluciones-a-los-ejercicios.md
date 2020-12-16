@@ -88,6 +88,7 @@ Observamos que el **periodo de la señal q** es justo **el doble** del periodo d
 ### Ejercicio 4
 
 
+
 ### Ejercicio 5
 
 
