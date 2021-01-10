@@ -15,8 +15,7 @@ Teoría de **Arquitectura de Computadores** que se imparte en la asignatura **Ar
 * **Tema 3**: El procesador([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/03_Procesador.pdf))  
   * [S5: El computador nanoRISC-V](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05)  
   * [S6: Procesador NanoRISC-V Monociclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06)
-
-4. Segmentación  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/04_Segmentacio%CC%81n.pdf))
+* **Tema 4**: Segmentación ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/04_Segmentacio%CC%81n.pdf)) 
 5. Jerarquía de memorias  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/05_Memoria.pdf))
 6. Entrada/Salida  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/06_Entrada_Salida.pdf))
 
