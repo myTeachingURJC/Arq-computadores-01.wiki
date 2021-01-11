@@ -228,9 +228,29 @@ La frecuencia máxima está determinada por el camino crítico: es de mayor reta
 
 ### Ejercicio 8
 
+* **a)** La frecuencia máxima se calcula siempre para el caso peor. La ALU tiene diferentes retardos según la operación realizada, así que tomamos la más lenta, que tiene un tiempo de 150ps
+
+  La instrucción más crítica es la de load, que realiza dos accesos a memoria, por tanto será esta la que defina el caso peor:
+
+* Retardo de load: Fetch(400ps) + decod(200ps) + Ejecución (150ps) + Mem(350ps)= 1.1ns
+
+Por tanto, el periodo mínimo deberá ser igual a Tmin = 1.1ns. La frecuencia máxima es de 1/1.1ns = 909.1Mhz
+
+* **b)** No hay NINGUNA MEJORA del rendimiento, ya que no se mejora el caso peor, que sigue siendo de 150ps. Por tanto la frecuencia máxima de funcionamiento sigue siendo la misma que antes
+
 ### Ejercicio 9
 
-TODO
+* **a)**: El caso peor es la intrucción de load que tiene el siguiente retraso: fetch(400ps) + decod(200ps) + exe(150ps) + Mem(450ps) = 1.2ns. La frecuencia máxima es de: 1/1.2ns = 833.3Mhz
+
+* **b)**: Recalculamos los retardos para todas las etapas teniendo en cuanta los nuevos retardos:
+
+  * Fetch: Desde que llega el flanco de subida hasta que el valor del PC está disponible tranacurre un terardo de 20ps. A partir de ese momento ya se accede a memoria a leer la instrucción correcta. Retardo de Fetch: 400ps + 20ps
+  * Decod: Aquí no hay multiplexores: 200ps
+  * Exec: Multiplexor de acceso a la Alu más el retardo de la Alu: 5ps + 150ps  
+  * Mem: 450ps  
+  * Write: Hay un multiplexor: 5ps
+  * Retardo total: 400ps+ 200ps + (5ps + 150ps) + 450ps + 5ps = 1210ps
+  * Frecuencia máxima: 826.4Mhz
 
 # Autores
 
