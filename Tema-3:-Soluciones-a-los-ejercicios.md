@@ -145,6 +145,25 @@ A partir de la **fase de ejecución** tenemos que conocer el valor de las señal
   El valor estable del PC se obtiene transcurridos 400ps + 100ps = 500ps. El tiempo que se toma es el peor: 720ps
 
 ### Ejercicio 3
+
+**a)** Instrucción: `add x5,x5,x6`
+
+Se trata de una instrucción de **tipo R**, que tiene sus operandos en 3 registros. Actuamos de la misma manera que en el ejercicio 2: nos fijamos en el camino que siguen los datos hasta que sean estables (y ya no cambien). En ese punto tendremos el retardo de la instrucción. De todos los caminos que se recorren en paralelo, nos quedamos con el más largo
+
+* **Retardo de Fetch**: Es el tiempo que se tarda en obtener el valor de la instrucción. Es igual que en el caso anterior: 400ps. Si nos fijamos, este retardo está dado SIEMPRE por el retardo de la memoria, y será el mismo para TODAS las instrucciones
+
+* **Retardo de decodificación**:  Está determinado por el retardo en la lectura del banco de registros, que es de 200ps  
+
+* **Retardo de ejecución**: Determinado por la Alu. Los operandos que llegan a la Alu son x5 y x6. El multiplexor de entrada, en este caso, está seleccionando el registro fuente 2 (AluSrc=0). El retardo de esta fase está dado por el de la Alu, que lo conocemos: 120ps
+
+* **Retardo de lectura de memoria**: NO hay acceso a memoria: 0
+* **Retardo de escritura**: Igual que antes: 0
+* **Retardo total**: 400ps + 200ps + 120ps = 720ps
+
+**b)** Instrucción `sub x7, x7, x8`. Se calcula de la misma manera.... Pero... vemos que se trata de una instrucción de tipo R también. Y los oeprandos atraviesan los mismos componentes, por lo que el retraso será igual que antes: 720ps
+
+**c)** Instrucción `and x9, x10, x11`. Es también una instrucción de tipo R. El retardo es el mismo: 720ps
+
 ### Ejercicio 4
 ### Ejercicio 5
 ### Ejercicio 6
