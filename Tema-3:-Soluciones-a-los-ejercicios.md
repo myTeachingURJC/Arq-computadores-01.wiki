@@ -117,6 +117,18 @@ En el procesador monociclo se ejecuta **una instrucción en cada ciclo de reloj*
 **c)** El valor del PC es ahora de 0x10C, por lo que se ejecuta la instrucción `beq x0,x0,0`. Esta instrucción se cumple siempre, por lo que se asigna al PC el valor de PC+0. Es decir, que cuando llegue el siguiente flanco de subida el PC se queda con el mismo valor, y también los registros. Por tanto, ya no hay cambio de estado. El procesador permanece sin cambios hasta que se haga un reset
 
 ### Ejercicio 2
+
+**a)** Para calcular el retardo de la instrucción pedida tenemos que fijarnos en la **ruta de datos** y ver por qué elementos pasan los datos. También tenemos que conocer qué elementos hay en cada una de las fases:
+
+* **Fetch**: Es la fase de captura de la instrucción. La dirección sale del registro PC y llega a la memoria de instrucciones, que tiene un retardo de 400ps. Al cabo de ese tiempo ya está la instrucción lista. **Retardo de fetch: 400ps** 
+
+* **Decodificación**: En esta fase se obtienen los valores de los registros operandos usados. La intrucción que llega de la memoria por el pin **inst** se descompone en sus diferentes campos. Como el retardo del **componente de formato** NO lo tenemos, supondremos que es despreciable y asumiremos un valor de 0. La instrucción tiene estos tres operandos: 
+  * Registro destino (rd): 5
+  * Regisgtro fuente 1 (rs1): 0
+  * Valor inmediato: 20
+  Estos valores llegan al banco de registros, cuya lectura es combinacional y tiene un retardo dado de 200ps. Por tanto, el **retardo en la decodificación es de 200ps**
+
+
 ### Ejercicio 3
 ### Ejercicio 4
 ### Ejercicio 5
