@@ -10,6 +10,7 @@
   * [Ejercicio 3](#ejercicio-3)  
   * [Ejercicio 4](#ejercicio-4)  
   * [Ejercicio 5](#ejercicio-5)  
+* [Sesión 6: El procesador NanoRisc-V monociclo](#sesi%C3%B3n-6-procesador-nanorisc-v-monociclo)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
