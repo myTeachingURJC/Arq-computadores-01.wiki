@@ -199,9 +199,35 @@ La fase de fetch y de decodificación son iguales para TODAS las instruccones. C
 
 ### Ejercicio 6
 
+* **a)** Instrucción: `beq x5, x6, 4`
+
+  * Retardo Fetch: 400ps
+  * Retardo de decodificación: 200ps
+  * Retardo de ejecución: 120ps  
+  * Retardo de lectura de memoria: No hay lectura: 0ps
+  * Retardo de escritura: La salida zero de la Alu se usa para calcular la dirección de salto. Por tanto, hasta que no se obtiene este valor no podemos tener un valor estable para PC. Por ello, en esta fase hay que añadir el retardo del sumador: 100ps
+  * Retardo total: 400ps + 200ps + 120ps + 100ps = 820ps
 
 ### Ejercicio 7
+
+Este ejercicio es una recopilación de los datos de los ejercicios 2,3,4,5 y 6:
+
+* **a)**
+
+| Instrucción       | Tiempo de ejecución |
+|-------------------|---------------------|
+| `addi x5, x0, 20` |  720ps              |
+| `add x5, x5, x6`  |  720ps              |
+| `ld x1, 0x100(x2)`|  1070ps             |
+| `sd x1, 0x100(x2)`|  720ps              |
+| `beq x5, x6, 4`   |  820ps              |
+
+* **b)**
+
+La frecuencia máxima está determinada por el camino crítico: es de mayor retardo. Se corresponde con la instrucción load, con un retardo de 1070ps. Por tanto, el periodo mínimo de reloj es de 1070ps. Y la máxima frecuencia es: Fmax = 1 / Tmin = 1 / 1070ps, que es aproximadamente igual a **934.6 Mhz**
+
 ### Ejercicio 8
+
 ### Ejercicio 9
 
 TODO
