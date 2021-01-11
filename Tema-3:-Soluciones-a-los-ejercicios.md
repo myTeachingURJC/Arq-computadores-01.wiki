@@ -11,6 +11,7 @@
   * [Ejercicio 4](#ejercicio-4)  
   * [Ejercicio 5](#ejercicio-5)  
 * [Sesión 6: El procesador NanoRisc-V monociclo](#sesi%C3%B3n-6-procesador-nanorisc-v-monociclo)  
+  * [Ejercicio-1](#ejercicio-1-1)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -105,6 +106,9 @@ TODO
 Soluciones a los ejercicios de la [Sesión 6: Procesador NanoRisc-V monociclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06)
 
 ### Ejercicio 1
+
+
+
 ### Ejercicio 2
 ### Ejercicio 3
 ### Ejercicio 4
