@@ -96,6 +96,8 @@ TODO
 
 ## Sesión 6: Procesador NanoRisc-V monociclo
 
+Soluciones a los ejercicios de la [Sesión 6: Procesador NanoRisc-V monociclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06)
+
 TODO
 
 # Autores
