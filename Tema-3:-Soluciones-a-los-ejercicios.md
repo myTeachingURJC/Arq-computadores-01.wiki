@@ -13,6 +13,7 @@
 * [Sesión 6: El procesador NanoRisc-V monociclo](#sesi%C3%B3n-6-procesador-nanorisc-v-monociclo)  
   * [Ejercicio 1](#ejercicio-1-1)  
   * [Ejercicio 2](#ejercicio-2-1)  
+  * [Ejercicio 3](#ejercicio-3-1)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
