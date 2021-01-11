@@ -184,7 +184,21 @@ La fase de fetch y de decodificación son iguales para TODAS las instruccones. C
 * **b)** Instrucción: `ld x3, 0(x0)`.  Al tratarse de una instrucción load, su rettraso es el mismo que la anterior. Los datos circulan por los mismos componentes, por lo que sus retardos será igual. Retardo de la instrucción: 1070
 
 ### Ejercicio 5
+
+* **a)** Instrucción: `sd x1, 0x100(x2)`  
+
+  * Retardo Fetch: 400ps
+  * Retardo de decodificación: 200ps
+  * Retardo de ejecución: 120ps  
+  * Retardo de lectura de memoria: No hay lectura: 0ps
+  * Retardo de escritura: Escritura síncrona: 0ps
+  * Retardo total: 400ps + 200ps + 120ps = 720ps
+
+* **b)** Instrucción: `sd x3, 0(x0)`. Igual que la instrucción anterior. Los datos atraviesan los mismos componentes. Por tanto el retardo es el mismo
+
 ### Ejercicio 6
+
+
 ### Ejercicio 7
 ### Ejercicio 8
 ### Ejercicio 9
