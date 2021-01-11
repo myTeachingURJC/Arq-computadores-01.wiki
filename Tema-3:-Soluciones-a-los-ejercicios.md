@@ -87,10 +87,15 @@ Observamos que el **periodo de la señal q** es justo **el doble** del periodo d
 
 ### Ejercicio 4
 
-
+TODO
 
 ### Ejercicio 5
 
+TODO
+
+## Sesión 6: Procesador NanoRisc-V monociclo
+
+TODO
 
 # Autores
 
