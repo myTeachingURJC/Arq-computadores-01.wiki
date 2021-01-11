@@ -126,7 +126,8 @@ En el procesador monociclo se ejecuta **una instrucción en cada ciclo de reloj*
   * Registro destino (rd): 5
   * Regisgtro fuente 1 (rs1): 0
   * Valor inmediato: 20
-  Estos valores llegan al banco de registros, cuya lectura es combinacional y tiene un retardo dado de 200ps. Por tanto, el **retardo en la decodificación es de 200ps**
+
+Estos valores llegan al banco de registros, cuya lectura es combinacional y tiene un retardo dado de 200ps. Por tanto, el **retardo en la decodificación es de 200ps**
 
 
 ### Ejercicio 3
