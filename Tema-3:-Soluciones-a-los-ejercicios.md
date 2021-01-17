@@ -249,8 +249,8 @@ Por tanto, el periodo mínimo deberá ser igual a Tmin = 1.1ns. La frecuencia m�
   * Exec: Multiplexor de acceso a la Alu más el retardo de la Alu: 5ps + 150ps  
   * Mem: 450ps  
   * Write: Hay un multiplexor: 5ps
-  * Retardo total: 400ps+ 20ps + 200ps + (5ps + 150ps) + 450ps + 5ps = 1210ps
-  * Frecuencia máxima: 826.4Mhz
+  * Retardo total: Fetch(400ps+ 20ps) + decod(200ps) + exe(5ps + 150ps) + mem(450ps) + WB(5ps) = 1230ps
+  * Frecuencia máxima: 813Mhz
 
 # Autores
 
