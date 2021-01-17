@@ -228,7 +228,7 @@ La frecuencia máxima está determinada por el camino crítico: es de mayor reta
 
 ### Ejercicio 8
 
-* **a)** La frecuencia máxima se calcula siempre para el caso peor. La ALU tiene diferentes retardos según la operación realizada, así que tomamos la más lenta, que tiene un tiempo de 150ps
+* **a)** La frecuencia máxima se calcula siempre para el caso peor. La ALU tiene diferentes retardos según la operación realizada, así que tomamos la más lenta, que tiene un tiempo de 150ps. Por definición, el retaro de un circuito es siempre el retardo de su camino crítico (es decir, el retardo mayor), y siempre se toma ese para los cálculos
 
   La instrucción más crítica es la de load, que realiza dos accesos a memoria, por tanto será esta la que defina el caso peor:
 
