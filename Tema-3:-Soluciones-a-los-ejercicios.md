@@ -106,10 +106,13 @@ Observamos que el **periodo de la señal q** es justo **el doble** del periodo d
 
 * **Apartado e)**: Si no nos dicen nada, siempre supondremos que el circuito funciona a su máxima frecuencia, es decir que el periodo del ciclo es el calculado en el aparado b que era de 5ns. También sabemos que tarda 4 ciclos de reloj de volver otra vez a 0. Por tanto tarda 4 * 5ns = 20ns
 
-
-TODO
-
 ### Ejercicio 5
+
+* **Apartado a)** Está formado por un **registro de 8 bits** con entrada de **write**, es decir, que sólo se actualizará cuando la señal cnt valga 1 y llegue un flanco de subida de reloj. Tiene una parte secuencial, conectada en anillo, que es un sumador de 8 bits. El estado siguiente que calcula este sumador siempre será el valor del registro más 1. El retardo del registro es de 3ns y el del sumador de 1ns
+
+* **Apartado b)** La frecuencia máxima viene dada por el tiempo que se tarda en tener un valor estable en la entrada del registro para que se garantice que se captura con total seguridad. Eso lo garantizamos haciendo que el periodo del reloj sea almenos el valor del camino crítico, que en este caso es la suma de los dos retardos: 3ns + 1ns = 4ns. La frecuencia máxima será de 1 / 4ns = 0.25Ghz = 250Mhz
+
+* **Apartado c)** 
 
 ### Ejercicio 6
 ### Ejercicio 7
