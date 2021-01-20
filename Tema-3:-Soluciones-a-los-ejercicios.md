@@ -110,7 +110,7 @@ Observamos que el **periodo de la señal q** es justo **el doble** del periodo d
 
 * **Apartado a)** Está formado por un **registro de 8 bits** con entrada de **write**, es decir, que sólo se actualizará cuando la señal cnt valga 1 y llegue un flanco de subida de reloj. Tiene una parte secuencial, conectada en anillo, que es un sumador de 8 bits. El estado siguiente que calcula este sumador siempre será el valor del registro más 1. El retardo del registro es de 3ns y el del sumador de 1ns
 
-* **Apartado b)** La frecuencia máxima viene dada por el tiempo que se tarda en tener un valor estable en la entrada del registro para que se garantice que se captura con total seguridad. Eso lo garantizamos haciendo que el periodo del reloj sea almenos el valor del camino crítico, que en este caso es la suma de los dos retardos: 3ns + 1ns = 4ns. La frecuencia máxima será de 1 / 4ns = 0.25Ghz = 250Mhz
+* **Apartado b)** La frecuencia máxima viene dada por el tiempo que se tarda en tener un valor estable en la entrada del registro para que se garantice que se captura con total seguridad. Eso lo garantizamos haciendo que el periodo del reloj sea al menos el valor del camino crítico, que en este caso es la suma de los dos retardos: 3ns + 1ns = 4ns. La frecuencia máxima será de 1 / 4ns = 0.25Ghz = 250Mhz
 
 * **Apartado c)** Se trata de un **contador de 8 bits** que se incrementa de 1 en 1. Pero, a diferencia del ejercicio anterior (5), es un contador que podemos **controlar**. Si la señal cnt está a 1, entonces cuenta (siempre cuando llega el flanco de subida del reloj), pero si está a 0 el registro **mantiene su estado** y no cambia
 
@@ -121,6 +121,17 @@ Observamos que el **periodo de la señal q** es justo **el doble** del periodo d
   La frecuencia máxima a la que puede funcionar es de 250Mhz, pero a través de la señal de control cnt lo que se hace es que funcione a una frecuencia 4 veces menor. Es un ejemplo de cómo hacer que un contador funcione más lentamente
 
 ### Ejercicio 6
+
+* **Apartado a)** El retardo del camino que hay desde la salida del registro hasta su entrada es de 5ns + 5ns = 10ns. Este será el periodo mínimo para garantizar que hay una señal estable a la entrada del registro. La frecuencia rerá 1 / 10ns = 0.1 Ghz = 100Mhz
+
+* **Apartado b)** El circuito está formado por un registro de 32 bits conectado en anillo a través de un sumador. Es decir, que lo que tenemos es un circuito que cuenta de 4 en 4. Si inicialmente tiene el valor 0x00400000, en los siguientes 4 ciclos de reloj tendrá los valores 0x00400004, 0x00400008, 0x0040000C y 0x00400010
+
+* **Apartado c)** El valor mínimo del periodo de reloj será el que garantice que los valores capturados en los registros sean estables. Si llega un flanco de subida antes de que estos valores sean estables entonces no funcionará correctamente
+
+  Al conectar la memoria Rom tenemos un nuevo camino que va desde el registro origianl hacia el nuevo regitro. Al regar un flanco, el nuevo valor tarda un tiempo de 5ns (retardo del primer registro) + 10ns (retardo de la memoria) = 15ns en llegar a la entrada del segundo registro. En ese momento ya es un valor estable
+
+  Por otro lado tenemos el camino anterior, que tiene un retardo de 10ns. Nos quedamos con el mayor de ambos: 15ns. Es la manera de garantizar que ambos registros leen valores estables. Por tanto, ahora, la máxima frecuencia de funcionamiento es de 1 / 15ns = 66.7 Mhz
+
 ### Ejercicio 7
 ### Ejercicio 8
 ### Ejercicio 9
