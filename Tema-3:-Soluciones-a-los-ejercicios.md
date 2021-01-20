@@ -104,8 +104,7 @@ Observamos que el **periodo de la señal q** es justo **el doble** del periodo d
 
 * **Apartado d)**: En el siguiente ciclo de reloj, el registro pasará a valor 0, ya que los números que estamos usando son de 2 bits
 
-* **Apartado e)**: 
-
+* **Apartado e)**: Si no nos dicen nada, siempre supondremos que el circuito funciona a su máxima frecuencia, es decir que el periodo del ciclo es el calculado en el aparado b que era de 5ns. También sabemos que tarda 4 ciclos de reloj de volver otra vez a 0. Por tanto tarda 4 * 5ns = 20ns
 
 
 TODO
