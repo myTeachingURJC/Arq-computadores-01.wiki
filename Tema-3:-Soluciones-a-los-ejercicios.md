@@ -94,6 +94,11 @@ Observamos que el **periodo de la señal q** es justo **el doble** del periodo d
 
 ### Ejercicio 4
 
+* **Apartado a)** El circuito está formado por la conexión en anillo de un **registro de 2 bits** y un **sumador de 2 bits**. La parte **combinacional** es el **sumador**, que tiene un retardo de 1ns, y el registro es la **parte secuencial**, con un retardo de 4ns
+
+* **Apartado b)** Para obtener la **frecuencia máxima** tenemos que fijarnos en el **camino** desde la salida del registro hasta que llega otra vez a su entrada. Podrían existir diferentes caminos. Siempre se toma el **camino crítico**. Es el que nos **garantiza** que en todos los casos el valor situado a la entrada del registro es **estable**, y por tanto se capturará correctamente al llegar el flanco de subida del reloj
+
+  En este circuito sólo hay un camino que tiene un retardo de 3ns + 1ns = 4ns en total. Al llegar un flanco de subda se captura el valor siguiente. Al cabo de 3ns este valor se ha guardado en el reg
 
 TODO
 
