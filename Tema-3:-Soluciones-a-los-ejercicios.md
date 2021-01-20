@@ -98,7 +98,10 @@ Observamos que el **periodo de la señal q** es justo **el doble** del periodo d
 
 * **Apartado b)** Para obtener la **frecuencia máxima** tenemos que fijarnos en el **camino** desde la salida del registro hasta que llega otra vez a su entrada. Podrían existir diferentes caminos. Siempre se toma el **camino crítico**. Es el que nos **garantiza** que en todos los casos el valor situado a la entrada del registro es **estable**, y por tanto se capturará correctamente al llegar el flanco de subida del reloj
 
-  En este circuito sólo hay un camino que tiene un retardo de 3ns + 1ns = 4ns en total. Al llegar un flanco de subda se captura el valor siguiente. Al cabo de 3ns este valor se ha guardado en el reg
+  En este circuito sólo hay un camino que tiene un retardo de 4ns + 1ns = 5ns en total. Al llegar un flanco de subda se captura el valor siguiente. Al cabo de 5ns este valor se ha guardado en el reg. La frecuencia máxima de funcionamiento será por tanto de 1 / 5ns = 0.2Ghz = 200Mhz
+
+
+
 
 TODO
 
