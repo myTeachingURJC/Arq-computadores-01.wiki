@@ -102,7 +102,9 @@ Observamos que el **periodo de la señal q** es justo **el doble** del periodo d
 
 * **Apartado c)**: Analizando el circuito vemos que trata de un contador que va contando en binario 00, 01, 10, 11 (0,1,2,3,0,1,2,3,0...). Como me dicen que inicialmente empieza en 0, al llegar 3 ciclos de reloj, pasa a valer 11 (3)
 
-* 
+* **Apartado d)**: En el siguiente ciclo de reloj, el registro pasará a valor 0, ya que los números que estamos usando son de 2 bits
+
+* **Apartado e)**: 
 
 
 
