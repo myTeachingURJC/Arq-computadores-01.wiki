@@ -112,7 +112,13 @@ Observamos que el **periodo de la señal q** es justo **el doble** del periodo d
 
 * **Apartado b)** La frecuencia máxima viene dada por el tiempo que se tarda en tener un valor estable en la entrada del registro para que se garantice que se captura con total seguridad. Eso lo garantizamos haciendo que el periodo del reloj sea almenos el valor del camino crítico, que en este caso es la suma de los dos retardos: 3ns + 1ns = 4ns. La frecuencia máxima será de 1 / 4ns = 0.25Ghz = 250Mhz
 
-* **Apartado c)** 
+* **Apartado c)** Se trata de un **contador de 8 bits** que se incrementa de 1 en 1. Pero, a diferencia del ejercicio anterior (5), es un contador que podemos **controlar**. Si la señal cnt está a 1, entonces cuenta (siempre cuando llega el flanco de subida del reloj), pero si está a 0 el registro **mantiene su estado** y no cambia
+
+  El enunciado nos dice que la señal cnt vale 0 inicialmente y que se mantiene así hasta la mitad del tercer ciclo, momento en el que se pone a 1. En los ciclos 1, 2 y 3 como cnt está a 0, el contador permanece a 0. Durante la mitad del tercer ciclo cnt se pone a 1, por lo que al llegar el flanco de subida del cuarto ciclo el contador se incrementa en 1 unidad, pasando de 0 a 1. Como en el ciclo 4 la señal cnt se pone a 0, el contador permanecerá a 1 el resto de ciclos
+
+* **Apartado d)** La señal de control del contador está durante 3 ciclos a cero y durante 1 activado. Este comportamiento se repite. El periodo total de repetición es de 4 ciclos de reloj. El periodo del reloj es el calculado en el apartado b: 4ns. Como el periodo es de 4 ciclos, el tiempo entre actualizaciones del contador es de 4 * 4ns = 16ns. El contador se incrementa en una unidad cada 16ns, es decir, que funciona a una frecuencia de 1 / 16ns = 62.5Mhz
+
+La frecuencia máxima a la que puede funcionar es de 250Mhz, pero a través de la señal de control cnt lo que se hace es que funcione a una frecuencia 4 veces menor. Es un ejemplo de cómo hacer que un contador funcione más lentamente
 
 ### Ejercicio 6
 ### Ejercicio 7
