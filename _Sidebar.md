@@ -21,8 +21,8 @@
 [S7: Procesador NanoRISC-V Multiciclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07)
 
 ### Ejercicios de examen
- 
-TODO
+
+[GISAM. Ordinario. 2021-Ene-21](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-2021_01_21:GISAM)  
 
 ### SOLUCIONES  
 
