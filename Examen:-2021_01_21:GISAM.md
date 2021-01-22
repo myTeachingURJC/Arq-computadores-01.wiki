@@ -129,7 +129,7 @@ Tanto el lenguaje empleado como el compilador determinarán **qué tipo de instr
 
 ### Pregunta 2: Repertorio de instrucciones
 
-**COMENTARIOS**: Como siempre, hay que leer el enunciado detenidamente, y dedicar unos minutos a pensar sobre él, antes de empezar a contestar las preguntas. Como este computador tiene una arquitectura registro-memoria, dispondrá de instrucciones en las que alguno de los operandos se encuentren en memoria. Y efectivamente, viendo las instrucciones add, sub y store, el segundo operando en todas ellas se encuentra en memoria
+**COMENTARIOS**: Como siempre, hay que leer el enunciado detenidamente, y dedicar unos minutos a pensar sobre él, antes de empezar a contestar las preguntas. Como este computador tiene una arquitectura **registro-memoria**, dispondrá de instrucciones en las que alguno de los operandos se encuentren en memoria. Y efectivamente, viendo las instrucciones `add`, `sub` y `store` que nos definen, el segundo operando en todas ellas hace referencia a memoria
 
 * **a)** Escribe un **fragmento de programa** en el **ensamblador** de este computador que realice esta operación (0.5)
 
