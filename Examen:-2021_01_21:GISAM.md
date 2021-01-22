@@ -218,8 +218,7 @@ El **programa** en **código máquina** es, por tanto:
 
 **COMENTARIOS**: Como siempre, primero dedicamos un tiempo a pensar sobre el circuito que nos dan. Tiene un registro (su parte secuencial) y dos circuitos combinacionales: un sumador y un multiplexor. Aunque en el dibujo la parte combinacional está separada: el multiplexor a la izquierda del registro y el sumador a su derecha, en realidad quedan unidas por la etiqueta Next. Por tanto, es el típico circuito con una parte combinacional y una secuencial, que están realimentadas. Este sería un **esquema equivalente** que representa el mismo circuito:
 
-(Dibujo)
-
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2021-01-21-Examen-ASA2/P3-equiv.png)
 
 * **a)** Explica brevemente la estructura y componentes de este circuito (0.5)
 
