@@ -12,6 +12,7 @@
 * [Enunciado](#enunciado)  
   * [Pregunta 1: (2.5 puntos): Rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-2021_01_21:GISAM#pregunta-1-25-puntos-rendimiento)  
   * [Pregunta 2: (2.5 puntos): Repertorio de instrucciones](#pregunta-2-25-puntos-repertorio-de-instrucciones)  
+  * [Pregunta 3: (2.5 puntos): Circuitos lógicos](#pregunta-3-25-puntos-circuitos-l%C3%B3gicos)  
 * [Solución comentada](#soluci%C3%B3n-comentada) 
   * [Pregunta 1: Rendimiento](#pregunta-1-rendimiento)  
   * [Pregunta 2: Repertorio de instrucciones](#pregunta-2-repertorio-de-instrucciones)  
