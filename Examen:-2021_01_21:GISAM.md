@@ -19,6 +19,10 @@
 
 ## Enunciado
 
+El examen se ha realizado a través de Aula virtual
+
+
+
 
 ## Solución comentada
 
