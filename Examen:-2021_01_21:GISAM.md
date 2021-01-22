@@ -19,7 +19,6 @@
   * [Pregunta 2: Repertorio de instrucciones](#pregunta-2-repertorio-de-instrucciones)  
   * [Pregunta 3: Circuitos lógicos](#pregunta-3-circuitos-l%C3%B3gicos)  
   * [Pregunta 4: NanoRISC-V](#pregunta-4-nanorisc-v)  
-* [Solución](#soluci%C3%B3n)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
