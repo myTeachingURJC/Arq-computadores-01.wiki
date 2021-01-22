@@ -47,6 +47,24 @@ Responde a las siguientes preguntas:
 * d) A partir de los datos obtenidos en los apartados anteriores, indica qué arquitectura es la más rápida, y cuánto más rápida es una sobre la otra (0.5)
 * e) Si el mismo programa de prueba se implementa en otro lenguaje de alto nivel diferente del original, y se usa un compilador también distinto, justifica si los tiempos de CPU serían exactamente los mismos o habría cambios (0.5)
 
+### Pregunta 2 (2.5 Puntos): Repertorio de instrucciones
+
+Un computador tiene una **arquitectura registro-memoria**, con **16 registros** de propósito general de **32 bits**, denotados por x0 - x15. Las direcciones de memoria son de **32 bits** y las variables almacenadas en memoria son **palabras de 32 bits** también. El fabricante nos proporciona el **formato** de las instrucciones **store**, **add** (suma) y **sub** (resta) 
+
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2021-01-21-Examen-ASA2/P2.png)
+
+La **operación de suma** realiza la operación: `Reg = Reg + dato`, y la de resta `Reg = Reg - dato`. El ensamblador acepta esta **sintáxis** para las instrucciones:
+
+* `add reg, dir`
+* `sub reg, dir`
+* `store reg, dir`
+
+En memoria están almacenadas las variables a, b, y c. Se quiere hacer la operación `g = a - b - c` , dejando el resultado en la variable de memoria g. **Supon** que los **registros** del computador están **inicialmente a 0**
+
+* a) Escribe un fragmento de programa en el ensamblador de este computador que realice esta operación (0.5)
+* b) Calcula el número de accesos totales a memoria que se realizan, indicando cuáles son de lectura y cuáles de escritura (0.5)
+* c) Calcula el tráfico total en bytes que se intercambian el procesador y la memoria principal (1)
+* d) Supón que las variables a,b,c y g están situadas consecutivamente en la memoria, a partir de la dirección **0x2C008400**, escribe el código máquina del programa del apartado a (0.5)
 ## Solución comentada
 
 En estas soluciones se ha puesto lo que se supone que un **estudiante con conocimientos suficientes** debería escribir para tener la respuesta correcta: el **resultado** y la **justificación** de ese resultado. Además, se han incluido **comentarios adicionales**, que no serían parte de la solución, para aclarar conceptos y ayudar en la asimilación del conocimiento cuando se estén preparando los exámenes. También se incluyen algunos de los **razonamientos** y **decisiones** que tiene que tomar el estudiante y que deben ocurrir en su cabeza 
