@@ -126,6 +126,24 @@ Tanto el lenguaje empleado como el compilador determinarán **qué tipo de instr
 
   **COMENTARIOS**: Es precisamente por esto, que al evaluar el rendimiento de un computador, no sólo es importante la frecuencia a la que funcione, sino que hay más factores a tener en cuenta: el lenguaje empleado, el compilador, el programa de prueba... Esto es importante para que, como ingenieros, seamos nosotros los que tomemos la **decisión correcta** y sepamos **analizar con criterio** los datos proporcionados por un fabricante. El fabricante te dará siempre los mejores datos. Seleccionará los programas de pruebas y compiladores en los que su procesador salga ganando frente a la competencia. Pero, podría ser que al cambiar el compilador, por ejemplo, el rendimiento empeorase
 
+### Pregunta 2: Repertorio de instrucciones
+
+**COMENTARIOS**: Como siempre, hay que leer el enunciado detenidamente, y dedicar unos minutos a pensar sobre él, antes de empezar a contestar las preguntas. Como tiene una arquitectura registro-memoria, dispondrá de instrucciones en las que alguno de los operandos se encuentren en memoria. Y efectivamente, viendo las instrucciones add, sub y store, el segundo operando en todas ellas se encuentra en memoria
+
+* **a)** Escribe un **fragmento de programa** en el **ensamblador** de este computador que realice esta operación (0.5)
+
+**COMENTARIOS**: En la parte de teoría vemos en general el funcionamiento de los computadores, por lo que los programas que hacemos son bocetos, o esquemas, sin entrar en demasiados detalles (los detalles los vemos en la parte de laboratorio, para el procesador RISC-V). Por eso, en estos programas que nos piden no usamos directivas ni definimos etiquetas. Nos centramos en dar la idea general.
+
+**COMENTARIOS**: Para implementar la operación  `g = a - b - c` con las instrucciones disponibles se pude hacer de múltiples maneras. En todo lo referente a la programación, la solución nunca es única. Una solución sencilla es implementarlo de forma directa: primero asignamos hacemos g = a, y luego le restamos b y c. En el repertorio disponible NO tenemos una instrucción de asignación. Lo único que tenemos es la instrucción de add. Como nos dice el enunciado que supongamos que todos los registros están incialmente a 0, la instrucción add tendrá juso este efecto: reg = 0 + a
+
+**COMENTARIOS**: Para implementar los cálculos intermedios necesitamos usar un registro. Como no nos dan restricciones, podemos usar el registro que queramos, como por ejemplo el x1 (pero sería válido cualquier otro, incluso el x0, porque no me están diciendo que en esta arquitectura el registro x0 sea 0, como ocurre en los RISC-V)
+
+```
+add x1, a   #-- x1 = 0 + a
+sub x1, b   #-- x1 = x1 - b
+sub x1, c   #-- x1 = x1 - c
+store x1, g #-- Almacenar x1 en g
+```
 
 TODO
 
