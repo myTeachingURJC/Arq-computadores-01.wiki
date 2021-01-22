@@ -228,20 +228,17 @@ El circuito está formado por la **conexión en anillo** de un **registro de 8 b
 
 El retardo de la parte combinacional lo determina el camino que va desde la salida del registro hasta llegar otra vez a su entrada: 2ns (sumador) + 2n (mux) = 4ns
 
-* c) Calcula la frecuencia máxima de funcionamiento a la que podría funcionar (0.5)
+* **c)** Calcula la **frecuencia máxima** de funcionamiento a la que podría funcionar (0.5)
 
-Para el cálculo de la frecuencia máxima tenemos que calcular el tiempo mínimo que transcurre desde que hay un dato estable en la entrada del registro hasta que llega un nuevo dato estable. Este tiempo es de: 4ns + 4ns = 8ns. Por tanto, la frecuencia máxima de funcionamiento es de: 1 / 8ns = 125Mhz
+Para el cálculo de la frecuencia máxima tenemos que calcular el tiempo mínimo que transcurre desde que hay un **dato estable** en la entrada del registro hasta que llega un **nuevo dato estable**. Este tiempo es de: 4ns + 4ns = 8ns. Por tanto, la frecuencia máxima de funcionamiento es de: 1 / 8ns = **125Mhz**
 
-
-* d) Si inicialmente todas las señales están a 0, indica el valor del registro transcurridos 3 ciclos de reloj. La señal Sel está todo el tiempo a 0 (0.5)
+* **d)** Si inicialmente todas las señales están a 0, indica el valor del registro transcurridos **3 ciclos de reloj**. La señal Sel está todo el tiempo a 0 (0.5)
 
 Como la señal sel está a 0, lo que llega a la entrada del registro es su propio valor incrementado en una unidad (configuración típica en anillo). Por tanto, en el primer ciclo se captura un 1, en el segundo un 2 y en el tercero habrá un 3
 
-* e) ¿Qué ocurre cuando Sel se pone a 1 durante varios ciclos de reloj? (0.5)
+* **e)** ¿Qué ocurre cuando Sel se pone a 1 durante varios ciclos de reloj? (0.5)
 
-  Cuando sel se pone a 1, lo que llega a la entrada del registro es un 0, por lo que el registro se inicialice. Mientras sel valga 1, el registro valdrá 0
-
-TODO
+  Cuando sel se pone a 1, lo que llega a la entrada del registro es un **0**, por lo que el registro se inicializa. Mientras sel valga 1, el registro valdrá 0
 
 ## Solución
 
