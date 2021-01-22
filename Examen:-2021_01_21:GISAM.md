@@ -82,8 +82,43 @@ Dado el siguiente circuito
 * d) Si inicialmente todas las señales están a 0, indica el valor del registro transcurridos **3 ciclos de reloj**. La señal Sel está todo el tiempo a 0 (0.5)
 * e) ¿Qué ocurre cuando Sel se pone a 1 durante varios ciclos de reloj? (0.5)
 
+### Pregunta 4 (2.5 Puntos): NanoRisc-V
 
+Se ha construido el **procesador NanoRISC-V monociclo** cuyo esquema se muestra en la figura. El ingeniero Hardware nos ha proporcionado los siguientes datos sobre los componentes usados:
 
+| Componente                | Retardo |
+|---------------------------|---------|
+|  Memoria de instrucciones | 170ps   |
+|  Sumador                  | 20ps    |
+|  ALU                      | 50ps    |
+|  Memoria de datos         | 200ps   |
+|  Banco de registros       | 80ps    | 
+|  Unidad de control        | 33ps    |
+
+Para el resto de componentes supondremos que su **retardo es despreciable** por lo que asumiremos un valor de 0
+
+* a) Calcular el **retardo** de cada una de las fases: Fetch, Decodificación, Ejecución, Acceso a memoria y WriteBack para las instrucciones addi, ld, sd y beq (1 pto)
+
+| Instrucción | Fetch | Decod | Ejecución | Memoria | WriteBack |
+|-------------|-------|-------|-----------|---------|-----------|
+| addi        |       |       |           |         |           |
+| ld          |       |       |           |         |           |
+| sd          |       |       |           |         |           |
+| beq         |       |       |           |         |           |
+
+* b) Indicar cuál es la **instrucción crítica** y calcular la **frecuencia máxima** de funcionamiento (0.5)
+
+* c) El ingeniero hardware nos ofrece la posibilidad de incluir una **unidad de control** muchísimo más rápida que la actual, con un retardo de sólo 5ps. ¿Cuánto se mejora el rendimiento del procesador? (0.5)
+
+* d) Calcular la **frecuencia máxima** de funcionamiento si ahora utilizamos la versión **Multiciclo** del NanoRISC-V, con los mismos datos de la tabla inicial, y suponiendo que el resto de componentes tienen un retardo igual a 0 (0.5)
+
+#### Figura del Risc-V Monociclo
+
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2021-01-21-Examen-ASA2/P4-monociclo.png)
+
+#### Figura del Risc-V Multiciclo
+
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2021-01-21-Examen-ASA2/P4-multiciclo.png)
 
 ## Solución comentada
 
