@@ -57,7 +57,7 @@ En estas soluciones se ha puesto lo que se supone que un **estudiante con conoci
 
 El **programa de pruebas** que se está usando es el **mismo** para las dos implementaciones, lógicamente. Si se usasen programas diferentes, no se podrían hacer comparaciones en las mismas condiciones. Como las dos implementaciones tienen el mismo juego de instrucciones, las dos pueden ejecutar sin problemas el código máquina obtenido a través del compilador. Es decir, que el **ejecutable es el mismo**
 
-* a) Calcula el**número de ciclos de reloj** total que tarda cada arquitectura en ejecutar el programa de pruebas (0.5)
+* a) Calcula el **número de ciclos de reloj** total que tarda cada arquitectura en ejecutar el programa de pruebas (0.5)
 
   Para calcular el número de ciclos que tarda cada arquitectura tendremos que **sumar el número de ciclos** que tarda **cada una** de las instrucciones que se ejecutan. En cada arquitectura las instrucciones tardan un número distinto de ciclos. Esto lo hacemos **multiplicando** el **Número de instrucciones de cada tipo** por su **CPI** y los **sumamos**. I es el número total de instrucciones del programa de prueba: 500
 
