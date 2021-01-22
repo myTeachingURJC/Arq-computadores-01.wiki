@@ -161,18 +161,18 @@ Al ejecutar las instrucciones `add` y `sub`, hay un acceso a memoria, para leer 
 **COMENTARIOS**: Este resultado es coherente. Si nos saliese por ejemplo un valor de 3, que es menor al número de instrucciones, sabríamos que habría algún error en algún sitio: para ejecutar el programa al menos debe haber 4 accesos a memoria para leer las instrucciones
 
 
-* c) Calcula el **tráfico total en bytes** que se intercambian el procesador y la memoria principal (1)
+* **c)** Calcula el **tráfico total en bytes** que se intercambian el procesador y la memoria principal (1)
 
 A partir del **formato de las instrucciones**, vemos que tienen un tamaño de **40 bits** (5 bytes). El tráfico generado para la **lectura de las instrucciones** es de 4 * 5 = 20 bytes.  Las **variables** de memoria son de **32 bits** (4 bytes). En todas las instrucciones se lee o escribe una variable, por lo que se transfieren 4 * 4 = 16 bytes
 
 Por tanto, el **tráfico total** es de: 20 + 16 = **36 bytes**
 
 
-* d) Supón que las variables a,b,c y g están situadas consecutivamente en la memoria, a partir de la dirección **0x2C008400**, escribe el código máquina del programa del apartado a (0.5)
+* **d)** Supón que las variables a,b,c y g están situadas consecutivamente en la memoria, a partir de la dirección **0x2C008400**, escribe el código máquina del programa del apartado a (0.5)
 
 **COMENTARIOS**: Pensamos primero en cómo están situadas las variables en la memoria. Sabemos que son variables de 32 bits, por lo que ocuparán 4 bytes. Las memorias se direccionan por bytes, por lo que si la primera variable está en la dirección **0x2C008400**, las siguientes estarán 4 bytes más arriba cada una de ellas: **0x2C008404** (b), **0x2C008408** (c) y **0x2C00840C** (g)
 
-Cada instrucción consta de su código de operación, el número del registro que usa y la dirección a la que accede (la variable). En todas las instrucciones se usa el registro x1, que se codifica en 4 bits como 0001. Si lo ponemos en hexadecimal sería: 0x1
+Cada instrucción consta de su **código de operación**, el **número del registro** que usa y la **dirección** a la que accede (la variable). En todas las instrucciones se usa el registro x1, que se codifica en 4 bits como 0001. Si lo ponemos en hexadecimal sería: 0x1
 
 En esta table se muestran las instrucciones descompuestas en sus diferentes campos:
 
