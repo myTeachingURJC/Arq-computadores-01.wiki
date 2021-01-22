@@ -277,7 +277,7 @@ Como la señal sel está a 0, lo que llega a la entrada del registro es su propi
 
   Cuando sel se pone a 1, lo que llega a la entrada del registro es un **0**, por lo que el registro se inicializa. Mientras sel valga 1, el registro valdrá 0
 
-### Pregunta 4 (2.5 Puntos): NanoRisc-V
+### Pregunta 4: NanoRisc-V
 
 **COMENTARIOS**: Se nos proporciona el esquema del NanoRisc-V Monociclo, que hemos usado en las clases. Lo primero es analizar el esquema y comprobar si hay alguna variación con respecto a lo que hemos usado normalmente. Las preguntas se responden justificándolo según este esquema
 
