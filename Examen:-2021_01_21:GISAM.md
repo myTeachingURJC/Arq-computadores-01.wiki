@@ -14,6 +14,7 @@
   * [Pregunta 2: (2.5 puntos): Repertorio de instrucciones](#pregunta-2-25-puntos-repertorio-de-instrucciones)  
 * [Solución comentada](#soluci%C3%B3n-comentada) 
   * [Pregunta 1: Rendimiento](#pregunta-1-rendimiento)  
+  * [Pregunta 2: Repertorio de instrucciones](#pregunta-2-repertorio-de-instrucciones)  
 * [Solución](#soluci%C3%B3n)
 * [Autores](#autores)
 * [Licencia](#licencia)
