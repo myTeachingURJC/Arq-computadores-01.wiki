@@ -183,7 +183,7 @@ En esta table se muestran las instrucciones descompuestas en sus diferentes camp
 | sub x1, c     | 0x2C008408| 0x1      | 0xB    | 0x2C0084081B   |
 | store x1, b   | 0x2C00840C| 0x1      | 0xF    | 0x2C00840C1F   |
 
-El **programa* en **código máquina** es, por tanto:
+El **programa** en **código máquina** es, por tanto:
 
 ```
 0x2C0084001A
