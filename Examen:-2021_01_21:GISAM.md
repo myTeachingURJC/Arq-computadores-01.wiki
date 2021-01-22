@@ -73,7 +73,7 @@ El **programa de pruebas** que se está usando es el **mismo** para las dos impl
 
   **COMENTARIOS**: Cada instrucción tarda un número de ciclos diferente, que en el enunciado me lo han dado en forma de tabla. Sin embargo, cuando hablamos de **CPI de una arquitectura** nos referimos a su valor medio. El número de ciclos, que en media, tiene las instrucciones.
 
-El CPI lo calculamos dividiendo el **número de ciclos totales** empleados en la **ejecución+* del programa de prueba, **dividido** entre el **número total de instrucciones** que tiene
+El CPI lo calculamos dividiendo el **número de ciclos totales** empleados en la **ejecución** del programa de prueba, **dividido** entre el **número total de instrucciones** que tiene
 
  * **Arquitectura 1**: CPI1 = ciclos1 / I = 1100 / 500 =  **2.2**
  * **Arquitectura 2**: CPI2 = ciclos2 / I = 950 / 500 = **1.9**
@@ -82,27 +82,31 @@ El CPI lo calculamos dividiendo el **número de ciclos totales** empleados en la
 
 * **c)** Calcula el **tiempo de CPU total** que tarda cada carquitectura en ejecutar el programa de pruebas (0.5)
 
-El tiempo de CPU es número de ciclos totales multiplicado por el periodo de cada ciclo
+ **COMENTARIOS**: Lo que nos están pidiendo es: "¿Cuanto tiempo tarda cada computador en ejecutar el programa de pruebas?". Y este es el **criterio DEFINITIVO** para saber cuál de los dos es mejor: el que tarde menos tiempo. Al final, el tiempo es lo más imporatante: si un computador ejecuta el mismo programa en menos tiempo, será mejor
+
+El **tiempo de CPU** se calcula multiplicando el **número de ciclos totales** por el **periodo** de cada ciclo, que es la inversa de la frecuencia
 
  * **Arquitectura 1**: Tcpu1 = Ciclos1 * T1 = 1100 * 1 / Frec = 1100 * 1 / 4GHz = 1100 / 4 ns = **275** ns
 
  * **Arquitectura 2**: tcpu2 = ciclos2 * T2 = 950 * 1 / Frec = 950 * 1 / 2GHz = 950 / 2 = **475** ns
 
+  **COMENTARIOS**: Ahora aquí ya sí vemos la realidad: que el computador 1 es mejor que el computador 2, porque tarde menos tiempo en ejecutar el mismo programa. Y justamente esto es lo que nos piden en el apartado anterior, pero mediante este tiempo que hemos dedicado a reflexionar, nos hemos anticipado
 
-* d) A partir de los datos obtenidos en los apartados anteriores, indica qué arquitectura es la más rápida, y cuánto más rápida es una sobre la otra (0.5)
+* **d)** A partir de los datos obtenidos en los apartados anteriores, indica qué arquitectura es la más rápida, y cuánto más rápida es una sobre la otra (0.5)
 
-Para comparar arquitecgturas usamos el rendimiento relativo:
+Para comparar arquitecturas usamos el **rendimiento relativo**:
 
 n = Rend1 / Rend2 = Tcpu2 / Tcpu1 = 475 / 275 = **1.73**
 
 La **arquitectura 1 es 1.73 veces más rápida** que la 2
 
 
-* e) Si el mismo programa de prueba se implementa en otro lenguaje de alto nivel diferente del original, y se usa un compilador también distinto, justifica si los tiempos de CPU serían exactamente los mismos o habría cambios (0.5)
+* **e)** Si el mismo programa de prueba se implementa en otro lenguaje de alto nivel diferente del original, y se usa un compilador también distinto, justifica si los tiempos de CPU serían exactamente los mismos o habría cambios (0.5)
 
-Tanto el lenguaje empleado como el compilador determinarán qué tipo de instrucciones se usan y cuántas hay en el programa de prueba. Al utilizar otro lenguaje y otro compilador, el número de instrucciones usado de cada tipo variará y por tanto los tiempos de cpu también variarán (Por ejemplo, el compilador podría generar más instrucciones de tipo D que tipo A)
+Tanto el lenguaje empleado como el compilador determinarán **qué tipo de instrucciones se usan** y cuántas hay en el programa de prueba. Al utilizar otro lenguaje y otro compilador, el número de instrucciones usado de cada tipo variará y por tanto los tiempos de cpu también variarán (Por ejemplo, el compilador podría generar más instrucciones de tipo D que tipo A)
 
-###
+  **COMENTARIOS**: Es precisamente por esto, que al evaluar el rendimiento de un computador, no sólo es importante la frecuencia a la que funcione, sino que hay más factores a tener en cuenta: el lenguaje empleado, el compilador, el programa de prueba... Esto es importante para que, como ingenieros, seamos nosotros los que tomemos la **decisión correcta** y sepamos **analizar con criterio** los datos proporcionados por un fabricante. El fabricante te dará siempre los mejores datos. Seleccionará los programas de pruebas y compiladores en los que su procesador salga ganando frente a la competencia. Pero, podría ser que al cambiar el compilador, por ejemplo, el rendimiento empeorase
+
 
 TODO
 
