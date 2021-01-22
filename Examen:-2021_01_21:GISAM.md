@@ -63,9 +63,11 @@ El **programa de pruebas** que se está usando es el **mismo** para las dos impl
 
   * **Arquitectura 1**: (I * 0.1 * 1) + (I * 0.3 * 1) + (I * 0.4 * 3) + (I * 0.2 * 3) =  **1100 ciclos**
 
+   **COMENTARIOS**: Cada término entre paréntesis se corresponde con el **número de instrucciones de cada tipo**. El primero son los ciclos que tardan las instrucciones de **tipo A**, el segundo las de **tipo B**, luego las de **tipo C** y finalmente las de **tipo C**. El número de instruccion de un tipo se obtiene multiplicando I por su porcentaje
+
   * **Arquitectura 2**: (I * 0.1 * 1) + (I * 0.3 * 2) + (I * 0.4 * 2) + (I * 0.2 * 2) = **950 ciclos**
 
-  **COMENTARIOS**: Aunque no se pide en este apartado, tras obtener unos resultados hay que pararse a reflexionar sobre ellos, para ver si tienen sentido o no, y entender bien lo que se ha obtenido. La **arquitectura 1** tiene que emplear **más ciclos** de reloj que la arquitectura 2, por lo que, a priori, parece que es más lenta. Sin embargo, para determinar si una arquitectura es mejor que otra, no se usa este criterio aislado. Hay que tener en cuenta no sólo el número de ciclos de reloj, sino también la frecuencia de funcionamiento
+  **COMENTARIOS**: Aunque no se pide en este apartado, tras obtener unos resultados siempre hay que pararse a reflexionar sobre ellos, para ver si tienen sentido o no, y entender bien lo que se ha obtenido. La **arquitectura 1** tiene que emplear **más ciclos** de reloj que la arquitectura 2, por lo que, a priori, parece que es más lenta. Sin embargo, para determinar si una arquitectura es mejor que otra, no se usa este criterio aislado. Hay que tener en cuenta no sólo el número de ciclos de reloj, sino también la frecuencia de funcionamiento
 
 * b) Calcula el CPI de cada arquitectura (0.5)
 
@@ -79,6 +81,8 @@ El CPI lo calculamos dividiendo el número de ciclos totales empleados en la eje
 El tiempo de CPU es número de ciclos totales multiplicado por el periodo de cada ciclo
 
  * **Arquitectura 1**: Tcpu1 = Ciclos1 * T1 = 1100 * 1 / Frec = 1100 * 1 / 4GHz = 1100 / 4 ns = **275** ns
+
+ 
 
  * **Arquitectura 2**: tcpu2 = ciclos2 * T2 = 950 * 1 / Frec = 950 * 1 / 2GHz = 950 / 2 = **475** ns
 
