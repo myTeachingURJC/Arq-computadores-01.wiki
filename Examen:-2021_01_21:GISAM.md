@@ -41,7 +41,7 @@ Para **comparar** ambas arquitecturas se utiliza un **programa de pruebas** en u
 
 Responde a las siguientes preguntas:
 
-* a) Calcula el número de ciclos de reloj total que tarda cada arquitectura en ejecutar el programa de pruebas (0.5)
+* a) Calcula el **número de ciclos de reloj** total que tarda cada arquitectura en ejecutar el programa de pruebas (0.5)
 * b) Calcula el CPI de cada arquitectura (0.5)
 * c) Calcula el tiempo de CPU total que tarda cada carquitectura en ejecutar el programa de pruebas (0.5)
 * d) A partir de los datos obtenidos en los apartados anteriores, indica qué arquitectura es la más rápida, y cuánto más rápida es una sobre la otra (0.5)
@@ -49,17 +49,23 @@ Responde a las siguientes preguntas:
 
 ## Solución comentada
 
-Además de las soluciones del problema, lo que se esperaría que un estudiante con suficientes conocimientos contestaría, se han añadido **comentarios adicionales** para explicar y reforzar la teoría. Esto es muy útil para repasar y asentar los conocimientos cuando se está preparando un examen
+En estas soluciones se ha puesto lo que se supone que un **estudiante con conocimientos suficientes** debería escribir para tener la respuesta correcta: el **resultado** y la **justificación** de ese resultado. Además, se han incluido **comentarios adicionales**, que no serían parte de la solución, para aclarar conceptos y ayudar en la asimilación del conocimiento cuando se estén preparando los exámenes. También se incluyen algunos de los **razonamientos** y **decisiones** que tiene que tomar el estudiante y que deben ocurrir en su cabeza 
 
 ### Pregunta 1: Rendimiento 
 
-* a) Calcula el número de ciclos de reloj total que tarda cada arquitectura en ejecutar el programa de pruebas (0.5)
+**COMENTARIOS**: Antes de responder, hay que entender el contexto del enunciado. **Pensar** sobre él, para aclarar todas las dudas. Porque, aunque se haya estudiado mucho, **SIEMPRE habrá dudas**. El estudiante tiene que aprender a resolver estas dudas y a aclarar las ideas, para poder así dar una respuesta coherente y con seguridad. Una gran parte de la resolución del examen es justamente esto
 
-  Hay que multiplicar el Número de instrucciones de cada tipo por su CPI y sumarlo. I es el número total de instrucciones del programa de prueba: 500
+El **programa de pruebas** que se está usando es el **mismo** para las dos implementaciones, lógicamente. Si se usasen programas diferentes, no se podrían hacer comparaciones en las mismas condiciones. Como las dos implementaciones tienen el mismo juego de instrucciones, las dos pueden ejecutar sin problemas el código máquina obtenido a través del compilador. Es decir, que el **ejecutable es el mismo**
+
+* a) Calcula el**número de ciclos de reloj** total que tarda cada arquitectura en ejecutar el programa de pruebas (0.5)
+
+  Para calcular el número de ciclos que tarda cada arquitectura tendremos que **sumar el número de ciclos** que tarda **cada una** de las instrucciones que se ejecutan. En cada arquitectura las instrucciones tardan un número distinto de ciclos. Esto lo hacemos **multiplicando** el **Número de instrucciones de cada tipo** por su **CPI** y los **sumamos**. I es el número total de instrucciones del programa de prueba: 500
 
   * **Arquitectura 1**: (I * 0.1 * 1) + (I * 0.3 * 1) + (I * 0.4 * 3) + (I * 0.2 * 3) =  **1100 ciclos**
 
   * **Arquitectura 2**: (I * 0.1 * 1) + (I * 0.3 * 2) + (I * 0.4 * 2) + (I * 0.2 * 2) = **950 ciclos**
+
+  **COMENTARIOS**: Aunque no se pide en este apartado, tras obtener unos resultados hay que pararse a reflexionar sobre ellos, para ver si tienen sentido o no, y entender bien lo que se ha obtenido. La **arquitectura 1** tiene que emplear **más ciclos** de reloj que la arquitectura 2, por lo que, a priori, parece que es más lenta. Sin embargo, para determinar si una arquitectura es mejor que otra, no se usa este criterio aislado. Hay que tener en cuenta no sólo el número de ciclos de reloj, sino también la frecuencia de funcionamiento
 
 * b) Calcula el CPI de cada arquitectura (0.5)
 
