@@ -67,6 +67,22 @@ En memoria están almacenadas las variables a, b, y c. Se quiere hacer la operac
 * b) Calcula el **número de accesos totales** a memoria que se realizan, indicando cuáles son de **lectura** y cuáles de **escritura** (0.5)
 * c) Calcula el **tráfico total** en bytes que se intercambian el procesador y la memoria principal (1)
 * d) Supón que las variables a,b,c y g están situadas consecutivamente en la memoria, a partir de la dirección **0x2C008400**, escribe el **código máquina** del programa del apartado a (0.5)
+
+### Pregunta 3 (2.5 Puntos): Circuitos lógicos
+
+Dado el siguiente circuito
+
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2021-01-21-Examen-ASA2/P3.png)
+
+* a) Explica brevemente la estructura y componentes de este circuito (0.5)
+* b) Calcula el **retardo+* de la **parte combinacional** (0.5)
+* c) Calcula la **frecuencia máxima** de funcionamiento a la que podría funcionar (0.5)
+* d) Si inicialmente todas las señales están a 0, indica el valor del registro transcurridos **3 ciclos de reloj**. La señal Sel está todo el tiempo a 0 (0.5)
+* e) ¿Qué ocurre cuando Sel se pone a 1 durante varios ciclos de reloj? (0.5)
+
+
+
+
 ## Solución comentada
 
 En estas soluciones se ha puesto lo que se supone que un **estudiante con conocimientos suficientes** debería escribir para tener la respuesta correcta: el **resultado** y la **justificación** de ese resultado. Además, se han incluido **comentarios adicionales**, que no serían parte de la solución, para aclarar conceptos y ayudar en la asimilación del conocimiento cuando se estén preparando los exámenes. También se incluyen algunos de los **razonamientos** y **decisiones** que tiene que tomar el estudiante y que deben ocurrir en su cabeza 
@@ -195,6 +211,8 @@ El **programa** en **código máquina** es, por tanto:
 **COMENTARIOS**: Durante el examen un estudiante preguntó si el código máquina había que ponerlo en binario o en hexadecimal. En el enunciado no se dice explícitamente cómo ponerlo, pero en esos casos aplicamos el **sentido común del ingeniero**: si no está especificado utilizamos lo que resulte **más sencillo**. En este caso es el hexadecimal. Si lo hacemos en binario se convierte en un pequeño infierno: hay que escribir 128 bits. La probabilidad de error es altísima
 
 **COMENTARIOS**: Gran parte del tiempo de las clases síncronas de teoría (bien presenciales o bien online) las dedico precisamente a esto: a aprender a desarrollar **el sentido común del ingeniero**. En la vida real los problemas están vagamente especificados, o se dan por supuestas muchas cosas. Es clave para el ingeniero desarrollar este sentido común (que por otro lado sólo se obtiene si se practica)
+
+### Pregunta 3: Circuitos lógicos
 
 TODO
 
