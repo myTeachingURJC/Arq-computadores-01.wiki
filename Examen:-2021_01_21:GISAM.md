@@ -127,9 +127,9 @@ En estas soluciones se ha puesto lo que se supone que un **estudiante con conoci
 
 ### Pregunta 1: Rendimiento 
 
-**COMENTARIOS**: Antes de responder, hay que entender el contexto del enunciado. **Pensar** sobre él, para aclarar todas las dudas. Porque, aunque se haya estudiado mucho, **SIEMPRE habrá dudas**. El estudiante tiene que aprender a resolver estas dudas y a aclarar las ideas, para poder así dar una respuesta coherente y con seguridad. Una gran parte de la resolución del examen es justamente esto
+**COMENTARIOS**: Antes de responder, tienes que entender el contexto del enunciado. **Pensar** sobre él, para aclarar todas las dudas. Porque, aunque se uno haya estudiado mucho, **SIEMPRE tendrá dudas**. Tienes que aprender a resolverte estas dudas y a aclararte las ideas, para poder así dar una respuesta coherente y con seguridad. Una gran parte de la resolución del examen es justamente esto
 
-El **programa de pruebas** que se está usando es el **mismo** para las dos implementaciones, lógicamente. Si se usasen programas diferentes, no se podrían hacer comparaciones en las mismas condiciones. Como las dos implementaciones tienen el mismo juego de instrucciones, las dos pueden ejecutar sin problemas el código máquina obtenido a través del compilador. Es decir, que el **ejecutable es el mismo**
+**COMENTARIOS**: El **programa de pruebas** que se está usando es el **mismo** para las dos implementaciones, lógicamente. Si se usasen programas diferentes, no se podrían hacer comparaciones en las mismas condiciones. Como las dos implementaciones tienen el **mismo juego de instrucciones**, las dos pueden ejecutar sin problemas el código máquina obtenido a través del compilador. Es decir, que el **ejecutable es el mismo** para ambos computadores
 
 * **a)** Calcula el **número de ciclos de reloj** total que tarda cada arquitectura en ejecutar el programa de pruebas (0.5)
 
@@ -224,7 +224,7 @@ Por tanto, el **tráfico total** es de: 20 + 16 = **36 bytes**
 
 * **d)** Supón que las variables a,b,c y g están situadas consecutivamente en la memoria, a partir de la dirección **0x2C008400**, escribe el código máquina del programa del apartado a (0.5)
 
-**COMENTARIOS**: Pensamos primero en cómo están situadas las variables en la memoria. Sabemos que son variables de 32 bits, por lo que ocuparán 4 bytes. Las memorias se direccionan por bytes, por lo que si la primera variable está en la dirección **0x2C008400**, las siguientes estarán 4 bytes más arriba cada una de ellas: **0x2C008404** (b), **0x2C008408** (c) y **0x2C00840C** (g)
+**COMENTARIOS**: Pensamo primero en cómo están situadas las variables en la memoria. Sabemos que son variables de 32 bits, por lo que ocuparán 4 bytes. Las memorias se direccionan por bytes, por lo que si la primera variable está en la dirección **0x2C008400**, las siguientes estarán 4 bytes más arriba cada una de ellas: **0x2C008404** (b), **0x2C008408** (c) y **0x2C00840C** (g)
 
 Cada instrucción consta de su **código de operación**, el **número del registro** que usa y la **dirección** a la que accede (la variable). En todas las instrucciones se usa el registro x1, que se codifica en 4 bits como 0001. Si lo ponemos en hexadecimal sería: 0x1
 
@@ -246,7 +246,7 @@ El **programa** en **código máquina** es, por tanto:
 0x2C00840C1F
 ```
 
-**COMENTARIOS**: Durante el examen un estudiante preguntó si el código máquina había que ponerlo en binario o en hexadecimal. En el enunciado no se dice explícitamente cómo ponerlo, pero en esos casos aplicamos el **sentido común del ingeniero**: si no está especificado utilizamos lo que resulte **más sencillo**. En este caso es el hexadecimal. Si lo hacemos en binario se convierte en un pequeño infierno: hay que escribir 128 bits. La probabilidad de error es altísima
+**COMENTARIOS**: Durante el examen un estudiante preguntó si el código máquina había que ponerlo en binario o en hexadecimal. En el enunciado no se dice explícitamente cómo ponerlo. Por ello aplicamos el **sentido común del ingeniero**: si no está especificado utilizamos lo que resulte **más sencillo**. En este caso es el hexadecimal. Si lo hacemos en binario se convierte en un pequeño infierno: hay que escribir 128 bits. La probabilidad de error es altísima
 
 **COMENTARIOS**: Gran parte del tiempo de las clases síncronas de teoría (bien presenciales o bien online) las dedico precisamente a esto: a aprender a desarrollar **el sentido común del ingeniero**. En la vida real los problemas están vagamente especificados, o se dan por supuestas muchas cosas. Es clave para el ingeniero desarrollar este sentido común (que por otro lado sólo se obtiene si se practica)
 
