@@ -10,6 +10,7 @@
 ## Contenido
 
 * [Enunciado](#enunciado)  
+  * [Pregunta 1: (2.5 puntos): Rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-2021_01_21:GISAM#pregunta-1-25-puntos-rendimiento)  
 * [Solución comentada](#soluci%C3%B3n-comentada) 
   * TODO
 * [Solución](#soluci%C3%B3n)
