@@ -63,10 +63,10 @@ La **operación de suma** realiza la operación: `Reg = Reg + dato`, y la de res
 
 En memoria están almacenadas las variables a, b, y c. Se quiere hacer la operación `g = a - b - c` , dejando el resultado en la variable de memoria g. **Supón** que los **registros** del computador están **inicialmente a 0**
 
-* a) Escribe un fragmento de programa en el ensamblador de este computador que realice esta operación (0.5)
-* b) Calcula el número de accesos totales a memoria que se realizan, indicando cuáles son de lectura y cuáles de escritura (0.5)
-* c) Calcula el tráfico total en bytes que se intercambian el procesador y la memoria principal (1)
-* d) Supón que las variables a,b,c y g están situadas consecutivamente en la memoria, a partir de la dirección **0x2C008400**, escribe el código máquina del programa del apartado a (0.5)
+* a) Escribe un **fragmento de programa** en el ensamblador de este computador que realice esta operación (0.5)
+* b) Calcula el **número de accesos totales** a memoria que se realizan, indicando cuáles son de **lectura** y cuáles de **escritura** (0.5)
+* c) Calcula el **tráfico total** en bytes que se intercambian el procesador y la memoria principal (1)
+* d) Supón que las variables a,b,c y g están situadas consecutivamente en la memoria, a partir de la dirección **0x2C008400**, escribe el **código máquina** del programa del apartado a (0.5)
 ## Solución comentada
 
 En estas soluciones se ha puesto lo que se supone que un **estudiante con conocimientos suficientes** debería escribir para tener la respuesta correcta: el **resultado** y la **justificación** de ese resultado. Además, se han incluido **comentarios adicionales**, que no serían parte de la solución, para aclarar conceptos y ayudar en la asimilación del conocimiento cuando se estén preparando los exámenes. También se incluyen algunos de los **razonamientos** y **decisiones** que tiene que tomar el estudiante y que deben ocurrir en su cabeza 
@@ -140,11 +140,14 @@ Tanto el lenguaje empleado como el compilador determinarán **qué tipo de instr
 **COMENTARIOS**: Para implementar los cálculos intermedios necesitamos usar un registro. Como no nos dan restricciones, podemos usar el registro que queramos, como por ejemplo el x1 (pero sería válido cualquier otro, incluso el x0, porque no me están diciendo que en esta arquitectura el registro x0 sea 0, como ocurre en los RISC-V)
 
 ```
-add x1, a   #-- x1 = 0 + a
+add x1, a   #-- x1 = 0 + a, porque x1 inicialmente vale 0
 sub x1, b   #-- x1 = x1 - b
 sub x1, c   #-- x1 = x1 - c
 store x1, g #-- Almacenar x1 en g
 ```
+
+* **b)** Calcula el **número de accesos totales** a memoria que se realizan, indicando cuáles son de **lectura** y cuáles de **escritura** (0.5)
+
 
 TODO
 
