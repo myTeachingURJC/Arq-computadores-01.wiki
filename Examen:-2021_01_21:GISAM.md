@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2021-01-21-Examen-ASA2/Portada/Portada.png)
 
 # Examen convocatoria ordinaria: 2021-01-21. GISAM
 
