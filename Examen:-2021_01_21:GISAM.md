@@ -21,7 +21,30 @@
 
 El examen se ha realizado a través de Aula virtual
 
+### Pregunta 1 (2.5 puntos): Rendimiento 
 
+Se tienen dos implementaciones, 1 y 2, del **mismo juego de instrucciones**. El repertorio tiene **cuatro clases** de instrucciones: de tipo A, de tipo B, de tipo C y de tipo D. La frecuencia de reloj y el CPI de cada implementación se muestran en la siguiente tabla:
+
+ |    | Fr     |   CPI A |  CPI B |  CPI C  |  CPI D |
+ |----|--------|---------|--------|---------|--------|
+ |  1 |  4 GHz |   1     |   1    |   3     |   3    |
+ |  2 |  2 GHz |   1     |   2    |   2     |   2    |
+ 
+	
+Para **comparar** ambas arquitecturas se utiliza un **programa de pruebas** en un lenguaje de alto nivel, que al compilarlo genera un total de 500 instrucciones, repartidas de la siguiente forma:
+
+    10% clase A
+    30% clase B
+    40% clase C
+    20% clase D
+
+Responde a las siguientes preguntas:
+
+* a) Calcula el número de ciclos de reloj total que tarda cada arquitectura en ejecutar el programa de pruebas (0.5)
+* b) Calcula el CPI de cada arquitectura (0.5)
+* c) Calcula el tiempo de CPU total que tarda cada carquitectura en ejecutar el programa de pruebas (0.5)
+* d) A partir de los datos obtenidos en los apartados anteriores, indica qué arquitectura es la más rápida, y cuánto más rápida es una sobre la otra (0.5)
+* e) Si el mismo programa de prueba se implementa en otro lenguaje de alto nivel diferente del original, y se usa un compilador también distinto, justifica si los tiempos de CPU serían exactamente los mismos o habría cambios (0.5)
 
 
 ## Solución comentada
