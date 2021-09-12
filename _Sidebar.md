@@ -1,6 +1,7 @@
 ### [Página principal](https://github.com/myTeachingURJC/Arq-computadores-01/wiki)
 
 ---
+### [Sesiones de Laboratorio](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki)
 
 ## Sesiones de Teoría
 
@@ -30,4 +31,3 @@
 [Tema 2: Sesiones S3 y S4](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-2:-Soluciones-a-los-ejercicios)  
 [Tema 3: Sesiones S5 y S6](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-3:-Soluciones-a-los-ejercicios)  
  
-### [Sesiones de Laboratorio](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki)
