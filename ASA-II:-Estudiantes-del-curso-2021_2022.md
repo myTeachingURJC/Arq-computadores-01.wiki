@@ -1,6 +1,9 @@
 # Asignatura ASA-II
 
-En el curso 2021-2022 la docencia es híbrida
+En el curso 2021-2022 la docencia es híbrida. Un grupo es presencial durante una semana, y la siguiente asiste en remoto. Ambos grupos se alternan
+
+* **Aula L3.203**. Aforo Covid: 28
+* Total matriculados: 31
 
 ## Grupo 1: Semanas impares
 
