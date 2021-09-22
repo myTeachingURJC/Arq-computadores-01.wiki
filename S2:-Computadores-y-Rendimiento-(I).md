@@ -187,6 +187,16 @@ Y finalmente el **programa ensamblador** lo convierte a **código máquina** par
 
 Es este código máquina el que se almacena en la **memoria principal**
 
+Típicamente el código máquina lo representamos mediante números en **hexadecimal** para facilitar su lectura. Así, el programa anterior tendría esta pinta:
+
+```
+00B502B3
+40C68333
+03230313
+00628533
+00008067
+```
+
 ## Ventajas de los lenguajes de alto nivel
 
 Los lenguajes de alto nivel nos ofrecen muchas ventajas:
