@@ -32,7 +32,7 @@
 
 ## Introducción
 
-Un aspecto muy importante de los procesadores es su **rendimiento**. No sólo queremos que funcionen bien, sino que funcionen a la **máxima velocidad posible**. Estudiaremos cuáles son los **aspectos** que influyen en el rendimiento de un procesador y cómo **comparar** diferentes computadores para determinar cuál es **mejor**
+Un aspecto muy importante de los procesadores es su **rendimiento**. No sólo queremos que funcionen bien, sino que funcionen a la **máxima velocidad posible**. Estudiaremos cuáles son los **aspectos** que influyen en el rendimiento de un procesador y cómo **comparar** diferentes computadores para determinar cuál es **mejor**. En esta primera parte nos centraremos en explicar **ideas generales** para tener intuición sobre todos los niveles y la complejidad que hay en los computadores. Y saber a grandes rasgos **cómo mejorar el rendimiento**
 
 ## Las 8 Grandes Ideas en la Arquitectura de los Computadores
 
