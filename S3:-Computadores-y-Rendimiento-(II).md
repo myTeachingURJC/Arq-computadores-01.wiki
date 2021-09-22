@@ -243,5 +243,25 @@ b) ¿Cuantas instrucciones ha ejecutado en total?
 
 Seguimos con el procesador **P3** de los ejercicios 3 y 4. Queremos que la ejecución del programa indicado en el ejercicio 4 se **reduzca** en un **30%**, pero esto genera un **incremento del 20%** en el **CPI**. ¿Cual debe ser la nueva **frecuencia de reloj** para conseguir esta reducción del **tiempo de ejecución**?
 
+## Lecturas del libro de referencia
 
+Os propongo que leais estas páginas del libro de referencia: "Computer Organization and Design. Hardware/Software interface. Risc-V"
+
+* **Apartado 1.6**: Performance (Pag 28-40)
+
+# Autores
+
+* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 
