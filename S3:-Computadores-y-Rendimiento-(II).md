@@ -21,6 +21,7 @@
     * [Ejemplo](#ejemplo-1)
   * [Entendiendo el rendimiento de un programa](#entendiendo-el-rendimiento-de-un-programa)
     * [Ejemplo](#ejemplo-2)
+* [Lecturas del libro de referencia](#lecturas-del-libro-de-referencia)
 * [Ejercicios](#ejercicios)  
 * [Autores](#autores)
 * [Licencia](#licencia)
