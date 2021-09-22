@@ -10,6 +10,7 @@
 
 ## Contenido
 
+* [Introducción](#introducci%C3%B3n)
 * [Rendimiento](#rendimiento)
   * [Definiendo el rendimiento](#definiendo-el-rendimiento)  
     * [Ejercicio de ejemplo](#ejercicio-de-ejemplo)
@@ -26,6 +27,10 @@
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
+
+## Introducción
+
+
 
 ## Rendimiento
 
