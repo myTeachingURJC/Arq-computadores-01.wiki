@@ -25,11 +25,10 @@
   * [Del lenguaje de alto nivel al código máquina](#del-lenguaje-de-alto-nivel-al-c%C3%B3digo-m%C3%A1quina)  
   * [Ventajas de los lenguajes de alto nivel](#ventajas-de-los-lenguajes-de-alto-nivel)  
 * [Lecturas del libro de referencia](#lecturas-del-libro-de-referencia)
-* [Ejercicios](#ejercicios)  
+* [Resolución de los Ejercicios de Prácticas](#resoluci%C3%B3n-de-los-ejercicios-de-practicas)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
-
 
 ## Introducción
 
