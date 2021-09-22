@@ -1,10 +1,8 @@
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S01/Portada/portada.png)
 
-# Sesión de Teoría 2: Computadores y Rendimiento
+# Sesión de Teoría 2: Computadores y Rendimiento (Parte I)
 
 * **Tiempo**: 2h  
-* **Fecha**: Lunes, 19 de Octubre de 2020
-* **Dispositivas**: [Introducción. Conceptos básicos de computadores (PDF)](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/01_Intro.pdf) 
 * **Objetivos de la sesión**:
   * Comprender el contexto de los computadores y sus abstracciones
   * Concepto de Rendimiento
