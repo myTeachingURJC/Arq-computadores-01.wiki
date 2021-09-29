@@ -72,7 +72,7 @@ Aplicando la **ecuación 5**:
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S02/Ejercicio-04-2.png)
 
-El numero de instrucciones ejecutadas de aproximadamente **18.2 Billones**
+El numero de instrucciones ejecutadas es de aproximadamente **18.2 Billones**
 
 ### Ejercicio 5
 
