@@ -112,7 +112,7 @@ El tiempo dentro del procesador se mide en **ciclos de reloj**. Al ejecutarse un
 
 #### Ejercicios de ejemplo
 
-* **Ejemplo 1**: Un computador funciona a la **frecuencia de 1Ghz**. Se ejecuta programa que tarda **30 ciclos** de reloj. ¿Cuanto tiempo tarda el programa en ejecutarse?)
+* **Ejemplo 1**: Un computador funciona a la **frecuencia de 1Ghz**. Se ejecuta un programa que tarda **30 ciclos** de reloj. ¿Cuanto tiempo tarda el programa en ejecutarse?)
 
 Aplicando la **fórmula 4** directamente, usando los **30 ciclos** de reloj y la **frecuencia del reloj**, obtenemos que el programa tarda **30ns** en ejecutarse
 
