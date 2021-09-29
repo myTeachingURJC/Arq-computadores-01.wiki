@@ -258,6 +258,12 @@ Os propongo que leais estas páginas del libro de referencia: "Computer Organiza
 
 * **Apartado 1.6**: Performance (Pag 28-40)
 
+## Resolución de los Ejercicios de PRACTICAS
+
+Resolución de los [ejercicios de la sesión 2 de Prácticas](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1) 
+ 
+**Recuerda** que las [soluciones están disponibles](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios#sesi%C3%B3n-2), por si las quieres ver por tu cuenta
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
