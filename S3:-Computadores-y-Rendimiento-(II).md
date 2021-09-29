@@ -7,6 +7,7 @@
   * Concepto de Rendimiento
   * Cálculo del rendimiento relativo para comparar computadores
   * Entender los factores que impactan en el rendimiento
+  * Corrección de Ejercicios de Prácticas (Sesión L2)
 
 ## Contenido
 
