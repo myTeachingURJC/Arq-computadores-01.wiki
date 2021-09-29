@@ -31,7 +31,9 @@
 
 ## Introducción
 
-TODO
+En esta segunda parte vamos a empezar a **calcular el rendimiento** para poder comparar computadores. Introduciremos las **ecuaciones** necesarias y haremos **ejercicios** de cómo aplicarlas correctamente
+
+El tiempo restante lo usaremos para **corregir** algunos de los ejercicios de la **sesión de Prácticas L2**
 
 ## Rendimiento
 
