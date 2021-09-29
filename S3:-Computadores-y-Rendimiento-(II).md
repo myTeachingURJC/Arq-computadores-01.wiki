@@ -203,7 +203,7 @@ La **secuencia de código 2** es más rápida porque tiene un **CPI menor**
 
 El **rendimiento** de un programa depende de estos **4 factores**:
 
-* **Algoritmo**: Determina el **número de líneas** del programa fuente, escrito en un **lenguaje de alto nivel**.  Y por tanto determina el **número de instrucciones**. Unos algoritmos requieren más instrucciones, y otros menos. El algoritmos posiblemente también afecta al **CPI** favoreciendo instrucciones más rápidos o más lentas. Por ejemplo, las divisiones son en general más lentas. Y el algoritmo puede utilizar muchas diviciones. Otro algoritmo utilizará menos
+* **Algoritmo**: Determina el **número de líneas** del programa fuente, escrito en un **lenguaje de alto nivel**.  Y por tanto determina el **número de instrucciones**. Unos algoritmos requieren más instrucciones, y otros menos. El algoritmos posiblemente también afecta al **CPI** favoreciendo instrucciones más rápidos o más lentas. Por ejemplo, las divisiones son en general más lentas. Y el algoritmo puede utilizar muchas divisiones. Otro algoritmo utilizará menos
 
 * **Lenguaje de programación**: Un mismo algoritmo se puede implementar en diferentes lenguajes de programación. Según el lenguaje elegido, el **número de instrucciones** que se generarán será diferente. También afecta al **CPI**
 
