@@ -91,6 +91,12 @@ Aplicamos directamente la **ecuación 3**, colocando los tiempos que tarda en ej
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Solucion-01.png)
 
 
+#### Unidades del rendimiento
+
+En su forma general, las unidades en la que se mide el rendimiento son **Programas por segundo**: La cantidad de veces que se puede ejecutar el **programa de prueba** en 1 segundo
+
+También se pueden usar como unidades el número de **instrucciones por sengundo** (inst/seg). Se entiende por instrucciones las que ejecuta la CPU (código máquina). Para calcular el rendimiento en instrucciones/seg basta con suponer que **el programa de pruebas tiene una única instrucción**
+
 ### El reloj del sistema
 
 Todos los **procesadores**, y la mayoría de los **circuitos digitales**, utilizan una **señal digital** de referencia que llamamos **reloj** (o también reloj del sistema)
