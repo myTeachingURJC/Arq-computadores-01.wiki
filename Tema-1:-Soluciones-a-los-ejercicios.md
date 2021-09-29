@@ -4,7 +4,7 @@
 
 ## Contenido
 
-* [Sesión 2: Computadores y rendimiento](#sesi%C3%B3n-2-computadores-y-rendimiento)  
+* [Sesión 3: Computadores y rendimient (II)](#sesi%C3%B3n-3-computadores-y-rendimiento-ii)  
   * [Ejercicio 1](#ejercicio-1)  
   * [Ejercicio 2](#ejercicio-2)  
   * [Ejercicio 3](#ejercicio-3)  
