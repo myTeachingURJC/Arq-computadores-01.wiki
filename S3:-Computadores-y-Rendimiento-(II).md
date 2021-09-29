@@ -15,6 +15,7 @@
 * [Rendimiento](#rendimiento)
   * [Definiendo el rendimiento](#definiendo-el-rendimiento)  
     * [Ejercicio de ejemplo](#ejercicio-de-ejemplo)
+    * [Unidades del rendimiento](#unidades-del-rendimiento)  
   * [El reloj del sistema](#el-reloj-del-sistema)  
     * [Ejercicios de ejemplo](#ejercicios-de-ejemplo)  
   * [Rendimiento de instrucción](#rendimiento-de-instrucci%C3%B3n)  
