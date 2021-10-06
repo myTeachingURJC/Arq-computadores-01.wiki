@@ -4,7 +4,7 @@
 
 ## Contenido
 
-* [Sesión 3: ISA. Repertorios CISC y RISC](#sesi%C3%B3n-3-isa-repertorios-cisc-y-risc)  
+* [Sesión 4: ISA. Repertorios CISC y RISC](#sesi%C3%B3n-4-isa-repertorios-cisc-y-risc)  
   * [Ejercicio 1](#ejercicio-1)  
   * [Ejercicio 2](#ejercicio-2)  
   * [Ejercicio 3](#ejercicio-3)  
@@ -23,9 +23,9 @@
 * [Enlaces](#enlaces)
 
 
-## Sesión 3: ISA. Repertorios CISC y RISC
+## Sesión 4: ISA. Repertorios CISC y RISC
 
-Soluciones a los ejercicios propuestos en la [sesión 3: ISA. Repertorios CISC y RISC](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S03)
+Soluciones a los ejercicios propuestos en la [sesión 4: ISA. Repertorios CISC y RISC](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04-)
 
 ### Ejercicio 1
 
