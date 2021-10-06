@@ -12,7 +12,7 @@ Teoría de **Arquitectura de Computadores** que se imparte en la asignatura **Ar
   * [S3: Computadores y rendimiento (II)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S3:-Computadores-y-Rendimiento-(II))
 * **Tema 2**: Diseño de un repertorio de instrucciones  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/02_LenguajeEnsamblador.pdf))   
   * [S4: ISA. Repertorios CISC y RISC](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04-)  
-  * [S4: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05-)  
+  * [S5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05-)  
 * **Tema 3**: El procesador([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/03_Procesador.pdf))  
   * [S5: El computador nanoRISC-V](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05)  
   * [S6: Procesador NanoRISC-V Monociclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06)
