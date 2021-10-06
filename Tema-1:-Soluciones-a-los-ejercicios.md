@@ -17,7 +17,7 @@
 
 ## Sesión 3: Computadores y rendimiento (II)
 
-Soluciones a los ejercicios propuestos en la [sesión 2: Computadores y rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S02)
+Soluciones a los ejercicios propuestos en la [sesión 3: Computadores y rendimiento (II)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S3:-Computadores-y-Rendimiento-(II))
 
 ### Ejercicio 1
 
