@@ -232,7 +232,7 @@ El tráfico total debido a la lectura de las **instrucciones** es de 5 * 5 = **2
 
 ## Sesión 5: Modos de direccionamiento. Tipos de instrucciones
 
-Soluciones a los ejercicios propuestos en la [sesión 5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04)
+Soluciones a los ejercicios propuestos en la [sesión 5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05-)
 
 ### Ejercicio 1
 
