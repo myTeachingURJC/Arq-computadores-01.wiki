@@ -17,7 +17,7 @@
 
 ### Tema 3: El Procesador  
 
-[S5: El computador NanoRisc-V](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05)  
+[S5: El computador NanoRisc-V](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07-b)  
 [S6: Procesador NanoRISC-V Monociclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06)  
 [S7: Procesador NanoRISC-V Multiciclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07)
 
