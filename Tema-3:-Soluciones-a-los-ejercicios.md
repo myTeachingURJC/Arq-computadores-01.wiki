@@ -24,9 +24,9 @@
 * [Enlaces](#enlaces)
 
 
-## Sesión 5: El computdor NanoRISC-V
+## Sesión 6: Nivel de Electrónica digital
 
-Soluciones a los ejercicios propuestos en la [sesión 5: El computador NanoRISC-V](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05)
+Soluciones a los ejercicios propuestos en la [sesión 6: Nivel Electrónica digital](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06b)
 
 ### Ejercicio 1
 
