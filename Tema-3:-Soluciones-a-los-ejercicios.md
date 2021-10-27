@@ -10,7 +10,7 @@
   * [Ejercicio 3](#ejercicio-3)  
   * [Ejercicio 4](#ejercicio-4)  
   * [Ejercicio 5](#ejercicio-5)  
-* [Sesión 7: El computador NanoRisc-V](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07-b)  
+* [Sesión 7: El computador NanoRisc-V]()  
   * [Ejercicio 6](#ejercicio-6)  
   * [Ejercicio 7](#ejercicio-7)  
 * [Sesión 6: El procesador NanoRisc-V monociclo](#sesi%C3%B3n-6-procesador-nanorisc-v-monociclo)  
@@ -123,7 +123,12 @@ Observamos que el **periodo de la señal q** es justo **el doble** del periodo d
 
   La frecuencia máxima a la que puede funcionar es de 250Mhz, pero a través de la señal de control cnt lo que se hace es que funcione a una frecuencia 4 veces menor. Es un ejemplo de cómo hacer que un contador funcione más lentamente
 
-### Ejercicio 6
+
+## Sesión 7: El computador NanoRisc-V
+
+Soluciones correspondientes a la [Sesión 7: Computador NanoRisc-V](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07-b)  
+
+### Ejercicio 1
 
 * **Apartado a)** El retardo del camino que hay desde la salida del registro hasta su entrada es de 5ns + 5ns = 10ns. Este será el periodo mínimo para garantizar que hay una señal estable a la entrada del registro. La frecuencia rerá 1 / 10ns = 0.1 Ghz = 100Mhz
 
@@ -135,19 +140,19 @@ Observamos que el **periodo de la señal q** es justo **el doble** del periodo d
 
   Por otro lado tenemos el camino anterior, que tiene un retardo de 10ns. Nos quedamos con el mayor de ambos: 15ns. Es la manera de garantizar que ambos registros leen valores estables. Por tanto, ahora, la máxima frecuencia de funcionamiento es de 1 / 15ns = 66.7 Mhz
 
-### Ejercicio 7
+### Ejercicio 2
 
 * **Apartado a)**: El nanoRisc-v está conectado en anillo con la memoria de código. La frecuencia máxima de funcionamiento vendrá dada por el camino con retardo máximo. La lectura de cualquier instrucción tarda 10ns, sin embargo su ejecución depende del tipo que sea. Nos quedamos con el caso pero: 70ns. Por tanto, el camino crítico tendrá un retardo de 10ns + 70ns = 80ns. Y la frecuencia máxima será de: 1 / 80ns = 12.5Mhz
 
 * **Apartado b)**: Dado que se trata de un procesador monociclo, se ejecuta una instrucción en cada ciclo de reloj. Como en total hay 6 instrucciones y cada ciclo tarda 80ns, el tiempo total será de 6 * 80ns = 480ns
 
-### Ejercicio 8
-### Ejercicio 9
+### Ejercicio 3
+### Ejercicio 4
 
 
 TODO
 
-## Sesión 6: Procesador NanoRisc-V monociclo
+## Sesión 8: Procesador NanoRisc-V monociclo
 
 Soluciones a los ejercicios de la [Sesión 6: Procesador NanoRisc-V monociclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06)
 
