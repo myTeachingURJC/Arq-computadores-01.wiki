@@ -154,7 +154,7 @@ TODO
 
 ## Sesión 8: Procesador NanoRisc-V monociclo
 
-Soluciones a los ejercicios de la [Sesión 6: Procesador NanoRisc-V monociclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06)
+Soluciones a los ejercicios de la [Sesión 8: NanoRisc-V monociclo (I)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S08)  
 
 ### Ejercicio 1
 
