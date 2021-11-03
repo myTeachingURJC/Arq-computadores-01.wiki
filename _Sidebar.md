@@ -20,7 +20,7 @@
 [S6b: Nivel de Electrónica Digital](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06b)  
 [S7b: El computador NanoRisc-V](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07-b)  
 [S8: NanoRISC-V Monociclo (I)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S08)  
-[S7: Procesador NanoRISC-V Multiciclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07)
+[S10: Procesador NanoRISC-V Multiciclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07)
 
 ### Ejercicios de examen
 
@@ -30,7 +30,7 @@
 
 [Tema 1: Sesión S3](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-1:-Soluciones-a-los-ejercicios)  
 [Tema 2: Sesiones S4 y S5](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-2:-Soluciones-a-los-ejercicios)  
-[Tema 3: Sesiones S6 y S7](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-3:-Soluciones-a-los-ejercicios)  
+[Tema 3: Sesiones S6, S7 y S8](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-3:-Soluciones-a-los-ejercicios)  
  
 ### ESTUDIANTES
 
