@@ -24,8 +24,12 @@
 [S10: Procesador NanoRISC-V Multiciclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07)
 
 ### Tema 4: Segmentación
-[S11: Segmentación y rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S11)  
+[S11: Segmentación y rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S11)   
+S12: NanoRISC-V segmentado  
 
+### Tema 5: Jerarquía de memorias
+* TODO
+ 
 ### Ejercicios de examen
 
 [GISAM. Ordinario. 2021-Ene-21](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-2021_01_21:GISAM)  
