@@ -24,6 +24,7 @@
 [S10: Procesador NanoRISC-V Multiciclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07)
 
 ### Tema 4: Segmentación
+[S11: Segmentación y rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S11)  
 
 ### Ejercicios de examen
 
