@@ -25,7 +25,7 @@
 
 ### Tema 4: Segmentación
 [S11: Segmentación y rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S11)   
-S12: NanoRISC-V segmentado  
+[S12: NanoRISC-V segmentado](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S12)  
 
 ### Tema 5: Jerarquía de memorias
 * TODO
