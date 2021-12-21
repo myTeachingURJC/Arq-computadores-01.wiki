@@ -46,7 +46,11 @@ Soluciones a los ejercicios propuestos en la [sesión 12: NanoRISC-V segmentado]
 
 ### Ejercicio 2
 
-TODO
+* **Apartado a)** Es un RISC-V monociclo, por lo que CPI es 1. Hay 2 instrucciones, por lo que tarda 2 ciclos en completarse. Como la frecuencia es de 1Ghz, Ta = 2 * 1ns = 2 ns
+
+* **Apartado b)** La primera instrucción tarda 5 ciclos en ejecutarse, pero en ese tiempo el pipeline se ha llenado. En el siguente ciclo se completa la segunda instrucción. Por tanto, el programa tarda 6 ciclos en ejecutarse. Tb = 6 * 1/Fb = 6 * 1/Fb = 6 / 3 = 2 ns
+
+* **Apartado c)**. El rendimiento relativo es 1. Es decir, que ambos computadores tienen el mismo rendimiento al ejecutar ese programa 
 
 
 # Autores
