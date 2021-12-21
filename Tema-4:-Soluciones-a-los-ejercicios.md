@@ -29,6 +29,14 @@ La frecuencia máxima por tanto es de 1 / 800ps = 1 / 0.8 ns = 1.25 GHz
 
 * **Apartado d)** La mejora del rendimiento la calculamos aplicando la fórmula que ya conocemos: n = Tiempo monociclo/Tiempo segmentado.  El tiempo que tarda el monociclo en ejecutar las 1000 instrucciones es de: Tmono = (1000 * CPImono) / Fmono = (1000 * 1) / 800ns. El tiempo que tarda el segmentado es de Tseg = (1000 * CPIseg) / Fseg = (1000 * 1) / 2.5 =  400ns.  La mejora del rendimiento es de n = 2. La implementación segmentada es el doble de rápida que la versión monociclo
 
+## Sesión 12: NanoRisc-V segmentado
+
+Soluciones a los ejercicios propuestos en la [sesión 12: NanoRISC-V segmentado](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S12)
+
+### Ejercicio 1
+
+TODO
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
