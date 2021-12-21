@@ -53,6 +53,39 @@ Soluciones a los ejercicios propuestos en la [sesión 12: NanoRISC-V segmentado]
 
 * **Apartado c)**. El rendimiento relativo es 1. Es decir, que ambos computadores tienen el mismo rendimiento al ejecutar ese programa 
 
+### Ejercicio 3
+
+El programa de prueba está formado por 2 pseudo-instrucciones. Vamos a convertirlo primero a sus instrucciones básicas:
+
+```asm
+addi x5,x0,5
+add x6,x0,x5
+```
+
+Observamos que en este programa existe **riesgo de datos**, por lo que hay que tenerlo en cuenta en los procesadores segmentados
+
+* **Apartado a)** En el computador A, monociclo, no hay ningún problema, ya que la ejecución secuencial. Hasta que no se termina de ejecutar la primera instrucción no se pasa a la segunda. El ensamblador no tiene que modificar nada. El programa usado será el mismo. Por tanto, el programa tarda 2 ciclos. El tiempo es: Ta = 2 * 1/Fa = 2 * 1ns = 2 ns
+
+* **Apartado b)** Este mismo programa **NO funcionará correctamente** en el **computador B** debido al **riesgo de datos**. Para que funcione correctamente el ensamblador debe insertar **3 instrucciones nop**. Como NO hay adelantamiento de datos, sólo se puede resolver el problema por software. LO hará el ensamblador. El programa real a ejecutar será por tanto este:
+
+```asm
+addi x5,x0,5
+nop
+nop
+nop
+add x6,x0,x5
+``` 
+
+Este programa tarda en total 5 + 4 = 9 ciclos en ejecutarse (La primetra instrucción tarda 5 ciclos y el resto sólo 1). Tb = 9 * 1 / Fb = 9 / 3 = 3ns
+
+* **Apartado c)** En el computador C el riesgo de datos sigue existiendo, pero se soluciona exclusivamente por hardware, porque tiene adelantamiento de datos. En este caso el programa ensamblador NO tiene que añandir nada por lo que el programa a ejecutar será este:
+
+```asm
+addi x5,x0,5
+add x6,x0,x5
+```
+
+El tiempo que tarda el programa en ejecutarse es: Tc = 6 * 1/Fc = 6 / 3 = 2ns
 
 # Autores
 
