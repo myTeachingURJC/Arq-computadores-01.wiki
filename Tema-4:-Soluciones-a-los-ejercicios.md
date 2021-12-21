@@ -21,6 +21,14 @@ Soluciones a los ejercicios propuestos en la [sesión 11: Segmentación y rendim
 
 La frecuencia máxima por tanto es de 1 / 800ps = 1 / 0.8 ns = 1.25 GHz
 
+* **Apartado b)** En la implementación segmentada del NanoRisc-V utilizamos 5 etapas (las 5 etapas que conocemos) y elegimos como periodo el de la **etapa peor**. Mirando la tabla vemos que la etapa más lenta es la de acceso a memoria, con un tiempo de 400ps. La frecuencia máxima de funcionamiento es de 1/400ps = 1 / 0.4ns = 2.5Ghz
+
+* **Apartado c)** El CPI será igual al número total de ciclos que tarda el programa de prueba dividido entre el número de instrucciones. CPI = Ciclos totales / 1000
+
+  La primer instrucción tarda 5 ciclos, pero el resto de instrucciones (las 999 restantes) se ejecutan en un único ciclo de reloj. Esa es la magia de la segmentación. Por tanto el CPI = (5 + 999) / 1000 =  1004 / 1000 = 1.004 (que lo aproximamos por 1). CPI=1
+
+* **Apartado d)** La mejora del rendimiento la calculamos aplicando la fórmula que ya conocemos: n = Tiempo monociclo/Tiempo segmentado.  El tiempo que tarda el monociclo en ejecutar las 1000 instrucciones es de: Tmono = (1000 * CPImono) / Fmono = (1000 * 1) / 800ns. El tiempo que tarda el segmentado es de Tseg = (1000 * CPIseg) / Fseg = (1000 * 1) / 2.5 =  400ns.  La mejora del rendimiento es de n = 2. La implementación segmentada es el doble de rápida que la versión monociclo
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
