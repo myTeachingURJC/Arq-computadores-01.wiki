@@ -39,6 +39,7 @@
 [Tema 1: Sesión S3](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-1:-Soluciones-a-los-ejercicios)  
 [Tema 2: Sesiones S4 y S5](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-2:-Soluciones-a-los-ejercicios)  
 [Tema 3: Sesiones S6, S7 y S8](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-3:-Soluciones-a-los-ejercicios)  
+[Tema 4: Sesiones S11 y S12](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-4:-Soluciones-a-los-ejercicios)  
  
 ### ESTUDIANTES
 
