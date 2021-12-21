@@ -7,6 +7,7 @@
 * [Sesión 11: Nivel de Electrónica Digital](#sesi%C3%B3n-11-segmentaci%C3%B3n-y-rendimiento)   
   * [Ejercicio 1](#ejercicio-1)  
 * [Sesión 12: NanoRISC-v segmentado](#sesi%C3%B3n-12-nanorisc-v-segmentado)  
+  * [Ejercicio 1](#ejercicio-1-1)
   * [Ejercicio 2](#ejercicio-2)  
 * [Autores](#autores)
 * [Licencia](#licencia)
