@@ -42,6 +42,10 @@ Soluciones a los ejercicios propuestos en la [sesión 12: NanoRISC-V segmentado]
 
 * **Apartado c)**: El rendimiento relativo es: n = Tb / Ta = 1.7 / 1 = 1.7.  Utilizando ese programa de prueba, el rendimiento del computador A (Monociclo) es 1.7 veces mejor que el rendimiento del computador B (segmentado)
 
+### Ejercicio 2
+
+TODO
+
 
 # Autores
 
