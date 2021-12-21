@@ -1,38 +1,23 @@
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/Portada/Portada.png)
 
-# Soluciones a los ejercicios del Tema 3: El procesador
+# Soluciones a los ejercicios del Tema 4: Segmentación
 
 ## Contenido
 
-* [Sesión 6: Nivel de Electrónica Digital](#sesi%C3%B3n-6-nivel-de-electr%C3%B3nica-digital)   
+* [Sesión 11: Nivel de Electrónica Digital](#sesi%C3%B3n-6-nivel-de-electr%C3%B3nica-digital)   
   * [Ejercicio 1](#ejercicio-1)  
-  * [Ejercicio 2](#ejercicio-2)  
-  * [Ejercicio 3](#ejercicio-3)  
-  * [Ejercicio 4](#ejercicio-4)  
-  * [Ejercicio 5](#ejercicio-5)  
-* [Sesión 7: El computador NanoRisc-V](#sesi%C3%B3n-7-el-computador-nanorisc-v)   
-  * [Ejercicio 1](#ejercicio-1-1)   
-  * [Ejercicio 2](##ejercicio-2-1)   
-* [Sesión 8: El procesador NanoRisc-V monociclo](#sesi%C3%B3n-8-procesador-nanorisc-v-monociclo)  
-  * [Ejercicio 1](#ejercicio-1-1)  
-  * [Ejercicio 2](#ejercicio-2-1)  
-  * [Ejercicio 3](#ejercicio-3-1)  
-  * [Ejercicio 4](#ejercicio-4-1)  
-  * [Ejercicio 5](#ejercicio-5-1)  
-  * [Ejercicio 6](#ejercicio-6-1)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
 
-## Sesión 6: Nivel de Electrónica digital
+## Sesión 11: Segmentación y rendimiento
 
-Soluciones a los ejercicios propuestos en la [sesión 6: Nivel Electrónica digital](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06b)
+Soluciones a los ejercicios propuestos en la [sesión 11: Segmentación y rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S11)
 
 ### Ejercicio 1
 
-* **Apartado a)**  Es un circuito combinacional porque está formado por la unión de puertas lógicas, que son combinacionales. En cuanto se produzca un cambio cualquiera de las entradas se propagará hacia las salidas, que se actualizarán transcurrido un tiempo  
-* **Apartado b)**  El circuito tiene dos entradas de 1 bit, y dos salidas de 1 bit  
+* **Apartado a)** 
 
 # Autores
 
