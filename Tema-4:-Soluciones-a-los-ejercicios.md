@@ -9,6 +9,7 @@
 * [Sesión 12: NanoRISC-v segmentado](#sesi%C3%B3n-12-nanorisc-v-segmentado)  
   * [Ejercicio 1](#ejercicio-1-1)
   * [Ejercicio 2](#ejercicio-2)  
+  * [Ejercicio 3](#ejercicio-3)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
