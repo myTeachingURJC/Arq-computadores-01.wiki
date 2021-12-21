@@ -4,7 +4,7 @@
 
 ## Contenido
 
-* [Sesión 11: Nivel de Electrónica Digital](#sesi%C3%B3n-6-nivel-de-electr%C3%B3nica-digital)   
+* [Sesión 11: Nivel de Electrónica Digital](#sesi%C3%B3n-11-segmentaci%C3%B3n-y-rendimiento)   
   * [Ejercicio 1](#ejercicio-1)  
 * [Autores](#autores)
 * [Licencia](#licencia)
