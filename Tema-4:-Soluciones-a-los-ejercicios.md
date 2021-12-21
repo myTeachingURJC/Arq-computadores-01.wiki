@@ -17,7 +17,9 @@ Soluciones a los ejercicios propuestos en la [sesión 11: Segmentación y rendim
 
 ### Ejercicio 1
 
-* **Apartado a)** 
+* **Apartado a)** En el procesador monociclo, la frecuencia maxima de funcionamiento está determinada por la instrucción más lenta, que es la de **load** porque incluye las mismas fases que el resto de instrucciones más el acceso a memoria. A partir de los datos de la tabla tenemos que el retardo de la instrucción crítica es de: 220 (Fetch) + 100 (Decod) + 80 (Ejecucion) + 400 (Memoria) + 0 (Write-back) = 800 ps
+
+La frecuencia máxima por tanto es de 1 / 800ps = 1 / 0.8 ns = 1.25 GHz
 
 # Autores
 
