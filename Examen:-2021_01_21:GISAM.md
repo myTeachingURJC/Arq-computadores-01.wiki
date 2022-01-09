@@ -127,7 +127,7 @@ En estas soluciones se ha puesto lo que se supone que un **estudiante con conoci
 
 ### Pregunta 1: Rendimiento 
 
-**COMENTARIOS**: Antes de responder, tienes que entender el contexto del enunciado. **Pensar** sobre él, para aclarar todas las dudas. Porque, aunque se uno haya estudiado mucho, **SIEMPRE tendrá dudas**. Tienes que aprender a resolverte estas dudas y a aclararte las ideas, para poder así dar una respuesta coherente y con seguridad. Una gran parte de la resolución del examen es justamente esto
+**COMENTARIOS**: Antes de responder, tienes que entender el contexto del enunciado. **Pensar** sobre él, para aclarar todas las dudas. Porque, aunque uno haya estudiado mucho, **SIEMPRE tendrá dudas**. Tienes que aprender a resolverte estas dudas y a aclararte las ideas, para poder así dar una respuesta coherente y con seguridad. Una gran parte de la resolución del examen es justamente esto
 
 **COMENTARIOS**: El **programa de pruebas** que se está usando es el **mismo** para las dos implementaciones, lógicamente. Si se usasen programas diferentes, no se podrían hacer comparaciones en las mismas condiciones. Como las dos implementaciones tienen el **mismo juego de instrucciones**, las dos pueden ejecutar sin problemas el código máquina obtenido a través del compilador. Es decir, que el **ejecutable es el mismo** para ambos computadores
 
