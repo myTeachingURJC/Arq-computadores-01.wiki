@@ -59,7 +59,7 @@ Responde a las siguientes preguntas:
 
 Un computador tiene una **arquitectura registro-memoria**, con **16 registros** de propósito general de **64 bits**, denotados por x0 - x15. Las direcciones de memoria son de 64 bits y las variables almacenadas en memoria son palabras de 64 bits también. El fabricante nos proporciona el formato de las instrucciones store, add (suma) y sub (resta) 
 
-![](P2.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2022-01-10-Examen-ASA2/P2.png)
 
 La operación de suma realiza la operación: Reg = Reg + dato, y la de resta: Reg = Reg - dato. El ensamblador acepta esta sintáxis para las instrucciones:
 
@@ -78,7 +78,7 @@ En memoria están almacenadas tres variales, que denotaremos por w, y, z. Se qui
 
 Dado el siguiente circuito
 
-![](P3.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2022-01-10-Examen-ASA2/P3.png)
 
 * a) Explica brevemente la estructura y componentes de este circuito (0.5)
 * b) Calcula el retardo de la parte combinacional (0.5)
@@ -119,7 +119,7 @@ Para el resto de componentes supondremos que su retardo es despreciable por lo q
 
 ### Figura del Risc-V Monociclo
 
-![](P4-monociclo.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2022-01-10-Examen-ASA2/P4-monociclo.png)
 
 
 ## Solución comentada
