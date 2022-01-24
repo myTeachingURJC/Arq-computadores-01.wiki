@@ -10,7 +10,7 @@
 ## Contenido
 
 * [Enunciado](#enunciado)  
-  * [Pregunta 1: (2.5 puntos): Rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-2021_01_21:GISAM#pregunta-1-25-puntos-rendimiento)  
+  * [Pregunta 1: (2.5 puntos): Rendimiento](#pregunta-1-25-puntos-rendimiento)  
   * [Pregunta 2: (2.5 puntos): Repertorio de instrucciones](#pregunta-2-25-puntos-repertorio-de-instrucciones)  
   * [Pregunta 3: (2.5 puntos): Circuitos lógicos](#pregunta-3-25-puntos-circuitos-l%C3%B3gicos)  
   * [Pregunta 4: (2.5 puntos): NanoRisc-V](#pregunta-4-25-puntos-nanorisc-v)  
