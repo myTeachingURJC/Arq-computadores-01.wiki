@@ -275,7 +275,7 @@ Para segmentarlo hay que utilizar como frecuencia la de la etapa más crítica, 
 
 ### Figura del Risc-V Monociclo
 
-![](P4-monociclo.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2022-01-10-Examen-ASA2/P4-monociclo.png)
 
 
 # Autores
