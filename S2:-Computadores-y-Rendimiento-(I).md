@@ -226,8 +226,7 @@ Os propongo que leais estas páginas del libro de referencia: "Computer Organiza
 
 ## Resolución de los Ejercicios de PRACTICAS
 
-Resolución de los [ejercicios de la sesión 1 de Prácticas](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#actividades-no-guiadas)  
-**Recuerda** que las [soluciones están disponibles](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios#sesi%C3%B3n-1), por si las quieres ver por tu cuenta
+Resolución de los ejercicios de las sesiones de prácticas (L1 y L2). **Recuerda** que las [soluciones están disponibles](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios#sesi%C3%B3n-1), por si las quieres ver por tu cuenta
 
 # Autores
 
