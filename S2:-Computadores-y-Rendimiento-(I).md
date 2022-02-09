@@ -5,7 +5,7 @@
 * **Tiempo**: 2h  
 * **Objetivos de la sesión**:
   * Comprender el contexto de los computadores y sus abstracciones
-  * Corrección de Ejercicios de Prácticas (Sesión L1)
+  * Corrección de Ejercicios de Prácticas
 
 ## Contenido
 
