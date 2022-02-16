@@ -39,7 +39,7 @@ El tiempo restante lo usaremos para **corregir** algunos de los ejercicios de la
 
 ## Rendimiento
 
-**Evaluar** el **rendimiento de los computadores** es todo un reto. Lo necesitamos **calcular** para poder **seleccionar** qué computador utilizar en cada aplicación, y tener un **critero objetivo** para **compararlos**. Como ingeniero/a tendrás que decidir qué equipos comprar. Todos los venderores te dirán que sus equipos son los mejores: ese es su trabajo. Sin embargo, tu necesitarás tener un **critero objetivo** para **decidir** cuál es la mejor opción, técnicamente hablando. Necesitamos entender perfectamente **cómo medir el rendidmiento**
+**Evaluar** el **rendimiento de los computadores** es todo un reto. Lo necesitamos **calcular** para poder **seleccionar** qué computador utilizar en cada aplicación, y tener un **critero objetivo** para **compararlos**. Como ingeniero/a tendrás que decidir qué equipos comprar. Todos los venderores te dirán que sus equipos son los mejores: ese es su trabajo. Sin embargo, tú necesitarás tener un **critero objetivo** para **decidir** cuál es la mejor opción, técnicamente hablando. Necesitamos entender perfectamente **cómo medir el rendidmiento**
 
 ### Definiendo el rendimiento
 
