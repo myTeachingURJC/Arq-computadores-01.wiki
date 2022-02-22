@@ -291,6 +291,7 @@ d) ¿Cuánto tiempo tarda el procesador P2 en ejecutar el programa?
 
 e) ¿Qué procesador es más rápido?. ¿Cuánto más rápido?
 
+f) Calcular los CPI globales para cada procesador
 
 ## Lecturas del libro de referencia
 
