@@ -28,6 +28,7 @@
 * [Resolución de los ejercicios de prácticas](#resoluci%C3%B3n-de-los-ejercicios-de-practicas)  
 * [Ejercicios](#ejercicios)  
   * [Ejercicio 1](#ejercicio-1)  
+  * [Ejercicio 2](#ejercicio-2)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
