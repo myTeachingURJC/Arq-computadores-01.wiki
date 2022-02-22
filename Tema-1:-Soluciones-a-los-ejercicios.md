@@ -120,6 +120,10 @@ n = R_2 / R_1 = Tcpu_1 / Tcpu_2 = (2.6 * 3) / (2 * 2.5) = 7.8 / 5 = 1.56
 
 El **procesador P2** es **1.56** veces más rápido que el **procesador P1**
 
+**f)** Los CPI (ciclos por instrucción) son una medida estadística. En este problema sabemos el número total de instruciones y la cantidad de ciclos que ha tardado cada procesador, por lo que el CPI lo calculamos directamente diviendo los ciclos totales entre las instrucciones:
+
+* `CPI_1 = Ciclos_totales_1 / Instrucciones = N * 2.6 / N = 2.6`. El procesador P1 tiene un CPI de 2.6 (2.6 ciclos de media por instrucción)
+* `CPI_2 = Ciclos_totales_2 / Instrucciones = N * 2  / N = 2`. El procesador P2 tiene un CPI de 2 (una media de 2 ciclos por instrucción)
 
 # Autores
 
