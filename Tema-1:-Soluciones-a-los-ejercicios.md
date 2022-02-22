@@ -82,6 +82,10 @@ En la situación original, el **tiempo de CPU** es de **10** (TCPU1 = 10). En la
 
 Tenemos que la nueva frecuencia es de **6.9 GHz**. El nuevo procesador con esa frecuencia tarda 7 segundos en ejecutar el programa
 
+### Ejercicio 6
+
+TODO
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
