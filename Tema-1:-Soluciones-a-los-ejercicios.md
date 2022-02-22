@@ -118,7 +118,7 @@ Tcpu_2 = 2 * 10^6 / (3 * 10^9) = 2 / 3 ms = 0.667ms
 n = R_2 / R_1 = Tcpu_1 / Tcpu_2 = (2.6 * 3) / (2 * 2.5) = 7.8 / 5 = 1.56
 ```
 
-El procesador P2 es 1.56 veces más rápido que el procesador P1
+El **procesador P2** es **1.56** veces más rápido que el **procesador P1**
 
 
 # Autores
