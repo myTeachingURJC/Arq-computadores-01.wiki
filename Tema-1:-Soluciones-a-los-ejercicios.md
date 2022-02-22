@@ -110,6 +110,7 @@ Tcpu_1 = 2.6 * 10^6 / (2.5 * 10^9) =  2.6/2.5 ms = 1.04 ms
 
 ```
 Tcpu_2 = 2 * 10^6 / (3 * 10^9) = 2 / 3 ms = 0.667ms
+```
 
 **e)** El procesador más rápido es el que tarda menos tiempo en ejecutar el programa. En este caso el P2. Para saber cuánto más rápido calculamos el rendimiento relativo:
 
