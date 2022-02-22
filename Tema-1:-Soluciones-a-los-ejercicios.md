@@ -85,6 +85,10 @@ Tenemos que la nueva frecuencia es de **6.9 GHz**. El nuevo procesador con esa f
 
 ### Ejercicio 6
 
+El programa de prueba tiene un total de **un millón** de instrucciones. Como hay instrucciones de las 4 clases, lo podemos dibujar de esta forma:
+
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Soluciones/S03/Ej03-6-RISCV-01.png)  
+
 TODO
 
 # Autores
