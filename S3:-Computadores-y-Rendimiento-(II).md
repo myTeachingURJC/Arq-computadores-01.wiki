@@ -268,7 +268,25 @@ Seguimos con el procesador **P3** de los ejercicios 3 y 4. Queremos que la ejecu
 
 ### Ejercicio 6
 
-TODO
+Las **instrucciones** de una arquitectura de un procesador se pueden agrupar en **4 clases**, que llamaremos A, B, C y D. Diferentes fabricantes han implementados estas instrucciones en los procesadores P1 y P2. Cada clase tiene un **CPI** dado por esta tabla:
+
+| Procesador |  A  |  B  |   C  | D |
+|------------|-----|-----|------|---|
+|  P1        |  1  |  2  |   3  | 3 |
+|  P2        |  2  |  2  |   2  | 2 |
+
+Por ejemplo, el procesasdor P1 ejecuta las instrucciones de la clase A en 1 ciclo de reloj, mientras que el procesador tarda 2 ciclos de reloj para estas mismas instrucciones.
+
+La frecuencia del procesador **P1** es de **2.5Ghz** mientras que la de **P2** es de **3Ghz**
+
+Se tiene un programa de prueba de **un millón de instrucciones**. De todas ellas, el **10%** son de **tipo A**, el **20%** del **tipo B**, el **50%** de **tipo C** y el **20%** de **tipo D**
+
+a) ¿Cuántos ciclos tarda en ejecutar el programa el Procesador P1?  
+b) ¿Cuánto tiempo tarda el procesador P1 en ejecutar el programa?
+c) ¿Cuántos ciclos tarda en ejecutar el programa el procesador P2?
+d) ¿Cuánto tiempo tarda el procesador P2 en ejecutar el programa?
+e) ¿Qué procesador es más rápido?. ¿Cuánto más rápido?
+
 
 ## Lecturas del libro de referencia
 
