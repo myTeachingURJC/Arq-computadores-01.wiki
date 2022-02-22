@@ -260,6 +260,10 @@ b) ¿Cuantas instrucciones ha ejecutado en total?
 
 Seguimos con el procesador **P3** de los ejercicios 3 y 4. Queremos que la ejecución del programa indicado en el ejercicio 4 se **reduzca** en un **30%**, pero esto genera un **incremento del 20%** en el **CPI**. ¿Cual debe ser la nueva **frecuencia de reloj** para conseguir esta reducción del **tiempo de ejecución**?
 
+### Ejercicio 6
+
+TODO
+
 ## Lecturas del libro de referencia
 
 Os propongo que leais estas páginas del libro de referencia: "Computer Organization and Design. Hardware/Software interface. Risc-V"
