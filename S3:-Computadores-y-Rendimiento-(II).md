@@ -282,9 +282,13 @@ La frecuencia del procesador **P1** es de **2.5Ghz** mientras que la de **P2** e
 Se tiene un programa de prueba de **un millón de instrucciones**. De todas ellas, el **10%** son de **tipo A**, el **20%** del **tipo B**, el **50%** de **tipo C** y el **20%** de **tipo D**
 
 a) ¿Cuántos ciclos tarda en ejecutar el programa el Procesador P1?  
-b) ¿Cuánto tiempo tarda el procesador P1 en ejecutar el programa?
-c) ¿Cuántos ciclos tarda en ejecutar el programa el procesador P2?
-d) ¿Cuánto tiempo tarda el procesador P2 en ejecutar el programa?
+
+b) ¿Cuánto tiempo tarda el procesador P1 en ejecutar el programa?  
+
+c) ¿Cuántos ciclos tarda en ejecutar el programa el procesador P2?  
+
+d) ¿Cuánto tiempo tarda el procesador P2 en ejecutar el programa?  
+
 e) ¿Qué procesador es más rápido?. ¿Cuánto más rápido?
 
 
