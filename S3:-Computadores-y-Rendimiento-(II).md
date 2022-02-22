@@ -27,6 +27,7 @@
 * [Lecturas del libro de referencia](#lecturas-del-libro-de-referencia)
 * [Resolución de los ejercicios de prácticas](#resoluci%C3%B3n-de-los-ejercicios-de-practicas)  
 * [Ejercicios](#ejercicios)  
+  * [Ejercicio 1](#ejercicio-1)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
