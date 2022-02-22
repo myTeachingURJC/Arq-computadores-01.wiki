@@ -99,9 +99,26 @@ Ciclos_P1 = N*0.1*1 + N*0.2*2 + N*0.5*3 + N*0.2*3 = N[0.1 + 0.4 + 1.5 + 0.6] = N
 
 El procesador **P1** tarda **2.6 millones de ciclos** en ejecutar el programa
 
+**b)** Dividiendo el número total de ciclos por la frecuencia del procesador P1 obtenemos el tiempo que tarda:
 
+```
+Tcpu_1 = 2.6 * 10^6 / (2.5 * 10^9) =  2.6/2.5 ms = 1.04 ms
+```
+**c)** En el procesador P2 todas las instrucciones tarda 2 ciclos de reloj, por lo que el número total de ciclos es N * 2.  El procesador **P2** tarda **2 millones de ciclos** en ejecutar el programa
 
-TODO
+**d)** Dividiendo el tiempo anterior por la frecuencia del procesador P2 obtenemos el tiempo que tarda:
+
+```
+Tcpu_2 = 2 * 10^6 / (3 * 10^9) = 2 / 3 ms = 0.667ms
+
+**e)** El procesador más rápido es el que tarda menos tiempo en ejecutar el programa. En este caso el P2. Para saber cuánto más rápido calculamos el rendimiento relativo:
+
+```
+n = R_2 / R_1 = Tcpu_1 / Tcpu_2 = (2.6 * 3) / (2 * 2.5) = 7.8 / 5 = 1.56
+```
+
+El procesador P2 es 1.56 veces más rápido que el procesador P1
+
 
 # Autores
 
