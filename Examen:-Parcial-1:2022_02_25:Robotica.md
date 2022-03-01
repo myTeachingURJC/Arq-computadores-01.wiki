@@ -52,16 +52,16 @@ b) ¿Cuánto mejor es el procesador de mayor rendimiento con respecto a los otro
 
 Dividiendo por la **frecuencia** de cada unos obtenemos el tiempo:
 
-* **Tcpu_1** = 4.4*10^6 / 10^9 = 4.4ms
-* **Tcpu_2** = 3.6*10^6 / 1.5*10^9 = 2.4ms
-* **Tcpu_3** = 5.6*10^6 / 2*10^9 = 2.8ms
+* **Tcpu_1** = 4.4*10^6 / 10^9 = **4.4ms**
+* **Tcpu_2** = 3.6*10^6 / 1.5*10^9 = **2.4ms**
+* **Tcpu_3** = 5.6*10^6 / 2*10^9 = **2.8ms**
 
 El procesador con **mejor rendimiento** es el **P2**
 
 **b)** Para comparar procesadores utilizamos el rendimiento relativo (n)
 
-* n = R2 / R1 = Tcpu_1 / Tcpu_2 = 4.4 / 2.4 = 1.83.  **P2 es 1.83 veces más rápido que P1**
-* n = R2 / R3 = Tcpu_3 / Tcpu_2 = 5.6 / 2.4 = 2.33.  **P2 3s 2.33 veces más rápido que P3**
+* **n** = R2 / R1 = Tcpu_1 / Tcpu_2 = 4.4 / 2.4 = 1.83.  **P2 es 1.83 veces más rápido que P1**
+* **n** = R2 / R3 = Tcpu_3 / Tcpu_2 = 5.6 / 2.4 = 2.33.  **P2 3s 2.33 veces más rápido que P3**
 
 # Autores
 
