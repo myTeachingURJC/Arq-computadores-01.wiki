@@ -9,6 +9,7 @@
 
 * [Enunciado](#enunciado)  
   * [Test (5 ptos)](#test-5-ptos)  
+  * [Problema (5 ptos)](#problema-5-ptos-rendimiento)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
