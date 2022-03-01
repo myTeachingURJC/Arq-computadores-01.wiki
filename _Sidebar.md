@@ -33,7 +33,8 @@
 ### Ejercicios de examen
 
 [GISAM. Ordinario. 2021-Ene-21](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-2021_01_21:GISAM)  
-[GISAM. Ordinario. 2022-Ene-10](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-2022_01_10:GISAM)
+[GISAM. Ordinario. 2022-Ene-10](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-2022_01_10:GISAM)  
+[Robótica. Parcial 1. 2022-Feb-25](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-1:2022_02_25:Robotica)  
 
 ### SOLUCIONES  
 
