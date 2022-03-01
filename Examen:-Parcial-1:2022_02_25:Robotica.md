@@ -4,6 +4,7 @@
 
 * **Tiempo**: 40 minutos
 * **Tipo de examen**: Presencial. Realizado a través de Aula Virtual. Acceso a la wiki (Internet)
+* **Temario**: S1-S3
   
 ## Contenido
 
