@@ -48,15 +48,15 @@ b) ¿Cuánto mejor es el procesador de mayor rendimiento con respecto a los otro
 
 **a)**  Tendrá mejor rendimiento el procesador que ejecute el programa más rápidamente, es decir, el que tarde **menos tiempo**. Para ello calculamos primero el **número de ciclos** que tarda cada procesador, y dividimos por su frecuencia
 
-* **P1**:  Ciclos = N*0.2*1 + N*0.4*2 + N*0.4*3 = N[0.2 + 0.8 + 1.2] = N * 2.2 = **4.4 millones de ciclos**
-* **P2**:  Ciclos = N*0.2*1 + N*0.4*1 + N*0.4*3 = N[0.2 + 0.4 + 1.2] = N * 1.8 = **3.6 millones de ciclos**
-* **P3**:  Ciclos = N*0.2*2 + N*0.4*3 + N*0.4*3 = N[0.4 + 1.2 + 1.2] = N * 2.8 = **5.6 millones de ciclos**
+* **P1**:  Ciclos = `N*0.2*1 + N*0.4*2 + N*0.4*3 = N[0.2 + 0.8 + 1.2] = N * 2.2` = **4.4 millones de ciclos**
+* **P2**:  Ciclos = `N*0.2*1 + N*0.4*1 + N*0.4*3 = N[0.2 + 0.4 + 1.2] = N * 1.8` = **3.6 millones de ciclos**
+* **P3**:  Ciclos = `N*0.2*2 + N*0.4*3 + N*0.4*3 = N[0.4 + 1.2 + 1.2] = N * 2.8` = **5.6 millones de ciclos**
 
 Dividiendo por la **frecuencia** de cada uno obtenemos el **tiempo**:
 
-* **Tcpu_1** = 4.4*10^6 / 10^9 = **4.4ms**
-* **Tcpu_2** = 3.6*10^6 / 1.5*10^9 = **2.4ms**
-* **Tcpu_3** = 5.6*10^6 / 2*10^9 = **2.8ms**
+* **Tcpu_1** = `4.4*10^6 / 10^9` = **4.4ms**
+* **Tcpu_2** = `3.6*10^6 / 1.5*10^9` = **2.4ms**
+* **Tcpu_3** = `5.6*10^6 / 2*10^9` = **2.8ms**
 
 El procesador con **mejor rendimiento** es el **P2**
 
