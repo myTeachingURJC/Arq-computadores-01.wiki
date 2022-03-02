@@ -46,7 +46,7 @@ b) ¿Cuánto mejor es el procesador de mayor rendimiento con respecto a los otro
 
 ## Solución al problema
 
-**a)**  Tendrá mejor rendimiento el procesador que ejecute el programa más rápidamente, es decir, el que tarde **menos tiempo**. Para ello calculamos primero el **número de ciclos** que tarda cada procesador, y dividimos por su frecuencia
+**a)**  Tendrá mejor rendimiento el procesador que ejecute el programa más rápidamente, es decir, el que tarde **menos tiempo**. Para ello calculamos primero el **número de ciclos** que tarda cada procesador, y dividimos por su frecuencia. Usamos **N** para representar el número de instrucciones totales del programa de prueba 
 
 * **P1**:  Ciclos = `N*0.2*1 + N*0.4*2 + N*0.4*3 = N[0.2 + 0.8 + 1.2] = N * 2.2` = **4.4 millones de ciclos**
 * **P2**:  Ciclos = `N*0.2*1 + N*0.4*1 + N*0.4*3 = N[0.2 + 0.4 + 1.2] = N * 1.8` = **3.6 millones de ciclos**
