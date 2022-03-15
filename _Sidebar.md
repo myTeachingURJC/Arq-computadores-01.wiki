@@ -14,7 +14,7 @@ Sx: Ejercicios
 ### Tema 2: Diseño de un repertorio de instrucciones
 
 [S4: ISA. Repertorios CISC y RISC](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04)  
-[S4b: ISA. Almacenamiento de operandos](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04b)  
+[S4b: Almacenamiento de operandos. ISA-RISCV](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04b)  
 [S5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05)  
 SX: Ejercicios  
 
