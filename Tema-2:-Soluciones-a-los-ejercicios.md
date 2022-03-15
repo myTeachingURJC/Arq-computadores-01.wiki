@@ -158,8 +158,12 @@ addi x3, x3, 2
 
 Este programa calcula la expresión `x3 = 1 + 2`
 
+## Sesión 4b: ISA. Almacenamiento de operandos
 
-### Ejercicio 4
+Soluciones a los ejercicios propuestos en la [sesión 4b: ISA. Almacenamiento de operandos](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04b)
+
+
+### Ejercicio 1
 
 * **Apartado a)** Escribe el programa en ensamblador del computador A que realiza esta operación 
 
@@ -205,7 +209,7 @@ En esta tabla se resumen el **tráfico total** de bytes con la memoria, dividido
 | **Total**       | **31**                   | **20**                | **51**        |
 
 
-### Ejercicio 5
+### Ejercicio 2
 
 * **Apartado a)** Escribe el programa en ensamblador del computador B que realiza esta operación
 
