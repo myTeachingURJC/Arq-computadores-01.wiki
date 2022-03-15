@@ -16,13 +16,14 @@ Sx: Ejercicios
 [S4: ISA. Repertorios CISC y RISC](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04)  
 [S4b: ISA. Almacenamiento de operandos](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04b)  
 [S5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05)  
+SX: Ejercicios  
 
 ### Tema 3: El Procesador  
 
 [S6: Nivel de Electrónica Digital](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06)  
 [S7: El computador NanoRisc-V](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07)  
 [S8: NanoRISC-V Monociclo (I)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S08)  
-[S9: NanoRISC-V Moniciclo (II)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S09)  
+[S9: NanoRISC-V Moniciclo (II). Ejercicios](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S09)  
 [S10: Procesador NanoRISC-V Multiciclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S10)
 
 ### Tema 4: Segmentación
