@@ -69,8 +69,11 @@ li x1, 0xF000
 sb x2, 8(x1)
 sh x3, 9(x1)
 sw x4, 0xB(x1)
-sd x5, 0(x1)
+sd x5, 0(x1)  #... <- Había errata en Enunciado. Ponía sb x5,0(x1)
 ```
+
+Debido a la errata, ambas soluciones (con sb y con sd) se dan por válidas
+
 
 ## Solución al problema
 
