@@ -69,7 +69,7 @@ li x1, 0xF000
 sb x2, 8(x1)
 sh x3, 9(x1)
 sw x4, 0xB(x1)
-sb x5, 0(x1)
+sd x5, 0(x1)
 ```
 
 ## Solución al problema
@@ -100,6 +100,14 @@ Si lo representamos en un tabla quedaría así:
 |0xE010|FF|A8|18|73|10|20|30|40|CA|FE|BA|CA|DA|BA|CA|CA|
 |0xF000|CA|FE|BA|CA|DA|BA|CA|CA|73|01|18|10|20|30|40| 0|
 
+**NOTA**: En el problema del examen había una errata. Donde dice `sb x5,0(x1)` debería decir `sd x5, 0(x1)`. Por tanto, ambas soluciones se dan como buenas. La solución teniendo en cuenta la instrucción `sb x5,0(x1)` sería esta:
+
+| Dir  |0 | 1| 2|3 |4 | 5|6 |7 |8 |9 |A |B |C |D |E |F |
+|------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|0xE010|FF|A8|18|73|10|20|30|40|CA|FE|BA|CA|DA|BA|CA|CA|
+|0xF000|CA|00|00|00|00|00|00|00|73|01|18|10|20|30|40| 0|
+
+Se guarda el byte de menor peso de x5 en la dirección 0xF000. El resto de posiciones permanecen con su antiguo valor (0)
 
 # Autores
 
