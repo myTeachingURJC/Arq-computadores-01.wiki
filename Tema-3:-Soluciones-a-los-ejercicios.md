@@ -147,10 +147,24 @@ Soluciones correspondientes a la [Sesión 7: Computador NanoRisc-V](https://gith
 * **Apartado b)**: Dado que se trata de un procesador monociclo, se ejecuta una instrucción en cada ciclo de reloj. Como en total hay 6 instrucciones y cada ciclo tarda 80ns, el tiempo total será de 6 * 80ns = 480ns
 
 ### Ejercicio 3
-### Ejercicio 4
 
+* **Apartado a)**: Todas las instrucciones se encuentran almacenadas en la memoria de código, por lo que se necesitarán 10ns para su lectura. Una vez leídas, se ejecutan. El enunciado nos indica que la ejecución, dentro del procesador, de todas las instrucciones es de 20ns. Por tanto, el tiempo que dardan las instrucciones de tipo R es de 10ns + 20ns = 30ns
 
-TODO
+* **Apartado b)**: La instrucción beq no realiza acceso a la memoria de datos, por lo que tarda lo mismo que las instrucciones R: 10 + 20 = 30
+
+* **Apartado c)**: Idem con la instrucción addi: tarda 30ns
+
+* **Apartado d)**: La instrucción ld accede a la memoria de datos en lectura por lo que requiere un tiempo adicional de 30ns. Su tiempo total será de 10ns para la lectura de la instrucción, 20ns para la ejecución dentro del procesador y 30ns para la lectura del dato. En total tarda 10 + 20 + 30 = 60ns
+
+* **Apartado e)**: La instrucción sd realiza una escritura en la memoria de datos, que lleva un tiempo de 40ns. El cálculo es similar al de la instrucción ld: 10ns + 20ns + 40ns = 70ns
+
+* **Apartado f)**: El camino crítico de este circuito está determiando por el mayor de los retardos, que se corresponde con la instrucción de sd, con un retardo de 70ns. El resto de instrucciones tardan menos. Es nuestro caso peor
+
+* **Apartado g)**: La frecuencia máxima está determinada por el camino crítico, que tiene un retardo de 70ns. Por tanto, Fmax = 1 / 70ns = 14.3Mhz (aprox)
+
+* **Apartado h)**: Este procesador tarda 1 ciclo por instrucción (CPI=1). El programa es un contador en t0 que cuenta 0,1 y 2. Al llegar a 3 se termina. El bucle se ejecuta 3 veces, y cada pasada del bucle son 4 ciclos (tiene 4 instrucciones): 4x3 = 12 ciclos. Además, hay dos instrucciones de inicialización, por lo que hay que añadir 2 ciclos más. Y un ciclo adicional que se pierde en el último salto, cuando t0 es 3. En total tarda: 2 + 12 + 1 = 15 ciclos
+
+* **Apartado i)**: El tiempo total que tarda el programa se obtiene multiplicando los 15 ciclos por el periodo de la frecuencia de reloj (70ns): 1050ns. Tarda aproximadamente 1ms
 
 ## Sesión 8: Procesador NanoRisc-V monociclo
 
