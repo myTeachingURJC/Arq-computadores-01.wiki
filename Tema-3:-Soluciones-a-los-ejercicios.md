@@ -12,7 +12,7 @@
   * [Ejercicio 5](#ejercicio-5)  
 * [Sesión 7: El computador NanoRisc-V](#sesi%C3%B3n-7-el-computador-nanorisc-v)   
   * [Ejercicio 1](#ejercicio-1-1)   
-  * [Ejercicio 2](##ejercicio-2-1)   
+  * [Ejercicio 2](#ejercicio-2-1)   
 * [Sesión 8: El procesador NanoRisc-V monociclo](#sesi%C3%B3n-8-procesador-nanorisc-v-monociclo)  
   * [Ejercicio 1](#ejercicio-1-1)  
   * [Ejercicio 2](#ejercicio-2-1)  
