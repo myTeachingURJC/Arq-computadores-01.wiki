@@ -48,10 +48,10 @@ El resto de retardos se consideran despreciables (0 ns)
 
 **Se pide**:
 
-**a)** (1.2 ptos) Calcula cuál es el retardo de la fase de Fetch
-**b)** (1.2 ptos) Calcula el tiempo que tardan las instrucciones de tipo R
-**c)** (1.3 ptos) Calcula el tiempo que tarda la instrucción ld
-**d)** (1.3 ptos) Calcula la frecuencia máxima de funcionamiento de este computador
+**a)** (1.2 ptos) Calcula cuál es el retardo de la fase de Fetch  
+**b)** (1.2 ptos) Calcula el tiempo que tardan las instrucciones de tipo R  
+**c)** (1.3 ptos) Calcula el tiempo que tarda la instrucción ld  
+**d)** (1.3 ptos) Calcula la frecuencia máxima de funcionamiento de este computador  
 
 
 ## Solución al problema
