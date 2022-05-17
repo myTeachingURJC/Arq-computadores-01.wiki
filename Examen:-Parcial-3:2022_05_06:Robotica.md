@@ -31,7 +31,7 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 Tenemos un **computador nano-RISCV** como el mostrado en la siguiente figura
 
-![](Problema-dibujo.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2022-05-06-Parcial3-Robotica/Problema-dibujo.png)
 
 El retardo de lectura de la memoria ROM es de **20ns**. La memoria RAM tiene un retardo de lectura de 30ns y de 20ns para la escritura.
 
