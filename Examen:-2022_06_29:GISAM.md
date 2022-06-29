@@ -13,7 +13,7 @@
   * [Pregunta 1: (2.5 puntos): Rendimiento](#problema-1-25-ptos-rendimiento)  
   * [Pregunta 2: (2.5 puntos): Repertorio de instrucciones](#problema-2-25-ptos-ordenacionalineaientodireccionamiento)  
   * [Pregunta 3: (2.5 puntos): Circuitos lógicos](#pregunta-3-25-puntos-circuitos-l%C3%B3gicos)  
-  * [Pregunta 4: (2.5 puntos): NanoRisc-V](#pregunta-4-25-puntos-nanorisc-v)  
+  * [Pregunta 4: (2.5 puntos): NanoRisc-V](#problema-4-25-ptos-computador-nanoriscv)  
 * [Solución comentada](#soluci%C3%B3n-comentada) 
   * [Pregunta 1: Rendimiento](#pregunta-1-rendimiento)  
   * [Pregunta 2: Repertorio de instrucciones](#pregunta-2-repertorio-de-instrucciones)  
