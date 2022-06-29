@@ -129,7 +129,7 @@ El resto de retardos se consideran despreciables (0 ns)
 **d)** (0.7 ptos) Calcula la frecuencia máxima de funcionamiento de este computador  
 
 
-## Soluciones
+## Solución al examen
 
 ### Problema 1 (2.5 ptos): Rendimiento
 
