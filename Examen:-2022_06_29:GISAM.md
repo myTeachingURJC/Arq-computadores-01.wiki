@@ -17,7 +17,7 @@
 * [Solución al examen](#soluci%C3%B3n-al-examen)  
   * [Pregunta 1: Rendimiento](#problema-1-25-ptos-rendimiento-1)  
   * [Pregunta 2: Repertorio de instrucciones](#problema-2-25-ptos-ordenacionalineaientodireccionamiento-1)  
-  * [Pregunta 3: Circuitos lógicos](#pregunta-3-circuitos-l%C3%B3gicos)  
+  * [Pregunta 3: Circuitos lógicos](#pregunta-3-25-puntos-circuitos-l%C3%B3gicos-1)  
   * [Pregunta 4: NanoRISC-V](#pregunta-4-nanorisc-v)  
 * [Autores](#autores)
 * [Licencia](#licencia)
