@@ -16,7 +16,7 @@
   * [Pregunta 4: (2.5 puntos): NanoRisc-V](#problema-4-25-ptos-computador-nanoriscv)  
 * [Solución al examen](#soluci%C3%B3n-al-examen)  
   * [Pregunta 1: Rendimiento](#problema-1-25-ptos-rendimiento-1)  
-  * [Pregunta 2: Repertorio de instrucciones](#pregunta-2-repertorio-de-instrucciones)  
+  * [Pregunta 2: Repertorio de instrucciones](#problema-2-25-ptos-ordenacionalineaientodireccionamiento-1)  
   * [Pregunta 3: Circuitos lógicos](#pregunta-3-circuitos-l%C3%B3gicos)  
   * [Pregunta 4: NanoRISC-V](#pregunta-4-nanorisc-v)  
 * [Autores](#autores)
