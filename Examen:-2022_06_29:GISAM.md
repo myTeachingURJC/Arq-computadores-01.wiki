@@ -3,9 +3,9 @@
 # Examen convocatoria Extraordinaria: 2022-06-29. GISAM
 
 * **Tiempo**: 2h 
-* **Tipo de examen**: Presencial. Realizado a través de Aula Virtual
+* **Tipo de examen**: Presencial. Realizado a través de Aula Virtual. Acceso a la wiki (internet)
 * **Objetivo**:
-  *  Resolver el problema de examen de la convocatoria ordinadira de GISAM, con fecha 2022/Junio/29
+  * Resolver el problema de examen de la convocatoria ordinadira de GISAM, con fecha 2022/Junio/29
   
 ## Contenido
 
@@ -27,58 +27,73 @@
 
 El examen se ha realizado a través de Aula virtual
 
-### Pregunta 1 (2.5 puntos): Rendimiento 
+### Problema 1 (2.5 ptos): Rendimiento
 
-Tenemos 3 computadores diferentes, A, B y C, y queremos comparar su rendimiento. Para ello escribimos un **programa de prueba** en un **lenguaje de alto nivel**, que traducimos al ensamblador de cada procesador mediante sus correspondientes compiladores
+Las instrucciones de un procesador están divididas en 3 grupos: A, B y C. Tres fabricantes han implementado su propio procesador, usando el mismo repertorio de instrucciones. En esta tabla se muestran los CPI de cada grupo de instrucciones para cada procesador:
 
-En la documentación técnica de cada computador encontramos esta información:
+| Procesador | Freq (Ghz)| A  |  B  |  C |
+|------------|-----------|----|-----|----|
+|  P1        | 1         | 1  |  2  |  3 |
+|  P2        | 1.5       | 1  |  1  |  3 |
+|  P3        | 2.0       | 2  |  3  |  3 |
 
-| Computador | Frecuencia (GHZ) | CPI |
-|------------|------------------|-----|
-| A          |  1               | 1   |
-| B          |  1.5             | 1.2 |
-| C          |  2               | 1.3 |
+Para evaluar su rendimiento se ejecuta un programa de prueba que tiene **2 millones de instrucciones**, compuesto de un 20% de instrucciones de tipo A, un 40% de tipo B y un 40% de tipo C
 
-Al compilar el programa de pruebas para cada computador, se obtienen programas ejecutables (en código máquina) con el siguiente número de instrucciones:
+a) ¿Qué procesador tiene mejor rendimiento? (1.5 ptos)
 
-| Compilador | Numero de instrucciones |
-|------------|-------------------------|
-| A          |   600                   |
-| B          |   700                   |
-| C          |   800                   |
+b) ¿Cuánto mejor es el procesador de mayor rendimiento con respecto a los otros dos? (1 pto)
 
-Responde a las siguientes preguntas:
 
-* a) Calcula el número de ciclos de reloj totales que tarda cada computador en ejecutar el programa de pruebas (0.5)
-* b) Si sólo tuviésemos en cuenta el número de ciclos totales, ¿Qué computador tendría elegirías? (0.5)
-* c) Calcula el tiempo de CPU total que tarda cada computador en ejecutar el programa de pruebas (0.5)
-* d) A partir de los datos obtenidos en los apartados anteriores, indica qué computador es el más rápido, y cuánto más rápido es uno sobre el otro (0.5)
-* e) Suponiendo que no podemos modificar ni el CPI y ni la frecuencia de cada computador, ¿Cómo podríamos mejorar los resultados del computador C? (0.5)
+### Problema 2 (2.5 ptos): Ordenacion/alineaiento/direccionamiento
 
-## Pregunta 2 (2.5 Puntos): Repertorio de instrucciones
+Tenemos un computador de 64-bits que dispone de 32 registros de propósito general (x0-x31). La ordenación que usa es **little-endian**. Para acceder a los datos de la memoria utiliza un direccionamiento **indirecto con desplazamiento**. Puede acceder tanto a datos alineados como no alineados. Estas son algunas de las instrucciones disponibles:
 
-Un computador tiene una **arquitectura registro-memoria**, con **16 registros** de propósito general de **64 bits**, denotados por x0 - x15. Las direcciones de memoria son de 64 bits y las variables almacenadas en memoria son palabras de 64 bits también. El fabricante nos proporciona el formato de las instrucciones store, add (suma) y sub (resta) 
+* `li rd, valor`: Carga del valor inmediato en el registro rd
+* `lb rd, off(rs1)`: Leer un byte de memoria y guardarlo en rd
+* `lh rd, off(rs1)`: Leer una media palabra de memoria y guardarla en rd
+* `lw rd, off(rs1)`: Leer una palabra de memoria y guardarla en rd
+* `ld rd, off(rs1)`: Leer una doble palabra de memoria y guardarla en rd
+* `sb rs1, off(rs2)`: Almacenar en memoria el byte que hay en rs1
+* `sh rs1, off(rs2)`: Almacenar en memoria la media palabra que hay en rs1
+* `sw rs1, off(rs2)`: Almacenar en memoria la palabra que hay en rs1
+* `sd rs1, off(rs2)`: Almacenar en memoria la doble palabra que hay en rs1
 
-![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2022-01-10-Examen-ASA2/P2.png)
+Este es un volcado de la memoria, correspondiente a las direcciones que comienzan en 0xE010 y 0xF000. **Los valores están en HEXADECIMAL**
 
-La operación de suma realiza la operación: Reg = Reg + dato, y la de resta: Reg = Reg - dato. El ensamblador acepta esta sintáxis para las instrucciones:
+| Dir  |0 | 1| 2|3 |4 | 5|6 |7 |8 |9 |A |B |C |D |E |F |
+|------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|0xE010|FF|A8|18|73|10|20|30|40|CA|FE|BA|CA|DA|BA|CA|CA|
+|0xF000|0 |0 | 0| 0|0 | 0| 0| 0| 0|0 |0 | 0| 0| 0| 0| 0|
 
-* add reg, dir
-* sub reg, dir
-* store reg, dir
+Se pide:
 
-En memoria están almacenadas tres variales, que denotaremos por w, y, z. Se quiere hacer la operación f = w + y - z , dejando el resultado en la variable de memoria f. Supón que los registros del computador B están inicialmente a 0
+**a)** (1.5 ptos) Indicar el valor de los registros del x1 al x5 cuando se ejecutan estas instrucciones (secuencialente):
 
-* a) Escribe un fragmento de programa en el ensamblador de este computador que realice esta operación (0.5)
-* b) Calcula el número de accesos totales a memoria que se realizan, indicando cuáles son de lectura y cuáles de escritura (0.5)
-* c) Calcula el tráfico total en bytes que se intercambian el procesador y la memoria principal (1)
-* d) Supón que las variables w,y,z y f están situadas consecutivamente en la memoria, a partir de la dirección **0x000000102A00E00**, escribe el código máquina del programa del apartado a) (Escribe las instrucciones en hexadecimal) (0.5)
+```
+li x1, 0xE010
+lb x2, 7(x1)
+lh x3, 1(x1)
+lw x4, 4(x1)
+ld x5, 8(x1)
+```
 
-## Pregunta 3 (2.5 Puntos): Circuitos lógicos
+**b)** (1 pto) Suponiendo que inicialmente los registros del x1 al x5 contienen los siguientes valores: `x1=0`,`x2=0x73`, `x3=0x1801`, `x4=0x40302010`, `x5=0xCACABADACABAFECA`
+
+Escribe el contenido de los 16 bytes de memoria situados desde la dirección 0xF000 en adelante al terminar de ejecutarse las siguientes instrucciones:
+
+```
+li x1, 0xF000
+sb x2, 8(x1)
+sh x3, 9(x1)
+sw x4, 0xB(x1)
+sd x5, 0(x1) 
+```
+
+### Pregunta 3 (2.5 Puntos): Circuitos lógicos
 
 Dado el siguiente circuito
 
-![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2022-01-10-Examen-ASA2/P3.png)
+![](P3.png)
 
 * a) Explica brevemente la estructura y componentes de este circuito (0.5)
 * b) Calcula el retardo de la parte combinacional (0.5)
@@ -87,134 +102,86 @@ Dado el siguiente circuito
 * e) ¿Qué ocurre cuando Sel se pone a 1 durante varios ciclos de reloj? (0.5)
 
 
-## Pregunta 4 (2.5 Puntos): NanoRisc-V
+### Problema 4 (2.5 ptos): Computador nanoRiscV
 
-Se ha construido el procesador NanoRISC-V monociclo cuyo esquema se muestra en la figura. El ingeniero Hardware nos ha proporcionado los siguientes datos sobre los componentes usados:
+Tenemos un **computador nano-RISCV** como el mostrado en la siguiente figura
 
-| Componente                | Retardo |
-|---------------------------|---------|
-|  Memoria de instrucciones | 170ps   |
-|  Sumador                  | 20ps    |
-|  ALU                      | 50ps    |
-|  Memoria de datos         | 200ps   |
-|  Banco de registros       | 80ps    | 
-|  Multiplexores            | 10ps    |
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2022-05-06-Parcial3-Robotica/Problema-dibujo.png)
 
-Para el resto de componentes supondremos que su retardo es despreciable por lo que asumiremos un valor de 0
+El retardo de lectura de la memoria ROM es de **20ns**. La memoria RAM tiene un retardo de lectura de 30ns y de 20ns para la escritura.
 
-* a) Calcular el retardo de cada una de las fases: Fetch, Decodificación, Ejecución, Acceso a memoria y WriteBack para las instrucciones addi, ld, sd y beq (1 pto)
+También se conocen los retardos de las siguientes fases, que son iguales para todas las instrucciones:
 
-| Instrucción | Fetch | Decod | Ejecución | Memoria | WriteBack |
-|-------------|-------|-------|-----------|---------|-----------|
-| addi        |       |       |           |         |           |
-| ld          |       |       |           |         |           |
-| sd          |       |       |           |         |           |
-| beq         |       |       |           |         |           |
+* **Decodificación**: 5 ns
+* **Ejecución**: 5 ns
+* **Write-back**: 0ns
 
-* b) Indicar cuál es la instrucción crítica y calcular la frecuencia máxima de funcionamiento (0.5)
+Las fases de Fetch y acceso a memoria están determinadas por los retardos de las memorias utilizadas
 
-* c) Queremos mejorar el rendimiento utiliando segmentación. ¿Cual será la nueva frecuencia maxima del procesador? (0.5)
-
-* d) Si tenemos un programa de prueba formado únicamente por una instrucción, ¿Cuánto ciclos de reloj tardará el procesador segmentado en ejecutarla? (0.5)
-
-### Figura del Risc-V Monociclo
-
-![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2022-01-10-Examen-ASA2/P4-monociclo.png)
+El resto de retardos se consideran despreciables (0 ns)
 
 
-## Solución comentada
+**Se pide**:
 
-En estas soluciones se ha puesto lo que se supone que un **estudiante con conocimientos suficientes** debería escribir para tener la respuesta correcta: el **resultado** y la **justificación** de ese resultado. Además, se han incluido **comentarios adicionales**, que no serían parte de la solución, para aclarar conceptos y ayudar en la asimilación del conocimiento cuando se estén preparando los exámenes. También se incluyen algunos de los **razonamientos** y **decisiones** que tiene que tomar el estudiante y que deben ocurrir en su cabeza 
-
-### Pregunta 1: Rendimiento 
-
-* a) Calcula el número de ciclos de reloj totales que tarda cada computador en ejecutar el programa de pruebas (0.5)
-
-Hay que multiplicar los CPI de cada computador con el número de intrucciones que tiene su programa ejecutable:
-
-| Computador |  CPI | Instrucciones |Ciclos de reloj totales |
-|------------|------|---------------|------------------------|
-|  A         | 1    |  600          | 600                    |
-|  B         | 1.2  |  700          | 840                    |
-|  C         | 1.3  |  800          | 1040                   |
+**a)** (0.6 ptos) Calcula cuál es el retardo de la fase de Fetch  
+**b)** (0.6 ptos) Calcula el tiempo que tardan las instrucciones de tipo R  
+**c)** (0.6 ptos) Calcula el tiempo que tarda la instrucción ld  
+**d)** (0.7 ptos) Calcula la frecuencia máxima de funcionamiento de este computador  
 
 
-* b) Si sólo tuviésemos en cuenta el número de ciclos totales, ¿Qué computador tendría elegirías? (0.5)
+## Soluciones
 
-Si sólo disponemos de ese dato, el computador que mejores valores presenta es el A, ya que es el que tarda menos ciclos de reloj. Por supuesto esta medida es engañosa. Necesitamos más información para determinar de verdad cuál es el que tiene mejor rendimiento
+### Problema 1 (2.5 ptos): Rendimiento
 
-* c) Calcula el tiempo de CPU total que tarda cada computador en ejecutar el programa de pruebas (0.5)
+**a)**  Tendrá mejor rendimiento el procesador que ejecute el programa más rápidamente, es decir, el que tarde **menos tiempo**. Para ello calculamos primero el **número de ciclos** que tarda cada procesador, y dividimos por su frecuencia. Usamos **N** para representar el número de instrucciones totales del programa de prueba 
 
-Hay que multiplicar los ciclos totales que tarda el programa por el periodo de reloj de cada computador
+* **P1**:  Ciclos = `N*0.2*1 + N*0.4*2 + N*0.4*3 = N[0.2 + 0.8 + 1.2] = N * 2.2` = **4.4 millones de ciclos**
+* **P2**:  Ciclos = `N*0.2*1 + N*0.4*1 + N*0.4*3 = N[0.2 + 0.4 + 1.2] = N * 1.8` = **3.6 millones de ciclos**
+* **P3**:  Ciclos = `N*0.2*2 + N*0.4*3 + N*0.4*3 = N[0.4 + 1.2 + 1.2] = N * 2.8` = **5.6 millones de ciclos**
 
-Tcpu = Ciclos / Freq
+Dividiendo por la **frecuencia** de cada uno obtenemos el **tiempo**:
 
-| Computador | Ciclos | Freq (GHZ) |  Ciclos/Freq (ns) |
-|------------|--------|------------|-------------------|
-|  A         | 600    |  1         |  600              |
-|  B         | 840    |  1.5       |  560              |
-|  C         | 1040   |  2         |  520              |
+* **Tcpu_1** = `4.4*10^6 / 10^9` = **4.4ms**
+* **Tcpu_2** = `3.6*10^6 / 1.5*10^9` = **2.4ms**
+* **Tcpu_3** = `5.6*10^6 / 2*10^9` = **2.8ms**
 
-* d) A partir de los datos obtenidos en los apartados anteriores, indica qué computador es el más rápido, y cuánto más rápido es uno sobre el otro (0.5)
+El procesador con **mejor rendimiento** es el **P2**
 
-El computador más rapido es el C, ya que es el que menos tiempo tarda en ejecutar el programa de pruebas (520ns). Para saber cuánto más rápido es con respecto a los otros computadores utilizamos el rendimiento relativo:
+**b)** Para comparar procesadores utilizamos el rendimiento relativo (n)
 
-n1 = RendC/RendA = TcpuA / TcpuC = 600 / 520 = 1.15 (aprox)
-n2 = RendC/RendB = TcpuB / TcpuC = 560 / 520 = 1.08 (aprox)
-
-El computador C es aproximadamente 1.15 veces más rápido que el A, y 1.08 veces más rápido que el B
-
-* e) Suponiendo que no podemos modificar ni el CPI y ni la frecuencia de cada comptuador, ¿Cómo podríamos mejorar los resultados del computador C? (0.5)
-
-Podemos mejorar su rendimiento tocando la partes software: el compilador. Si optimizamos el compilador para que produzca menos instrucciones en su salida, bajará el número de ciclos totales y por tanto el tiempo de ejecución
-
-### Pregunta 2: Repertorio de instrucciones
-
-**COMENTARIOS**: Como siempre, hay que leer el enunciado detenidamente, y dedicar unos minutos a pensar sobre él, antes de empezar a contestar las preguntas. Como este computador tiene una arquitectura **registro-memoria**, dispondrá de instrucciones en las que alguno de los operandos se encuentren en memoria. Y efectivamente, viendo las instrucciones `add`, `sub` y `store` que nos definen, el segundo operando en todas ellas hace referencia a memoria
-
-* a) Escribe un fragmento de programa en el ensamblador de este computador que realice esta operación (0.5)
-
-Para realizar la operación pedida: `f = w + y - z` podemos elegir el registro que queramos, por ejemplo el x1:
-
-```asm
-add x1, w   #-- x1 = 0 + w
-add x1, y   #-- x1 = x1 + y
-sub x1, z   #-- x1 = x1 - z
-store x1, f #-- Almacenar x1 en f
-```
-
-* b) Calcula el número de accesos totales a memoria que se realizan, indicando cuáles son de lectura y cuáles de escritura (0.5)
-
-Las instrucciones están en memoria, por lo que para ejecutar cada una de ellas hay que leerla primero de memoria. Por tanto habrá 4 accesos de lectura para leer las instrucciones.
-
-Al ejecutar las instrucciones add y sub, hay un acceso a memoria, para leer la variable indicada. En la instrucción estore hay 1 acceso de escritura
-
-  * Número de accesos de lectura = 4 + 3 = 7
-  * Número de accesos de escritura = 1
-  * Total número de accesos a memoria: 8
+* **n** = R2 / R1 = Tcpu_1 / Tcpu_2 = 4.4 / 2.4 = 1.83.  **P2 es 1.83 veces más rápido que P1**
+* **n** = R2 / R3 = Tcpu_3 / Tcpu_2 = 2.8 / 2.4 = 1.17.  **P2 es 1.17 veces más rápido que P3**
 
 
-* c) Calcula el tráfico total en bytes que se intercambian el procesador y la memoria principal (1)
+### Problema 2 (2.5 ptos): Ordenacion/alineaiento/direccionamiento
 
-A partir del formato de las instrucciones, vemos que tienen un tamaño de 72 bits (9 bytes). El tráfico generado para la lectura de las instrucciones es de 4 * 9 = 36 bytes.  Las variables de memoria son de 64 bits (8 bytes). En todas las instrucciones se lee o escribe una variable, por lo que se transfieren 4 * 8 = 32 bytes
+**a)** 
+* `x1 = 0xE010`. Asignado por la instruccion li (direccionamiento inmediato)
+* `x2 = 0x40`. Se lee el Byte situado en la direccion E010 + 7
+* `x3 = 0x18A8`. Se lee la media palabra (2 bytes) de la direcion E010 + 1. El byte de E011 es el de menos peso (A8)
+* `x4 = 0x40302010`. Se lee la palabra (4 bytes) de la direccion E010 + 4. El byte de E014 es el de menor peso (10)
+* `x5 = CACABADACABAFECA`. Se lee la doble palabra (8 bytes) de la direccion E010 + 8. El byte de E018 es el de menor peso (CA)
 
-Por tanto, el tráfico total es de: 36 + 32 = **68 bytes**
+**b)**
 
+* Se accede siempre a la direccion base 0xF000
+* El byte 0x73 se guarda en F000 + 8
+* La media palabra 0x1801 se guarda en F000 + 9. En F009 se almacena el byte de menor peso (01)
+* La palabra 0x40302010 se guarda en F000 + B. En F00B se almacena el byte de menor peso (10)
+* La doble palabra 0xCACABADACABAFECA se guarda en F000 + 0. Se almacena el byte de menor peso en F000 (CA)
 
-d) Supón que las variables w,y,z y f están situadas consecutivamente en la memoria, a partir de la dirección **0x0000000102A00E00**, escribe el código máquina del programa del apartado a) (Escribe las instrucciones en hexadecimal) (0.5)
+El contenido de la memoria es (comenzando por la dirección F000):
 
-Instrucción: add x1, w:  Opcode: 0x1, x1=0x1, w=0x000000102A00E00. Siguiendo el formato de la instrucción, se codifica así: 0x000000102A00E0011
+0xCA, 0xFE, 0xBA, 0xCA, 0xDA, 0xBA, 0xCA, 0xCA, 0x73, 0x01, 0x18, 0x10, 0x20, 0x30, 0x40, 0x00
 
-Repetiendo para todas las instrucciones tenemos que el **código máquina** es:
+Si lo representamos en un tabla quedaría así:
 
-```
-0x0000000102A00E0011
-0x0000000102A00E0811
-0x0000000102A00E1012
-0x0000000102A00E1813
-```
+| Dir  |0 | 1| 2|3 |4 | 5|6 |7 |8 |9 |A |B |C |D |E |F |
+|------|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|0xE010|FF|A8|18|73|10|20|30|40|CA|FE|BA|CA|DA|BA|CA|CA|
+|0xF000|CA|FE|BA|CA|DA|BA|CA|CA|73|01|18|10|20|30|40| 0|
 
-### Pregunta 3: Circuitos lógicos
+### Pregunta 3 (2.5 Puntos): Circuitos lógicos
 
 * a) Explica brevemente la estructura y componentes de este circuito (0.5)
 
@@ -237,45 +204,24 @@ Como la señal sel está a 0, lo que llega a la entrada del registro es su propi
 
   Cuando sel se pone a 1, lo que llega a la entrada del registro es un 8, por lo que el registro se carga con ese valor inicial. Mientras sel valga 1, el registro valdrá 8. Al ponerse sel a 0 de nuevo la cuenta continúa (pero esta vez empezando en 8)
 
-### Pregunta 4: NanoRisc-V
+### Problema 4 (2.5 ptos): Computador nanoRiscV
 
-* a) Calcular el retardo de cada una de las fases: Fetch, Decodificación, Ejecución, Acceso a memoria y WriteBack para las instrucciones addi, ld, sd y beq (1 pto)
+ **a)** En la fase de Fetch es donde se cargan las instrucciones de la memoria ROM. Su retardo está determinado por el retardo de **lectura de la memoria ROM** que es de **20ns**. El resto de retardos es cero, por tanto:
 
-El retardo de la fase Fetch lo determina la memoria de instrucciones. Fetch: 170ps. Es el mismo para todas las instrucciones
-
-El retardo de la fase de decodificación está dado por el acceso al banco de registros (80ps) y el multiplexor del operando 2 de la alu (10ps): Total: 90ps
-
-El retardo de la fase de ejecución está dado exclusivamente por la Alu: 50ps
-
-El retardo de la fase de acceso a memoria lo determina la memoria de datos: 200ps
-
-El writeback es de 0 para sd. La instrucción de addi realiza una escritura en el banco de registros, y hay que tener en cuenta el retardo del multiplexor de la entrada de datos (10ps). Lo mismo ocurre con load, que también escribe en el banco de registros (10ps). Para la instrucción beq hay que tener en cuenta el retardo del multiplexor y el del sumador (10ps + 20ps = 30ps)
-
-  * Instrucción **addi**:
-    * Fetch: 170 ps, Decod: 90 ps, Ejec: 50ps,  WB: 10ps Total: **320 ps**
-  * Instrucción **ld**:
-    * Fetch: 170ps, Decod: 90 ps, Ejec: 50ps, Mem: 200ps. WB: 10ps Total: **520 ps**
-  * Instrucción **sd**:
-    * Fetch: 170ps, Decod: 90 ps, Ejec: 50ps, WB: 0. Total: **310 ps**
-  * Instrucción **beq**:
-    * Fetch: 170ps, Decod: 90 ps, Ejec: 50ps, WB: 30 ps. Total: **340 ps**
+Retardo Fetch = 20 ns
 
 
-* b) Indicar cuál es la instrucción crítica y calcular la frecuencia máxima de funcionamiento (0.5)
+**b)** En el caso de las instrucciones de **tipo R**, que en el nano-RISC son *add*, *sub*, *and* y *or*, NO hay fase de acceso a memoria. Los retardos de estas instrucciones están datos por:
 
-La instrucción crítica es la que tarda más tiempo en ejecutarse. Es la de load, con un retardo de 520ps. Por tanto, será la instrucción que determina la frecuencia máxima de funcionamiento del procesador: 1 / 520ps = 1.92Ghz (aprox.)
+retardo_R = R_fetch + R_decodificación + R_ejecución + R_memoria + R_writeback = 20ns + 5ns + 5ns + 0ns + 0ns = **30ns**
 
-* c) Queremos mejorar el rendimiento utiliando segmentación. ¿Cual será la nueva frecuencia maxima del procesador? (0.5)
+**c)** La instrucción *ld* además de los retardos anteriores (que en este ejemplo son iguales para todas las instrucciones) tenemos el retardo debido a la lectura de los datos de la memoria RAM, que es de 30ns. Por tanto, el retardo de ls es de 20ns + 5ns + 5ns + 30ns + 0ns = **60ns**
 
-Para segmentarlo hay que utilizar como frecuencia la de la etapa más crítica, que es la de acceso a memoria (200ps). Por tanto, la nueva frecuencia será 1 / 200ns = **5Ghz**
+**d)** Para calcular la frecuencia máxima necesitamos conocer el caso peor (la instrucción más lenta). La instrucción de *beq* y de *sd*, en este problema, tienen los mismos retrasos que las instrucciones R
 
-* d) Si tenemos un programa de prueba formado únicamente por una instrucción, ¿Cuánto ciclos de reloj tardará el procesador segmentado en ejecutarla? (0.5)
+La escritura en la memoria RAM tarda 20ns, pero se realiza en paralelo con las fases de fetch y decodifación por lo que no forma parte del retardo del ciclo actual
 
-  La versión segmentada está formada por 5 etapas, y cada etapa se ejecuta en un ciclo de reloj. En total la instruccion tarda 5 ciclos de reloj
-
-### Figura del Risc-V Monociclo
-
-![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2022-01-10-Examen-ASA2/P4-monociclo.png)
+Por ello, la instrucción que más tarda es **ld**, y por ello, la frecuencia máxima está dada por **fmax** = 1 / 60ns = **16.7 MHZ** (aprox).
 
 
 # Autores
