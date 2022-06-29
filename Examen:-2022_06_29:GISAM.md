@@ -93,7 +93,7 @@ sd x5, 0(x1)
 
 Dado el siguiente circuito
 
-![](P3.png)
+![](https://raw.githubusercontent.com/myTeachingURJC/Arq-computadores-01/main/wiki/Examenes/2022-01-10-Examen-ASA2/P3.png)
 
 * a) Explica brevemente la estructura y componentes de este circuito (0.5)
 * b) Calcula el retardo de la parte combinacional (0.5)
