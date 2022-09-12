@@ -24,7 +24,7 @@ S8: Ejercicios
 [S10: El computador NanoRisc-V](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07)  
 [S11: NanoRISC-V Monociclo (I)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S08)  
 [S12: NanoRISC-V Moniciclo (II). Ejercicios](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S09)  
-[S13: Procesador NanoRISC-V Multiciclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S10)
+[S13: Procesador NanoRISC-V Multiciclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S13)
 
 ### Tema 4: Segmentación
 [S14: Segmentación y rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S11)   
