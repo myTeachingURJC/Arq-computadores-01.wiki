@@ -23,7 +23,7 @@ S8: Ejercicios
 [S9: Nivel de Electrónica Digital](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06)  
 [S10: El computador NanoRisc-V](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07)  
 [S11: NanoRISC-V Monociclo (I)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S08)  
-[S12: NanoRISC-V Moniciclo (II). Ejercicios](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S09)  
+[S12: NanoRISC-V Moniciclo (II). Ejercicios](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S12)  
 [S13: Procesador NanoRISC-V Multiciclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S13)
 
 ### Tema 4: Segmentación
