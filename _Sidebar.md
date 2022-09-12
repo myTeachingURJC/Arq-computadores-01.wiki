@@ -15,7 +15,7 @@ S4: Ejercicios
 
 [S5: ISA. Repertorios CISC y RISC](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04)  
 [S6: Almacenamiento de operandos. ISA-RISCV](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04b)  
-[S7: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05)  
+[S7: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07)  
 S8: Ejercicios  
 
 ### Tema 3: El Procesador  
