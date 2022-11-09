@@ -11,7 +11,7 @@
 * [Sesión 6: Almacenamiento de operandos](#sesi%C3%B3n-6-isa-almacenamiento-de-operandos)  
   * [Ejercicio 1](#ejercicio-1-1)  
   * [Ejercicio 2](#ejercicio-2-1)  
-* [Sesión 5: Modos de direccionamiento. Tipos de instrucciones](#sesi%C3%B3n-5-modos-de-direccionamiento-tipos-de-instrucciones)
+* [Sesión 7: Modos de direccionamiento. Tipos de instrucciones](#sesi%C3%B3n-7-modos-de-direccionamiento-tipos-de-instrucciones)
   * [Ejercicio 1](#ejercicio-1-2)  
   * [Ejercicio 2](#ejercicio-2-2)  
   * [Ejercicio 3](#ejercicio-3-1)  
@@ -235,9 +235,9 @@ Todas las instrucciones ocupan 5 bytes (40 bits), y todas realizan acceso a memo
 
 El tráfico total debido a la lectura de las **instrucciones** es de 5 * 5 = **25 bytes**. El trafíco debido a los **datos** es de 5 * 4 = **20 bytes**. El tráfico total es de 25 + 25 = **45 bytes**
 
-## Sesión 5: Modos de direccionamiento. Tipos de instrucciones
+## Sesión 7: Modos de direccionamiento. Tipos de instrucciones
 
-Soluciones a los ejercicios propuestos en la [sesión 5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05-)
+Soluciones a los ejercicios propuestos en la [sesión 7: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07)
 
 ### Ejercicio 1
 
