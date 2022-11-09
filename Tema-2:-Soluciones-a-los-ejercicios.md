@@ -8,7 +8,7 @@
   * [Ejercicio 1](#ejercicio-1)  
   * [Ejercicio 2](#ejercicio-2)  
   * [Ejercicio 3](#ejercicio-3)  
-* [Sesión 4b: Almacenamiento de operandos](#sesi%C3%B3n-4b-isa-almacenamiento-de-operandos)  
+* [Sesión 6: Almacenamiento de operandos](#sesi%C3%B3n-6-isa-almacenamiento-de-operandos)  
   * [Ejercicio 1](#ejercicio-1-1)  
   * [Ejercicio 2](#ejercicio-2-1)  
 * [Sesión 5: Modos de direccionamiento. Tipos de instrucciones](#sesi%C3%B3n-5-modos-de-direccionamiento-tipos-de-instrucciones)
@@ -159,9 +159,9 @@ addi x3, x3, 2
 
 Este programa calcula la expresión `x3 = 1 + 2`
 
-## Sesión 4b: ISA. Almacenamiento de operandos
+## Sesión 6: ISA. Almacenamiento de operandos
 
-Soluciones a los ejercicios propuestos en la [sesión 4b: ISA. Almacenamiento de operandos](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04b)
+Soluciones a los ejercicios propuestos en la [sesión 6: ISA. Almacenamiento de operandos](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06)  
 
 
 ### Ejercicio 1
