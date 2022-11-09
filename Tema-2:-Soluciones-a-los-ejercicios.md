@@ -26,7 +26,7 @@
 
 ## Sesión 5: ISA. Repertorios CISC y RISC
 
-Soluciones a los ejercicios propuestos en la [sesión 4: ISA. Repertorios CISC y RISC](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04)
+Soluciones a los ejercicios propuestos en la [sesión 5: ISA. Repertorios CISC y RISC](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05)
 
 ### Ejercicio 1
 
