@@ -321,11 +321,11 @@ En esta tabla se resume toda la información:
 | store_byte x2, 0xBA10 | si            | 1                  |
 | store_half x3, 0xBA07 | no            | 2                  |
 | store_half x4, 0xBA0A | si            | 1                  |
-| store_half x5, 0xBA1D | no            | 2                  |
+| store_half x5, 0xBA1D | x             | 1                  |
 | store_word x6, 0xBA01 | no            | 2                  |
 | store_word x7, 0xBA0F | no            | 2                  |
 | store_word x8, 0xBA18 | si            | 1                  |
-| **Total**             |               | 13 accesos         |
+| **Total**             |               | 12 accesos         |
 
 ### Ejercicio 5
 
