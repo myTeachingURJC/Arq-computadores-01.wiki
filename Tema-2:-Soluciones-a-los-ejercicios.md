@@ -295,7 +295,7 @@ Para poder ejecutarse cada una de las instrucciones será necesario primero un a
 * a) Como los bytes son las unidades mínimas de información (y son atómicas) no hay nunca problemas de alineamiento. Sólo habrá **1 acceso** para leer el dato  
 * b) 1 acceso
 * c) En el caso de las medias palabras, el número de accesos depende de si se accede a una dirección alineada o no. Las direcciones alineadas para las palabras son las direcciones pares. Así, si se lee una media palabra de una dirección par, sólo habrá un único acceso a memoria. Pero si se lee de una dirección impar, habrá 2. Como el dato está en la dirección 0x2000, que es par, el **número de accesos es 1**  
-* d) Como está en una dirección impar, el **número de accesos es de 2**
+* d) De los dos bytes de la media palabra, uno está en la palabra de la dirección 0x2004 y el otro en la de la dirección 0x2008. Por tanto el **número de accesos es de 2**
 * e) Número de accesos: 1
 * f) La direcciones alineadas para las palabras son las que son múltiplo de 4. En hexadecimal es fácil reconocerlas porque acaban en 0, 4, 8 ó C. Si la lectura es en una dirección alineada, sólo habrá un único acceso. Si es a una dirección no alineada entonces se necesitarán 2 accesos. La dirección 0x2000 está alineada, así que el **número de accesos es de 1**
 * g) Dirección alineada: Número de accesos: 1
