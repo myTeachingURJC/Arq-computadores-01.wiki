@@ -71,31 +71,43 @@ Esta es la situación inicial: La memoria contiene 0x00 en todas sus posiciones:
 | 0x2002FFF0     | 00 |00 | 00| 00| 00| 00| 00| 00| 00| 00| 00| 00 | 00 | 00| 00| 00|
 
 
+* El registro x1 se inicializa con el valor `0x2002FFF0`. Es el registro que se usa para acceder a memoria (direccionamiento indirecto)
+* Primer store: Se almacena el registro x1 en la dirección 0x2002FFF0.  0x22 --> (0x2002FFF0)
+* Segundo store: Se almacena el mismo valor en la dirección siguiente: 0x22 --> (0x2002FFF1)
+* Tercer store: Se almacena el valor 0x3344 a partir de la dirección 0x2002FFF7. Como es big endian los valores guardados son: 0x33 y 0x44
+* Cuarto store: Se almacena el valor 0xBACA a partir de la dirección 0x2002FFF9. Como es big endian los valores son: 0x00, 0x00, 0xBA y 0xCA
+* Quinto store: Se actualiza el registro x1 con el valor 0x2002FFFF. Se guarda la palabra en x1 (0x2002FFFF) a partir de la dirección 0x2002FFFF: Como es big endian los valores serán: 0x20, 0x02, 0xFF y 0xFF
 
+La memoria final quedaría así:
 
+| Dirección      | 0  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | A | B  | C  | D | E | F |
+|----------------|----|---|---|---|---|---|---|---|---|---|---|----|----|---|---|---|
+| 0x2002FFF0     | 22 |22 | 0 | 0 | 0 | 0 | 0 | 33| 44| 0 | 0 | BA | CA | 0 | 0 |20 |
+| 0x20030000     | 02 |FF | FF| 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | 0  | 0 | 0 | 0 |
 
-----
+Pero cómo sólo piden los 16 primeros bytes, el resultado es este:
 
-**a)**  Cuando se usa el compilador C1, el número de instrucciones es I1 = 10^6. Calculamos primero el número de ciclos que tarda en ejecutar este programa, sabiendo los CPIs de cada tipo de instrucciones:
+| Dirección      | 0  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | A | B  | C  | D | E | F |
+|----------------|----|---|---|---|---|---|---|---|---|---|---|----|----|---|---|---|
+| 0x2002FFF0     | 22 |22 | 0 | 0 | 0 | 0 | 0 | 33| 44| 0 | 0 | BA | CA | 0 | 0 |20 |
 
-* **Ciclos1** = `I1*0.1*1 + I1*0.6*3 + I1*0.3*2 = I1[0.1 + 1.8 + 0.6] = I1*2.5` = **2.5 Millones de ciclos**
+**b)** La memoria tiene una achuran de 32-bits, por lo que la dibujamos así (Con los valores que se han escrito)
 
-Ahora calculamos el tiempo que tarda en ejecutar el programa de pruebas:
+| Direccion | +0 | +1 | +2 | +3 |
+|-----------|----|----|----|----|
+|0x2002FFF0 | 22 | 22 |    |    |
+|0x2002FFF4 |    |    |    | 33 |
+|0x2002FFF8 | 44 | 0  | 0  | BA |
+|0x2002FFFC | CA |    |    | 20 |
+|0x20030000 | 02 | FF | FF |    |
 
-* **Tcpu_1** = `2.5*10^6 / 2*10^9` = **1.25ms**
+* Primer store: 1 acceso (es la escritura de 1  byte)
+* Segundo store: 1 acceso (es la escritura de 1 byte)
+* Tercer store: Se escribe una meida palabra en las direcciones 0x2002FFF7 y 0x2002FFF8: 2 accesos
+* Cuarto store: Se escribe una palabra en las direcciones 0x2002FFF9, 0x2002FFFA, 0x2002FFFB y 0x0x2002FFFC: 2 accesos (Palabra 0x2002FFF8 y 0x2002FFFC)
+* Quinto store: Se escribe una palabra en las direcciones 0x2002FFFF, 0x20030000, 0x2003001 y 0x2003002: 2 accesos (Palabras 0x2002FFFC y 0x2003000)
 
-**b)** Usando el compilador C2, el nuevo programa de pruebas en código máquina tiene I2 = 1.2*10^6 Instrucciones. Calculamos los ciclos que tarda en ejecutarse ahora:
-
-* **Ciclos2** = `I2*0.2*1 + I2*0.5*3 + I2*0.3*2 = I2[0.2 + 1.5 + 0.6] = I2*2.3` = **2.76 Millones de ciclos**
-
-* **Tcpu_2** = `2.76*10^6 / 2*10^9` = *1.38ms*
-
-**c)** Utilizamos el rendimiento relativo para comparar el rendimiento del procesador con ambos compiladores:
-
-n = R1 / R2 = Tcpu_2 / Tcpu_1 = 1.38ms / 1.25ms = 1.1 (aprox)
-
-El rendimiento del procesador con el compilador C1 es **1.1 veces** mejor que con el compilador C2
- 
+En total se necesitan realizar **8 accesos a memoria**
 
 # Autores
 
