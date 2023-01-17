@@ -43,7 +43,7 @@ Se pide:
 
 **d)** (1 pto) Ahora añadimos una memoria ROM. Su salida se almacena en el registro 2. Calcula la frecuencia máxima de este nuevo circuito
 
-![](Problema-dibujo-02.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2022-12-21-Parcial3-GISAM/Problema-dibujo-02.png)
 
 **e)** (1 pto) La memoria ROM contiene la siguiente información en hexadecimal (Comenzando en la dirección 0):
 
