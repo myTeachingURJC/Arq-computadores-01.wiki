@@ -37,7 +37,7 @@ Se pide:
 
 **a)** (1 pto) Describe brevemente los elementos de este circuito, y de qué tipo son (combinacionales/secuenciales)
 
-**b)** (1 pto) Suponiendo que la señal ena está a `1` todo el tiempo, y que inicialmente el registro tiene el valor 0, Indica la salida de este registro en los siguientes 3 ciclos de reloj (tras 3 flancos de subida del reloj)
+**b)** (1 pto) Suponiendo que la señal `ena` está a `1` todo el tiempo, y que inicialmente el registro tiene el valor 0, Indica la salida de este registro en los siguientes 3 ciclos de reloj (tras 3 flancos de subida del reloj)
 
 **c)** (1 ptos) Calcula su frecuencia máxima
 
