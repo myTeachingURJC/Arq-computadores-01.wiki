@@ -54,25 +54,25 @@ Se pide:
 
 * Ciclos en ejecutar las instrucciones de tipo A:  CiclosA = 0.2 * I1 * 2 = 0.4 * 2000 = 800 ciclos
 * ciclos en ejecutar las instrucciones de tipo B:  CiclosB = 0.8 * I1 * 1 = 0.8 * 2000 = 1600 ciclos
-* Ciclos totales = CiclosA + CiclosB = 800 + 1600 = 2400 ciclos
+* **Ciclos totales** = CiclosA + CiclosB = 800 + 1600 = **2400 ciclos**
 
 **b)** Como conocemos la frecuencia del procesador y los ciclos, aplicamos directamente la fórmula para calcular el tiempo de CPU:
 
-* Tcpu1 = ciclos / F = 2400 / 1Ghz = 2400 ns = 2.4 µs
+* Tcpu1 = ciclos / F = 2400 / 1Ghz = 2400 ns = **2.4 µs**
 
 **c)** Al compilar el programa de pruebas para el procesador P2, tenemos un programa en código máquina de I2=1500 instrucciones. El número de ciclos lo calculamos usando las mismas ecuaciones que el apartado a
 
 * CiclosA = 0.3 * I2 * 2.5 = 1125 ciclos
 * CiclosB = 0.7 * I2 * 1.5 = 1575 ciclos
-* Ciclos totales = CiclosA + CiclosB = 1125 + 1575 = 2700 ciclos
+* **Ciclos totales** = CiclosA + CiclosB = 1125 + 1575 = **2700 ciclos**
 
 **d)** Aplicando directamente la fórmula, calculamos el tiempo de CPU:
 
-* Tcpu2 = ciclos / F = 2700 / 1.8Ghz = 1500 ns = 1.5 µs
+* Tcpu2 = ciclos / F = 2700 / 1.8Ghz = 1500 ns = **1.5 µs**
 
 **e)** Como tenemos el tiempo de cpu, el que tarda menos tiempo será el que ofrezca mejor rendimiento. Por tanto, elegimos el procesador P2. Para calcular cuánto mejor es, usamos el rendimiento relativo:
 
-* n = R2 / R1 = Tcpu1 / Tcpu2 = 2.4 / 1.5 = 1.6 (aprox).  El procesador P2 es 1.6 veces más rápido que P1 (Su rendimento es 1.6 veces mejor que P1)
+* n = R2 / R1 = Tcpu1 / Tcpu2 = 2.4 / 1.5 = 1.6 (aprox).  El procesador **P2** es **1.6** veces más rápido que P1 (Su rendimento es 1.6 veces mejor que P1)
 
 
 
