@@ -58,7 +58,7 @@ Se pide:
 
 **b)** Como conocemos la frecuencia del procesador y los ciclos, aplicamos directamente la fórmula para calcular el tiempo de CPU:
 
-* Tcpu1 = ciclos / F = 2400 / 1Ghz = 2400 ns = 2.4 ms
+* Tcpu1 = ciclos / F = 2400 / 1Ghz = 2400 ns = 2.4 µs
 
 **c)** Al compilar el programa de pruebas para el procesador P2, tenemos un programa en código máquina de I2=1500 instrucciones. El número de ciclos lo calculamos usando las mismas ecuaciones que el apartado a
 
@@ -68,7 +68,7 @@ Se pide:
 
 **d)** Aplicando directamente la fórmula, calculamos el tiempo de CPU:
 
-* Tcpu2 = ciclos / F = 2700 / 1.8Ghz = 1500 ns = 1.5 ms
+* Tcpu2 = ciclos / F = 2700 / 1.8Ghz = 1500 ns = 1.5 µs
 
 **e)** Como tenemos el tiempo de cpu, el que tarda menos tiempo será el que ofrezca mejor rendimiento. Por tanto, elegimos el procesador P2. Para calcular cuánto mejor es, usamos el rendimiento relativo:
 
