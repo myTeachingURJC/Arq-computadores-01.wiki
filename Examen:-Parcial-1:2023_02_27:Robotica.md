@@ -40,11 +40,11 @@ Para comprobar el rendimiento de ambos procesadores se escribe un programa de pr
 
 Se pide:
 
-a) (1 pto) Calcular los ciclos que tarda el procesador P1 en ejecutar el programa de pruebas
-b) (1 pto) Calcular el tiempo que tarda el procesador P1 en ejecutar el programa de pruebas
-c) (1 pto) Calcular los ciclos que tarda el procesador P2 en ejecutar el programa de pruebas
-d) (1 pto) Calcular el tiempo que tarda el procesador P2 en ejecutar el programa de pruebas
-e) (1 pto) ¿Qué procesador elegirías para el robot? ¿Cuánto es mejor el rendimiento de un procesador con respecto al otro?
+**a)** (1 pto) Calcular los ciclos que tarda el procesador P1 en ejecutar el programa de pruebas  
+**b)** (1 pto) Calcular el tiempo que tarda el procesador P1 en ejecutar el programa de pruebas  
+**c)** (1 pto) Calcular los ciclos que tarda el procesador P2 en ejecutar el programa de pruebas  
+**d)** (1 pto) Calcular el tiempo que tarda el procesador P2 en ejecutar el programa de pruebas  
+**e)** (1 pto) ¿Qué procesador elegirías para el robot? ¿Cuánto es mejor el rendimiento de un procesador con respecto al otro?  
 
 **NOTA**: Justifica todas las respuestas, indicando las ecuaciones y razonamiento usados
 
