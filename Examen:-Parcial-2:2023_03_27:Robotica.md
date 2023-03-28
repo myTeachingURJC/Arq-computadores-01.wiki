@@ -50,7 +50,7 @@ Resuelve los siguientes apartados, calculando el resultado y justificando cómo 
 **a)** (2.5 ptos) Inicialmente los registros están inicializados a 0. Indica el valor de los registros tras ejecutar las siguientes instrucciones:
 
 
-```
+```asm
 li t0, 0xBEBECAF3
 lb t1, (t0)   #-- Inst 1
 addi t0,t0,1
