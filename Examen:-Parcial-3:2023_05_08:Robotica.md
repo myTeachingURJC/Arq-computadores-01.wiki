@@ -2,7 +2,7 @@
 
 # Examen Parcial 3: 2023-05-08. Robótica
 
-* **Tiempo**: 50 minutos
+* **Tiempo**: 60 minutos
 * **Tipo de examen**: Presencial. Realizado a través de Aula Virtual. Acceso a la wiki (Internet)
 * **Temario**: S9, S10 y S11
   
