@@ -2,7 +2,7 @@
 
 # Sesión de Teoría 2: Computadores y Rendimiento (Parte I)
 
-* **Tiempo**: 2h  
+* **Tiempo**: 2h  (1h teoría + 1h ejercicios laboratorio)
 * **Objetivos de la sesión**:
   * Comprender el contexto de los computadores y sus abstracciones
   * Corrección de Ejercicios de Prácticas
