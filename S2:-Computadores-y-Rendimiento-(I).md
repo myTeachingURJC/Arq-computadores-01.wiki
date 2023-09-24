@@ -222,6 +222,10 @@ Os propongo que leais estas páginas del libro de referencia: "Computer Organiza
 
 Resolución de los ejercicios de las sesiones de prácticas (L1 y L2). **Recuerda** que las [soluciones están disponibles](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/SOLUCIONES-a-los-ejercicios#sesi%C3%B3n-1), por si las quieres ver por tu cuenta
 
+## Notas para el profesor
+* Título informal de la clase: "En busca de la mejora del rendimiento..."
+* Además de entender cómo funciona un computador, los ingenieros estamos muy obsesionados con lograr que vaya cada vez más rápido... que ejecuten cada vez más instrucciones en menos tiempo...
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
