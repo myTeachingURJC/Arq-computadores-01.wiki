@@ -305,6 +305,12 @@ Resolución de los [ejercicios de la sesión 2 de Prácticas](https://github.com
  
 **Recuerda** que las [soluciones están disponibles](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-1:-Soluciones-a-los-ejercicios), por si las quieres ver por tu cuenta
 
+## Notas para el profesor
+* Título informal de la clase: **"No me la dan con queso..."**
+* Computador A:  Risc-v, 10Ghz, tri-core.. tecnología cmos powerplus nuclear, 
+* Computador B: Intel, core 200, paralell. Aartificitian Ingeligence manager 2.0, memoria dual plus 73 y tecnología GPT 4.0....
+* Cualquier fabricante te dirá que su procesador es el mejor, y te lo querrá vender... es su trabajo. Pero tú tendrás que realizar mediciones, comparar y decididor cuál es mejor para el proyecto que estás desarrollando
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
