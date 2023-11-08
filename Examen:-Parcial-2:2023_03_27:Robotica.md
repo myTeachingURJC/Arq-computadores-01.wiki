@@ -79,6 +79,7 @@ El procesador usa ordenación little endian por lo que el byte leido en la prime
 * **Inst 5**: Leer la palabra de la dirección 0xBEBECAF6. t5 = 0xDADECABA (little endian)
 
 El valor final de t0 es 0xBEBECAF6
+t6 y t7 no se han usado, por tanto tienen sus valores iniciales: 0. t6 = 0. t7 = 0
 
 **b)**
 
