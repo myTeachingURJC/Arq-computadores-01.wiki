@@ -39,7 +39,7 @@ Tenemos un computador de **32-bits** que dispone de **16 registros de propósito
 
 Resuelve los siguientes apartados, calculando el resultado y justificando cómo lo has obtenido
 
-**a)** (2.5 ptos) Suponiendo que inicialmente los registros contienen los siguientes valores: `x1=0`,`x2=0x0022`, `x3=0x3344`, `x4=0xBACA`, `x5=0xCACABADACABAFECA`, indica el contenido de los 16 bytes de memoria situados desde la direción 0x2002FFF0, al ejecutarse las siguientes instrucciones. Inicialmente la memoria de datos contiene 0x00 en todas sus posiciones
+**a)** (2.5 ptos) Suponiendo que inicialmente los registros contienen los siguientes valores: `x1=0`,`x2=0x0022`, `x3=0x3344`, `x4=0xBACA`, `x5=0xCABAFECA`, indica el contenido de los 16 bytes de memoria situados desde la direción 0x2002FFF0, al ejecutarse las siguientes instrucciones. Inicialmente la memoria de datos contiene 0x00 en todas sus posiciones
 
 ```asm
 li x1, 0x2002FFF0
