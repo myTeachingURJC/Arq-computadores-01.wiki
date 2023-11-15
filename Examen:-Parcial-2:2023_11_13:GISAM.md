@@ -2,9 +2,9 @@
 
 # Examen Parcial 2: 2023-11-13. GISAM
 
-* **Tiempo**: 40 minutos
+* **Tiempo**: 50 minutos
 * **Tipo de examen**: Presencial. Realizado a través de Aula Virtual. Acceso a la wiki (Internet)
-* **Temario**: S1-S4
+* **Temario**: S5,S6,S7 y S8
   
 ## Contenido
 
@@ -27,55 +27,60 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 * Las respuesats incorrectas restan un 25% del valor de la pregunta
 * Solución disponible en Aula virtual
 
-### Problema (5 ptos): Rendimiento
+### Problema (5 ptos): Ordenacion/alineamiento/direccionamiento
 
-Para un proyecto audiovisual que estamos desarrollando, tenemos un programa que realiza todos los cálculos necesarios para renderizar en tiempo real una imagen y mostrarla en una pantalla. Necesitamos que este programa tarde como máximo 20ms. El 80% de las instrucciones son de multiplicación y el 20% restante de los demás tipos. También necesitamos que el sistema computador consuma lo menos posible para alargar la vida de la batería
+Tenemos un computador de 32-bits que dispone de 8 registros de propósito general (a0-a7). La anchura de la memoria es de 32-bits.  La ordenación que usa es **Little-endian**. Para acceder a los datos de la memoria utiliza un direccionamiento **directo**. Puede acceder tanto a datos alineados como no alineados. Estas son algunas de las instrucciones disponibles:
 
-En el mercado hemos encontrado los procesadores P1 y P2, que funcionan en el rango de frecuencias entre 50Mhz - 1GHZ. Los fabricantes nos proporcionan la información sobre los ciclos que tarda cada instrucción
+* `lb rd, dir`: Leer el byte que hay en la dirección dir y guardarlo en el registro rd
+* `lh rd, dir`: Leer la media palabra que hay en la dirección dir y guardarla en el registro rd
+* `lw rd, dir`: Leer la palabra que hay en la dirección dir y guardarla en el registro rd
 
-|   |  Multiplicacion | Resto de Instrucciones |
-|---|-----------------|-----------------------|
-|P1 |    5 ciclos     |     1 ciclo           |
-|P2 |    2 ciclos     |     1 ciclo           |
+Este es el contenido de la memoria, a partir de la dirección 0xCAFEBAC0. Todos los valores están en hexadecimal
 
-Sabemos que nuestro programa tiene un total de 1 millón de instrucciones
-En la documentación técnica de los procesadores encontramos también que el consumo aumenta con la frecuencia de su reloj
+| Dirección      | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | A | B | C | D | E | F |
+|----------------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0xCAFEBAC0     |00 |11 | AA|CA |FE |FF |FF | FF| FF| FF| FF| FE|CA |BA |DA | 22|
 
-Se pide:
 
-**a)** (1 pto) Calcular el CPI del procesador P1 al ejecutar este programa
+Resuelve los siguientes apartados, calculando el resultado y **justificando** cómo lo has obtenido
 
-**b)** (1 pto) ¿A qué frecuencia de reloj tiene que funcionar el procesador P1 para que el programa se ejecute como máximo en 20ms?
+**a)** (2.5 ptos) Los registros están inicializados a 0. Indica el valor de los registros tras ejecutar las siguientes instrucciones:
 
-**c)** (1 pto) Calcular el CPI del procesador P2 al ejecutar este programa
 
-**d)** (1 pto) ¿A qué frecuencia de reloj tiene que funcionar el procesador P2 para que el programa se ejecute como máximo en 20ms?
+```
+lb a1, 0xCAFEBAC1
+lb a2, 0xCAFEBACF
+lh a3, 0xCAFEBAC3
+lh a4, 0xCAFEBACC
+lw a5, 0xCAFEBACB
+```
 
-**e)** (1 pto) ¿Qué procesador elegirías para la aplicación?
+**b)** (2.5 ptos) Indica el número de accesos a memoria que emplea cada instrucción de load para leer los datos
 
 
 ## Solución al problema
 
-**a)** Para obtener el CPI del P1 al ejecutar el programa basta con calcular la media de los ciclos. Sabemos que el 80% de las instrucciones tardan 5 ciclos y que el 20% restante 1 ciclo, en media tardarán:
+**a)**
 
-* **CPI1** = `0.8 * 5 + 0.2 * 1` = **4.2**
+El procesador usa ordenación little endian por lo que el byte leido en la primera posición es el de menor peso
 
-**b)** Queremos que el programa tarde 20ms, por tanto su tiempo de CPU será de 20ms: Tcpu1 = 20ms
-  Utilizando la ecuación clásica del rendimiento despejamos la frecuencia:
+* Inst 1: Leer el byte de la dirección 0xCAFEBAC1. a1 = 0x11
+* Inst 2: Leer el byte de la dirección 0xCAFEBACF. a2 = 0x22
+* Inst 3: Leer la media palabra de la dirección 0xCAFEBAC3. a3 = 0xFECA
+* Inst 4: Leer la media palabra de la direccion 0xCAFEBACC. a4 = 0xBACA
+* Inst 5: Leer la palabra de la dirección 0xCAFEBACB. a5 = 0xDABACAFE
 
-*  **Tcpu1** <= `(I * CPI1) / F1 --> F1 >= I * CPI1 / Tcpu1  --> F1 >= (10^6 * 4.2) / (20 * 10^-3)` = **210Mhz**
+El resto de registros valen 0
 
-  Necesitamos que el reloj del procesador P1 sea al menos de 210 Mhz
+**b)**
 
-**c)** Repetimos los cálculos para P2:
+* Inst 1: Un acceso. Es una lectura de un byte. Nos da igual el alineamiento y la ordenación
+* Inst 2: Un Acceso. Mismo razonamiento que con la instrucción 1
+* Inst 3: Dos accesos a memoria. La media palabra tiene un byte en una palabra y el otro en la siguiente (Acceso a dirección no alineada)
+* Inst 4: Un Acceso. Lectura de la media palabra situada en una dirección alineada
+* Inst 5: Dos accesos. Lectura de una palabra situada en una dirección NO alineada
 
-* **CPI2** = `0.8 * 2 + 0.2 * 1` = **1.8**
-
-**d)** Recalculamos la frecuencia para P2:  El tiempo de cpu es el mismo: tcpu2 = 20ms
-
-* **F2** >= `I * CPI2 / Tcpu2 ---> F2 >= (10^6 * 1.8) / (20 * 10^-3)` = **90Mhz**
-
-**e)** El procesador P1 a 210Mhz ejecuta el programa en el mismo tiempo que el procesador P2 a 90Mhz. Es decir, que tienen el mismo rendimito. Pero P2 tiene un reloj de frecuencia menor, por lo que consumirá menos. Elegiría el procesador P2  (¡P2, te elijo a ti!)
+Número total de accesos: 1 + 1 + 2 + 1+ 2 = 7 (No pedido en el enunciado)
 
 # Autores
 
