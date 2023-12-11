@@ -6,7 +6,7 @@
 
 * [S14: Segmentación y rendimiento](#s14-segmentaci%C3%B3n-y-rendimiento)   
   * [Ejercicio 1](#ejercicio-1)  
-* [Sesión 15: NanoRISC-v segmentado]()  
+* [Sesión 15: NanoRISC-v segmentado](#s15-nanorisc-v-segmentado)  
   * [Ejercicio 1](#ejercicio-1-1)
   * [Ejercicio 2](#ejercicio-2)  
   * [Ejercicio 3](#ejercicio-3)  
