@@ -10,6 +10,7 @@ Teoría de **Arquitectura de Computadores** que se imparte en la asignatura **Ar
   * [S1: Introducción a los computadores](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S01)  
   * [S2: Computadores y rendimiento (I)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S02)  
   * [S3: Computadores y rendimiento (II)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S3:-Computadores-y-Rendimiento-(II))
+  * S4: Ejercicios
 * **Tema 2**: Diseño de un repertorio de instrucciones  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/02_LenguajeEnsamblador.pdf))   
   * [S5: ISA. Repertorios CISC y RISC](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05)  
   * [S6: Almacenamiento de operandos. ISA-RISCV](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06)  
