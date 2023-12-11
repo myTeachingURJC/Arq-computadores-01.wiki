@@ -4,7 +4,7 @@
 
 ## Contenido
 
-* [S9: Nivel de Electrónica Digital](#sesi%C3%B3n-6-nivel-de-electr%C3%B3nica-digital)   
+* [S9: Nivel de Electrónica Digital](#s9-nivel-de-electr%C3%B3nica-digital)   
   * [Ejercicio 1](#ejercicio-1)  
   * [Ejercicio 2](#ejercicio-2)  
   * [Ejercicio 3](#ejercicio-3)  
