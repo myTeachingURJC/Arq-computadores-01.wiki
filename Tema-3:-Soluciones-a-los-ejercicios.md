@@ -167,9 +167,9 @@ Soluciones correspondientes a la [Sesión 10: Computador NanoRisc-V](https://git
 
 * **Apartado i)**: El tiempo total que tarda el programa se obtiene multiplicando los 15 ciclos por el periodo de la frecuencia de reloj (70ns): 1050ns. Tarda aproximadamente 1ms
 
-## Sesión 8: Procesador NanoRisc-V monociclo
+## Sesión 11: Procesador NanoRisc-V monociclo
 
-Soluciones a los ejercicios de la [Sesión 8: NanoRisc-V monociclo (I)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S08)  
+Soluciones a los ejercicios de la [Sesión 11: NanoRisc-V monociclo (I)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S11)  
 
 ### Ejercicio 1
 
