@@ -4,17 +4,17 @@
 
 ## Contenido
 
-* [Sesión 6: Nivel de Electrónica Digital](#sesi%C3%B3n-6-nivel-de-electr%C3%B3nica-digital)   
+* [S9: Nivel de Electrónica Digital](#sesi%C3%B3n-6-nivel-de-electr%C3%B3nica-digital)   
   * [Ejercicio 1](#ejercicio-1)  
   * [Ejercicio 2](#ejercicio-2)  
   * [Ejercicio 3](#ejercicio-3)  
   * [Ejercicio 4](#ejercicio-4)  
   * [Ejercicio 5](#ejercicio-5)  
-* [Sesión 7: El computador NanoRisc-V](#sesi%C3%B3n-7-el-computador-nanorisc-v)   
+* [S10: El computador NanoRisc-V](#sesi%C3%B3n-7-el-computador-nanorisc-v)   
   * [Ejercicio 1](#ejercicio-1-1)   
   * [Ejercicio 2](#ejercicio-2-1)   
   * [Ejercicio 3](#ejercicio-3-1)
-* [Sesión 8: El procesador NanoRisc-V monociclo](#sesi%C3%B3n-8-procesador-nanorisc-v-monociclo)  
+* [S11: El procesador NanoRisc-V monociclo](#sesi%C3%B3n-8-procesador-nanorisc-v-monociclo)  
   * [Ejercicio 1](#ejercicio-1-1)  
   * [Ejercicio 2](#ejercicio-2-1)  
   * [Ejercicio 3](#ejercicio-3-1)  
@@ -26,9 +26,9 @@
 * [Enlaces](#enlaces)
 
 
-## Sesión 6: Nivel de Electrónica digital
+## S9: Nivel de Electrónica digital
 
-Soluciones a los ejercicios propuestos en la [sesión 6: Nivel Electrónica digital](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06b)
+Soluciones a los ejercicios propuestos en la [sesión 9: Nivel Electrónica digital](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S09)
 
 ### Ejercicio 1
 
