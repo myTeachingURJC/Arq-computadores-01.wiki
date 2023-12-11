@@ -125,9 +125,9 @@ Observamos que el **periodo de la señal q** es justo **el doble** del periodo d
   La frecuencia máxima a la que puede funcionar es de 250Mhz, pero a través de la señal de control cnt lo que se hace es que funcione a una frecuencia 4 veces menor. Es un ejemplo de cómo hacer que un contador funcione más lentamente
 
 
-## Sesión 7: El computador NanoRisc-V
+## S10: El computador NanoRisc-V
 
-Soluciones correspondientes a la [Sesión 7: Computador NanoRisc-V](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07-b)  
+Soluciones correspondientes a la [Sesión 10: Computador NanoRisc-V](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-3:-Soluciones-a-los-ejercicios#sesi%C3%B3n-7-el-computador-nanorisc-v)  
 
 ### Ejercicio 1
 
