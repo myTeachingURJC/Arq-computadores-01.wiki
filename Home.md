@@ -11,16 +11,21 @@ Teoría de **Arquitectura de Computadores** que se imparte en la asignatura **Ar
   * [S2: Computadores y rendimiento (I)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S02)  
   * [S3: Computadores y rendimiento (II)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S3:-Computadores-y-Rendimiento-(II))
 * **Tema 2**: Diseño de un repertorio de instrucciones  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/02_LenguajeEnsamblador.pdf))   
-  * [S4: ISA. Repertorios CISC y RISC](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04-)  
-  * [S5: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05-)  
+  * [S5: ISA. Repertorios CISC y RISC](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05)  
+  * [S6: Almacenamiento de operandos. ISA-RISCV](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06)  
+  * [S7: Modos de direccionamiento. Tipos de instrucciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07)  
+  * S8: Ejercicios  
 * **Tema 3**: El procesador([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/03_Procesador.pdf))  
-  * [S5: El computador nanoRISC-V](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S05)  
-  * [S6: Procesador NanoRISC-V Monociclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S06)
-  * [S7: Procesador NanoRISC-V Multiciclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S07)
+  * [S9: Nivel de Electrónica Digital](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S09)  
+  * [S10: El computador NanoRisc-V](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S10)  
+  * [S11: NanoRISC-V Monociclo (I)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S11)  
+  * [S12: NanoRISC-V Moniciclo (II). Ejercicios](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S12)  
+  * [S13: Procesador NanoRISC-V Multiciclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S13)
 * **Tema 4**: Segmentación ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/04_Segmentacio%CC%81n.pdf)) 
+  * [S14: Segmentación y rendimiento](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S14)   
+  * [S15: NanoRISC-V segmentado](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S15)  
 5. Jerarquía de memorias  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/05_Memoria.pdf))
 6. Entrada/Salida  ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Transparencias/06_Entrada_Salida.pdf))
-
 
 
 ## Bibliografía
