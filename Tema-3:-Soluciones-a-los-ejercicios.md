@@ -10,7 +10,7 @@
   * [Ejercicio 3](#ejercicio-3)  
   * [Ejercicio 4](#ejercicio-4)  
   * [Ejercicio 5](#ejercicio-5)  
-* [S10: El computador NanoRisc-V](#sesi%C3%B3n-7-el-computador-nanorisc-v)   
+* [S10: El computador NanoRisc-V](#s10-el-computador-nanorisc-v)   
   * [Ejercicio 1](#ejercicio-1-1)   
   * [Ejercicio 2](#ejercicio-2-1)   
   * [Ejercicio 3](#ejercicio-3-1)
