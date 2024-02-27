@@ -50,11 +50,11 @@ La aplicación del robot se compila con ambos compiladoras A y B. En esta tabla 
 
 Se pide:
 
-**a)** (1 pto). ¿Cuantos ciclos tarda en ejecutarse la aplicación cuando se usa el compilador A?
-**b)** (1 pto). ¿Cuanto tiempo tarda la aplicación cuando se usa el compilador A?
-**c)** (1 pto). ¿Cuantos ciclos tarda en ejecutarse la aplicación cuando se usa el compilador B?
-**d)** (1 pto). ¿Cuanto tiempo tarda la aplicación cuando se usa el compilador B?
-**e)** (1 pto). Calcula el rendimiento relativo. ¿Qué compilador elegirías?
+**a)** (1 pto). ¿Cuantos ciclos tarda en ejecutarse la aplicación cuando se usa el compilador A?  
+**b)** (1 pto). ¿Cuanto tiempo tarda la aplicación cuando se usa el compilador A?  
+**c)** (1 pto). ¿Cuantos ciclos tarda en ejecutarse la aplicación cuando se usa el compilador B?  
+**d)** (1 pto). ¿Cuanto tiempo tarda la aplicación cuando se usa el compilador B?  
+**e)** (1 pto). Calcula el rendimiento relativo. ¿Qué compilador elegirías?  
 
 **NOTA**: Justifica todas las respuestas, indicando las ecuaciones y razonamiento usados
 
