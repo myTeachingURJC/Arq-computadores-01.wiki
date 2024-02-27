@@ -75,7 +75,11 @@ La aplicación tarda **6800 ciclos** cuando se usa el compilador A
 
 La frecuencia del procesador es F = 1Ghz
 
-El tiempo será: Tcpu = Ciclos / F = 6800 / 1Ghz = 6800 ns = 6.8µs
+El tiempo será:
+
+```bash
+Tcpu = Ciclos / F = 6800 / 1Ghz = 6800 ns = 6.8µs
+```
 
 La aplicación tarda **6.8µs** en ejecutarse cuando se usa el compilador A
 
@@ -91,7 +95,11 @@ La aplicación tarda **8040 ciclos** cuando se usa el compilador B
 
 **d)** (1 pto). ¿Cuanto tiempo tarda la aplicación cuando se usa el compilador B?
 
+``` bash
 Tcpu = Ciclos / F = 8040 / 1 Ghz = 8040 ns = 8.04µs
+```
+
+La aplicación tarda **8.04µs** en ejecutarse cuando se usa el compilador A
 
 **e)** (1 pto). Calcula el rendimiento relativo. ¿Qué compilador elegirías?
 
@@ -102,39 +110,8 @@ Rendimiento relativo n = Rendimiento A / Rendimiento B = 8.04µs / 6.8µs =  1.1
 El compilador A genera un código que es **1.18 veces más rápido** que el generado por el compilador B. Por tanto, **elegiría el Compilador A**
 
 
-
-
------
-
-**a)**  Al compilar el programa de pruebas para el procesador P1, se obtiene un programa en código máquina de I1=2000 instrucciones. El número total de ciclos que tarda en ejecutarse será igual a los ciclos que tardan en ejecutarse las instrucciones de tipo A más los ciclos que tardan las de tipo B
-
-* Ciclos en ejecutar las instrucciones de tipo A:  CiclosA = 0.2 * I1 * 2 = 0.4 * 2000 = 800 ciclos
-* ciclos en ejecutar las instrucciones de tipo B:  CiclosB = 0.8 * I1 * 1 = 0.8 * 2000 = 1600 ciclos
-* **Ciclos totales** = CiclosA + CiclosB = 800 + 1600 = **2400 ciclos**
-
-**b)** Como conocemos la frecuencia del procesador y los ciclos, aplicamos directamente la fórmula para calcular el tiempo de CPU:
-
-* Tcpu1 = ciclos / F = 2400 / 1Ghz = 2400 ns = **2.4 µs**
-
-**c)** Al compilar el programa de pruebas para el procesador P2, tenemos un programa en código máquina de I2=1500 instrucciones. El número de ciclos lo calculamos usando las mismas ecuaciones que el apartado a
-
-* CiclosA = 0.3 * I2 * 2.5 = 1125 ciclos
-* CiclosB = 0.7 * I2 * 1.5 = 1575 ciclos
-* **Ciclos totales** = CiclosA + CiclosB = 1125 + 1575 = **2700 ciclos**
-
-**d)** Aplicando directamente la fórmula, calculamos el tiempo de CPU:
-
-* Tcpu2 = ciclos / F = 2700 / 1.8Ghz = 1500 ns = **1.5 µs**
-
-**e)** Como tenemos el tiempo de cpu, el que tarda menos tiempo será el que ofrezca mejor rendimiento. Por tanto, elegimos el procesador P2. Para calcular cuánto mejor es, usamos el rendimiento relativo:
-
-* n = R2 / R1 = Tcpu1 / Tcpu2 = 2.4 / 1.5 = 1.6 (aprox).  El procesador **P2** es **1.6** veces más rápido que P1 (Su rendimento es 1.6 veces mejor que P1)
-
-
-
 # Autores
 
-* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
