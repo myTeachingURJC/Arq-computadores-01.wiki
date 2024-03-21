@@ -29,45 +29,39 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 ### Problema (5 ptos)
 
+Tenemos un computador de 32-bits que dispone de 16 registros de propósito general (x0-x15). La anchura de la memoria es de 32-bits.  La ordenación que usa es **Little-endian**. Para acceder a los datos de la memoria utiliza un direccionamiento **indirecto**. También tiene una instrucción que usa **direccionamiento inmediato**. Puede acceder tanto a datos alineados como no alineados. Estas son algunas de las instrucciones disponibles:
 
-
-
---------
-Tenemos un computador de 32-bits que dispone de 8 registros de propósito general (t0-t7). La anchura de la memoria es de 32-bits.  La ordenación que usa es **Little-endian**. Para acceder a los datos de la memoria utiliza un direccionamiento **indirecto**. Puede acceder tanto a datos alineados como no alineados. Estas son algunas de las instrucciones disponibles:
-
-* `li rd, valor`: Carga del valor inmediato en el registro rd
-* `addi rd, rs1, valor`: Almacer en rd la suma rs1 + valor
-* `lb rd, (rs)`: Leer el byte que hay en la dirección indicada en el registro rs
-* `lh rd, (rs)`: Leer la media palabra que hay en la dirección indicada en el registro rs
-* `lw rd, (rs)`: Leer la palabra que hay en la dirección indicada en el registro rs
+* `li rd, valor`: Asignar un valor al registro destino (rd = valor) 
+* `lb rd, (rs)`: Leer el byte que hay en la dirección contenida en rs y guardarlo en el registro rd
+* `lh rd, (rs)`: Leer la media palabra que hay en la dirección contenida en rs y guardarla en el registro rd
+* `lw rd, (rs)`: Leer la palabra que hay en la dirección contenida en rs y guardarla en el registro rd
 
 Este es el contenido de la memoria, a partir de la dirección 0xBEBECAF0. Todos los valores están en hexadecimal
 
 | Dirección      | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | A | B | C | D | E | F |
 |----------------|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 0xBEBECAF0     | 00| 01| 02| F0| CA|FE | BA| CA| DE| DA| 01|02 |03 | 04| 05| 06|
-| 0xBEBECB00     | 00|00 | 00| 00| 00| 00| 00| 00| 00| 00| 00|00 |00 | 00| 00| 00|
+| 0xBEBECAF0     | 03| 14| FE| CA| BA| BE| BE| DA| FF| 07| CC| 13| 55| AA| 98| 73|
 
 
 Resuelve los siguientes apartados, calculando el resultado y justificando cómo lo has obtenido
 
-**a)** (2.5 ptos) Inicialmente los registros están inicializados a 0. Indica el valor de los registros tras ejecutar las siguientes instrucciones:
+**a)** (2.5 ptos) Indica el valor de los registros x11,x12,x13,x14 y x15 tras finalizar la ejecución de las siguientes instrucciones:
 
 
-```asm
-li t0, 0xBEBECAF3
-lb t1, (t0)   #-- Inst 1
-addi t0,t0,1
-lb t2, (t0)   #-- Inst 2
-li t0, 0xBEBECAF3
-lh t3, (t0)   #-- Inst 3
-li t0, 0xBEBECAF4
-lw t4, (t0)   #-- Inst 4
-li t0, 0xBEBECAF6
-lw t5, (t0)   #-- Inst 5
+```
+li x1, 0xBEBECAFE
+li x2, 0xBEBECAF9
+li x3, 0xBEBECAF2
+li x4, 0xBEBECAF3
+li x5, 0xBEBECAFC
+lb x11, (x1)  #-- Instr. 1
+lb x12, (x2)  #-- Instr. 2
+lh x13, (x3)  #-- Instr. 3
+lh x14, (x4)  #-- Instr. 4
+lw x15, (x5)  #-- Instr. 5
 ```
 
-**b)** (2.5 ptos) Indica el número de accesos a memoria que emplea cada instrucción de load para leer los datos
+**b)** (2.5 ptos) Indica el número de accesos a memoria al ejecutarse **cada una** de las 5 instrucciones indicadas en los comentarios (No tengas en cuenta los accesos para leer la propia instrucción)
 
 
 ## Solución al problema
@@ -76,22 +70,22 @@ lw t5, (t0)   #-- Inst 5
 
 El procesador usa ordenación little endian por lo que el byte leido en la primera posición es el de menor peso
 
-* **Inst 1**: Leer el byte de la dirección 0xBEBECAF3. t1 = 0xF0
-* **Inst 2**: Leer el byte de la dirección 0xBEBECAF4. t2 = 0xCA
-* **Inst 3**: Leer la media palabra de la dirección 0xBEBECAF3. t3 = 0xCAF0 (little endian)
-* **Inst 4**: Leer la palabra de la dirección 0xBEBECAF4. t4 = 0xCABAFECA (little endian)
-* **Inst 5**: Leer la palabra de la dirección 0xBEBECAF6. t5 = 0xDADECABA (little endian)
+Tras ejecutar todas las instrucciones, el valor de los registros pedidos es el siguiente:
 
-El valor final de t0 es 0xBEBECAF6
-t6 y t7 no se han usado, por tanto tienen sus valores iniciales: 0. t6 = 0. t7 = 0
+* x11 = 0x98. Lectura del byte de la dirección 0xBEBECAFE. Como es un byte, no influye ni la ordenación ni el alineamiento (0.5)
+* x12 = 0X07. Lectura del byte de la dirección 0xBEBECAF7. Como es un byte, no influye ni la ordenación ni el alineamiento (0.5)
+* x13 = 0xCAFE. Lectura de una media palabra (16-bits) de la dirección 0xBEBECAF2. Ordenación little endian (0.5)
+* x14 = 0xBACA. Lectura de una media palabra (16-bits) de la dirección 0xBEBECAF3. Ordenación little endian (0.5)
+* x15 = 0x7398AA55. Lectura de una palabra de la dirección 0xBEBECAFC. Ordenación little endian (0.5)
 
 **b)**
 
-* **Inst 1**: Un acceso. Es una lectura de un byte. Nos da igual el alineamiento y la ordenación
-* **Inst 2**: Un Acceso. Mismo razonamiento que con la instrucción 1
-* **Inst 3**: Dos accesos a memoria. La media palabra tiene un byte en una palabra y el otro en la siguiente (Acceso a dirección no alineada)
-* **Inst 4**: Un Acceso. Lectura de la palabra situada en una dirección alineada
-* **Inst 5**: Dos accesos. Lectura de una palabra situada en una dirección NO alineada
+* Inst 1: Un acceso. Es una lectura de un byte. Nos da igual el alineamiento y la ordenación (0.5)
+* Inst 2: Un Acceso. Mismo razonamiento que con la instrucción 1 (0.5)
+* Inst 3: Un Acceso. La media palabra tiene sus dos bytes en la primera palabra a partir de la dirección 0xBEBECAF0 (0.5)
+* Inst 4: Dos Accesos. Lectura de una media palabra situada en una dirección NO alineada (0.5)
+* Inst 5: Un acceso. Lectura de una palabra situada en una dirección alineada (0.5)
+
 
 # Autores
 
