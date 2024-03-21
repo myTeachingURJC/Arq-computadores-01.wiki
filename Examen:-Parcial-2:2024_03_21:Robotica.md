@@ -72,19 +72,19 @@ El procesador usa ordenación little endian por lo que el byte leido en la prime
 
 Tras ejecutar todas las instrucciones, el valor de los registros pedidos es el siguiente:
 
-* x11 = 0x98. Lectura del byte de la dirección 0xBEBECAFE. Como es un byte, no influye ni la ordenación ni el alineamiento (0.5)
-* x12 = 0X07. Lectura del byte de la dirección 0xBEBECAF7. Como es un byte, no influye ni la ordenación ni el alineamiento (0.5)
-* x13 = 0xCAFE. Lectura de una media palabra (16-bits) de la dirección 0xBEBECAF2. Ordenación little endian (0.5)
-* x14 = 0xBACA. Lectura de una media palabra (16-bits) de la dirección 0xBEBECAF3. Ordenación little endian (0.5)
-* x15 = 0x7398AA55. Lectura de una palabra de la dirección 0xBEBECAFC. Ordenación little endian (0.5)
+* x11 = **0x98**. Lectura del byte de la dirección 0xBEBECAFE. Como es un byte, no influye ni la ordenación ni el alineamiento (0.5)
+* x12 = **0X07**. Lectura del byte de la dirección 0xBEBECAF7. Como es un byte, no influye ni la ordenación ni el alineamiento (0.5)
+* x13 = **0xCAFE**. Lectura de una media palabra (16-bits) de la dirección 0xBEBECAF2. Ordenación little endian (0.5)
+* x14 = **0xBACA**. Lectura de una media palabra (16-bits) de la dirección 0xBEBECAF3. Ordenación little endian (0.5)
+* x15 = **0x7398AA55**. Lectura de una palabra de la dirección 0xBEBECAFC. Ordenación little endian (0.5)
 
 **b)**
 
-* Inst 1: Un acceso. Es una lectura de un byte. Nos da igual el alineamiento y la ordenación (0.5)
-* Inst 2: Un Acceso. Mismo razonamiento que con la instrucción 1 (0.5)
-* Inst 3: Un Acceso. La media palabra tiene sus dos bytes en la primera palabra a partir de la dirección 0xBEBECAF0 (0.5)
-* Inst 4: Dos Accesos. Lectura de una media palabra situada en una dirección NO alineada (0.5)
-* Inst 5: Un acceso. Lectura de una palabra situada en una dirección alineada (0.5)
+* Inst 1: **Un acceso**. Es una lectura de un byte. Nos da igual el alineamiento y la ordenación (0.5)
+* Inst 2: **Un Acceso**. Mismo razonamiento que con la instrucción 1 (0.5)
+* Inst 3: **Un Acceso**. La media palabra tiene sus dos bytes en la primera palabra a partir de la dirección 0xBEBECAF0 (0.5)
+* Inst 4: **Dos Accesos**. Lectura de una media palabra situada en una dirección NO alineada (0.5)
+* Inst 5: **Un acceso**. Lectura de una palabra situada en una dirección alineada (0.5)
 
 
 # Autores
