@@ -95,7 +95,6 @@ t6 y t7 no se han usado, por tanto tienen sus valores iniciales: 0. t6 = 0. t7 =
 
 # Autores
 
-* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
