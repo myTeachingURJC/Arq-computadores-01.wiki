@@ -48,7 +48,7 @@ Resuelve los siguientes apartados, calculando el resultado y justificando cómo 
 **a)** (2.5 ptos) Indica el valor de los registros x11,x12,x13,x14 y x15 tras finalizar la ejecución de las siguientes instrucciones:
 
 
-```
+```asm
 li x1, 0xBEBECAFE
 li x2, 0xBEBECAF9
 li x3, 0xBEBECAF2
