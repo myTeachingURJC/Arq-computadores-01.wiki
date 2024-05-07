@@ -31,7 +31,7 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 Tenemos un computador nano-RISCV como el mostrado en la siguiente figura
 
-![](https://raw.githubusercontent.com/myTeachingURJC/Arq-computadores-01/832b43677324d7b47546ac56e795fc46779afbbc/wiki/Examenes/2023-05-08-Parcial3-Robotica/Problema-dibujo.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/Examenes/2024-05-06-Parcial3-Robotica/Problema-dibujo.png)
 
 Debido a un fallo de fabricación, el cable del bus que conecta el  **PC** con la memoria ROM añade un retardo de 5ns. En el esquemático se ha indicado con el componente rojo R. Los retardos introducidos por el resto de componentes se describen a continuación:
 
