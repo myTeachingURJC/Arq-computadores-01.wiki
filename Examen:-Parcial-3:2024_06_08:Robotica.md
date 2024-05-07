@@ -33,7 +33,7 @@ Tenemos un computador nano-RISCV como el mostrado en la siguiente figura
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/Examenes/2024-05-06-Parcial3-Robotica/Problema-dibujo.png)
 
-En el primer prototipo construido, el chip de memoria RAM no está correctamente soldado a la placa base, lo que introduce un **retardo** de 5ns entre el dato que sale de la memoria y su entrada en el nano-RISCV. En el esquemático se ha indicado con el componente rojo R. Los retardos introducidos por el resto de componentes se describen a continuación:
+En el primer prototipo construido, el chip de memoria RAM no está correctamente soldado a la placa base, lo que introduce un **retardo de 5ns** entre el dato que sale de la memoria y su entrada en el nano-RISCV. En el esquemático se ha indicado con el componente rojo R. Los retardos introducidos por el resto de componentes se describen a continuación:
 
 * **Registro PC**: Tiene un retardo de 2ns en la escritura
 * **Memoria ROM**: 20ns
