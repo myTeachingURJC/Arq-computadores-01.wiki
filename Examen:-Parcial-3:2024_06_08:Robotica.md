@@ -33,58 +33,60 @@ Tenemos un computador nano-RISCV como el mostrado en la siguiente figura
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/Examenes/2024-05-06-Parcial3-Robotica/Problema-dibujo.png)
 
-Debido a un fallo de fabricación, el cable del bus que conecta el  **PC** con la memoria ROM añade un retardo de 5ns. En el esquemático se ha indicado con el componente rojo R. Los retardos introducidos por el resto de componentes se describen a continuación:
+En el primer prototipo construido, el chip de memoria RAM no está correctamente soldado a la placa base, lo que introduce un **retardo** de 5ns entre el dato que sale de la memoria y su entrada en el nano-RISCV. En el esquemático se ha indicado con el componente rojo R. Los retardos introducidos por el resto de componentes se describen a continuación:
 
-* **Registro PC**: Tiene un retardo de 6ns en la escritura
-* **Memoria ROM**: 25ns
-* **Memoria RAM**: 10ns de lectura, y 33ns de escritura
-* **Fase de decodificación**: Retardo de 6ns
-* **Fase de ejecución**: El retardo varía según la instrucción ejecutada:
-  * Instrucción Sub: 15ns
-  * Instruccion And: 10ns
-  * Resto de instrucciones: 8ns 
+* **Registro PC**: Tiene un retardo de 2ns en la escritura
+* **Memoria ROM**: 20ns
+* **Memoria RAM**: 10ns de lectura, y 37ns de escritura
+* **Fase de decodificación**: Retardo de 8ns
+* **Fase de ejecución**: 20 ns
 * **Fase de Write-back**: 0 ns
 
 El resto de retardos se consideran despreciables (0 ns)
 
 Se pide: 
 
-**a)** (1 pto) Calcula el retardo de la fase de Fetch  
+**a)** (1 pto) Calcula el retardo de la fase de acceso a memoria  
 **b)** (1 pto) Calcula el tiempo que tarda la instrucción `addi t1,t0,1`  
-**c)** (1 pto) Calcula el tiempo que tarda la instrucción `ld t0,0(zero)`   
+**c)** (1 pto) Calcula el tiempo que tarda la instrucción `ld t5,0(t0)`   
 **d)** (1 pto) Calcula la frecuencia máxima de funcionamiento de este computador  
-**e)** (1 pto) Si ahora arreglamos el error del cable de manera que no introduzca ningún retraso, ¿Cual sería la nueva frecuencia de funcionamiento?  
+**e)** (1 pto) Si ahora arreglamos el error de soldadura de manera que no se introduzca ningún retardo adicional, ¿Cual sería la nueva frecuencia máxima de funcionamiento?  
+
 
 
 ## Solución al problema
 
-**a)** La fase de fetch transcurre desde el final del ciclo anterior (donde se actualiza el estado de procesador y por tanto se inicia la escritura en el PC) hasta que tenemos la instrucción disponible (código máquina). El retardo total está dado por el retardo del registro PC (6ns) más el retardo producido por el error en el cable (5ns) más el retardo de la memoria ROM: 25ns
+**a)** La fase de acceso a memoria transcurre desde que el procesador coloca valores estables en las salidas addr, dout y memwr, hasta que la memoria deposita datos estables en la entrada Din del procesador. Típicamente este retardo está dado por el de lectura de la RAM: 10ns. Pero a eso hay que añadirle el retardo debido al fallo en la soldadura. Por tanto, el retardo introducido en la fase de acceso a memoria es de 10ns + 5ns = **15ns**
 
-* **Retardo de Fetch**: 6 + 5 + 25 = **36 ns**
+**Retardo acceso a memoria**: 10ns + 5ns = 15ns
 
-**b)** La instrucción addi NO accede a memoria por lo que el tiempo de la fase de acceso a memoria es de 0 ns. En la fase de ejecutación tarda 8ms (según especificaciones). Sumando los retardos de todas las fases obtenemos:
+**b)** Para conoder el retardo de la instrucción pedida, hay que calcular el de todas sus fases:
+* Fetch: Retardo del PC (escritura) + acceso a memoria rom = 2ns + 20ns = 22ns
+* Decodificación: Nos lo da el enunciado: 8ns
+* Ejecución: Nos lo da el enunciado: 20 ns
+* Acceso a memoria: La instrucción addi NO accede a memoria, por lo que el retardo es 0
+* Write-back: 0 ns (Dato del enunciado)
 
-* **Retardo de addi**: Retardo Fetch + Retardo decodificación + retardo ejecución + retardo acceso memoria + retardo write back = 36 + 6 + 8 + 0 + 0 = 50
+Por tanto, el tiempo total de la instrucción addi es la suma de los anteriores: 22 ns (fetch) + 8 ns (decod) + 20 ns (ejecucion) + 0 ns (acceso memoria) + 0 ns (write-back) = **50ns**
+
+**Retardo addi t1,t0,1**: 50ns
 
 **c)** La instrucción ld tarda los siguientes tiempos en las fases:
 
-* Fetch: 36
-* Decodificación: 6
-* Ejecución: 8 
-* Acceso memoria: 10ns
+* Fetch: 22 ns (Todas las instrucciones tardan ese tiempo en fetch)
+* Decodificación: 8 ns
+* Ejecución: 20ns
+* Acceso memoria: 15ns (Calculado en apartado a)
 * Write-back: 0ns
 
-* **Retardo de ld**: 36 + 6 + 8 + 10 = 60ns
+* **Retardo de ld**: 22 + 8 + 20 + 15 = 65ns
 
-**d)** Para calcular la frecuencia máxima de funcionamiento hay que encontrar el caso peor. La fase de Fetch es la misma para todas las instrucciones. El retardo de la decodificación está fijado a 6ns. La instrucción más lenta en la fase de ejecución seria Sub, con un valor de 15.
+**d)** Para calcular la frecuencia máxima de funcionamiento hay que encontrar el caso peor. La fase de Fetch es la misma para todas las instrucciones. El retardo de la decodificación está fijado a 8ns. También el de la ejecución (20ns) y write-back (0ns). Por tanto, todas las instrucciones tardan lo mismo (50ns) salvo la de lectura de memoria (ld), que tarda 65ns. Este es nuestro caso peor. El periodo mínimo de reloj es de 1 / 65ns, lo que nos da una frecuencia máxima de 1 / 65ns = **15.4Mhz aprox**
 
-El retardo de sub es de 36 + 6 + 15 + 0 + 0 = 57ns
+**e)** Ese retardo sólo afecta a la instrucción ld, que ahora tardaría 10ns en el acceso a memoria, dando un total de 22 + 8 + 20 + 10 = 60ns. Sigue siendo el caso peor, pero ahora tarda menos. 
 
-Como la instrucción de load (ld) tiene un retardo mayor (60ns) es nuestro caso peor. Por tanto, El periodo mínimo del reloj es de 60ns. Lo que nos da una frecuencia máxima de: 1 / 60ns = **16.7 Mhz (aprox)**
+La nueva frecuencia máxima de funcionamiento sería Fmax = 1 / 60ns = **16.7 Mhz (aprox)** 
 
-**e)** En este caso se ve afectado sólo el ciclo de Fetch, que pasaría a ser de 6 + 25 = 31 ns. Esta fase afecta a todas las instrucciones por igual por lo que todas se reducen en 5ns. El caso peor sigue siendo, por tanto, la instrucción de load que ahora tendrá un retardo de 31 + 6 + 8 + 10 = 55ns.
-
-La nueva frecuencia de funcionamiento es de 1 / 55ns = **18.2 Mhz (aprox)**
 
 # Autor
 
