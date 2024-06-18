@@ -56,6 +56,10 @@ S8: Ejercicios
 [TELECO. Parcial 1. 2023-Oct-20](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-1:2023_10_20:TELECO)  
 [TELECO. Parcial 2. 2023-Nov-17](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-2:2023_11_17:Teleco)  
 [TELECO. Parcial 3. 2023-Dic-22](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-3:2023_12_22:Teleco)  
+[TELECO. Extra. 2024-Jun-17](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-2024_06_17:TELECO)  
+
+
+
 
 
 ### SOLUCIONES  
