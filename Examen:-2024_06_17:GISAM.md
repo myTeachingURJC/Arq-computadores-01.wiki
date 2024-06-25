@@ -108,15 +108,22 @@ lw t6, 0xA0000000E
 
 ### Pregunta 3 (2.5 Puntos): Circuitos lógicos
 
-Dado el siguiente circuito
+Tenemos el siguiente circuito digital
 
-![](https://raw.githubusercontent.com/myTeachingURJC/Arq-computadores-01/main/wiki/Examenes/2022-01-10-Examen-ASA2/P3.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/Examenes/2024-06-17-Extra-ASA2/Problema-03-dibujo.png)
 
-* a) Explica brevemente la estructura y componentes de este circuito (0.5)
-* b) Calcula el retardo de la parte combinacional (0.5)
-* c) Calcula la frecuencia máxima de funcionamiento a la que podría funcionar (0.5)
-* d) Si inicialmente todas las señales están a 0, indica el valor del registro transcurridos 3 ciclos de reloj. La señal Sel está todo el tiempo a 0 y el valor inicial del registro es 0 (0.5)
-* e) ¿Qué ocurre cuando Sel se pone a 1 durante varios ciclos de reloj? (0.5)
+Responde a las siguientes preguntas:
+
+**a)** (0.5 ptos) Indica cuál es la parte combinacional de este circuito y qué retardo tiene
+
+**b)** (0.5 ptos) Indica cuál es la parte secuencial de este circuito y qué retardo tiene
+
+**c)** (0.5 ptos) Indica el retardo total del circuito completo
+
+**d)** (0.5 ptos) Calcula la frecuencia máxima de funcionamiento de este circuito
+
+**e)** (0.5 ptos) Si inicialmente el registro tiene un valor de 0, y la señal `cnt` tiene un valor de 1 (ciclo 0), indica el valor de la señal `out` durante los 3 siguientes ciclos de reloj (ciclos 1, 2 y 3)
+
 
 
 ### Problema 4 (2.5 ptos): Computador nanoRiscV
@@ -209,26 +216,17 @@ La instrucción lee una palabra (4 bytes). Pero como la dirección NO está alin
 
 ### Pregunta 3 (2.5 Puntos): Circuitos lógicos
 
-* a) Explica brevemente la estructura y componentes de este circuito (0.5)
+**a)** Este cicuito está formado por dos elementos: un registro de 8 bits (secuencial) y un sumador de 2 operandos de 8 bits (combinacional). La parte combinacional es este circuito sumador, que tiene un retardo de 2 ns
 
-El circuito está formado por la conexión en anillo de un registro de 16 bits (parte secuencial) con otro circuito combinacional, que a su vez está dividido en un sumador de 16 bits y un multiplexor (ambos combinacionales)
+**b)** La parte secuencial del circuito es el registro de 8 bits, que tiene un retardo de 6 ns
 
-* b) Calcula el retardo de la parte combinacional (0.5)
+**c)** Se trata de la conexión en cascada de un circuito secuencial con otro combinacional, por tanto el retardo total es la suma de ambos retardos: 6 ns + 2 ns = 8 ns
 
-El retardo de la parte combinacional lo determina el camino que va desde la salida del registro hasta llegar otra vez a su entrada: 2ns (sumador) + 2ns (mux) = 4ns
+**d)** La frecuencia máxima de este circuito es la inversa del retardo mínimo del circuito, calculado en el apartado anterior. Fmax = 1 / Tmin = 1 / 8 ns = 125 Mhz
 
-* c) Calcula la frecuencia máxima de funcionamiento a la que podría funcionar (0.5)
+**e)** En el ciclo 0, la señal cnt vale 1, y el valor el registro es de 0 (situación inicial).  El valor en el siguiente ciclo (ciclo 1) será el valor del contador en el ciclo 0 (0) al que se le suma 4. Como cnt está a '1', este valor se captura en el siguiente ciclo. Esto se repite en el resto de ciclos obteniéndose una de cuenta de 4 en 4: 0, 4, 8, 12...
 
-Para el cálculo de la frecuencia máxima tenemos que calcular el tiempo mínimo que transcurre desde que hay un dato estable en la entrada del registro hasta que llega un nuevo dato estable. Este tiempo es de: 4ns + 12ns = 16ns. Por tanto, la frecuencia máxima de funcionamiento es de: 1 / 16ns = 62.5Mhz
-
-
-* d) Si inicialmente todas las señales están a 0, indica el valor del registro transcurridos 3 ciclos de reloj. La señal Sel está todo el tiempo a 0 y el valor inicial del registro es 0 (0.5)
-
-Como la señal sel está a 0, lo que llega a la entrada del registro es su propio valor incrementado en dos unidades (configuración típica en anillo). Por tanto, en el primer ciclo se captura un 2, en el segundo un 4 y en el tercero habrá un 6
-
-* e) ¿Qué ocurre cuando Sel se pone a 1 durante varios ciclos de reloj? (0.5)
-
-  Cuando sel se pone a 1, lo que llega a la entrada del registro es un 8, por lo que el registro se carga con ese valor inicial. Mientras sel valga 1, el registro valdrá 8. Al ponerse sel a 0 de nuevo la cuenta continúa (pero esta vez empezando en 8)
+Por tanto, en los ciclos 1,2 y 3, el valor de out será de 4, 8 y 12 respectivamente
 
 ### Problema 4 (2.5 ptos): Computador nanoRiscV
 
