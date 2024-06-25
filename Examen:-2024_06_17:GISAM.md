@@ -128,29 +128,28 @@ Responde a las siguientes preguntas:
 
 ### Problema 4 (2.5 ptos): Computador nanoRiscV
 
-Tenemos un **computador nano-RISCV** como el mostrado en la siguiente figura
+Tenemos un computador nano-RISCV como el mostrado en la siguiente figura
 
-![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2022-05-06-Parcial3-Robotica/Problema-dibujo.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/Examenes/2024-06-17-Extra-ASA2/Problema-04-dibujo.png)
 
-El retardo de lectura de la memoria ROM es de **20ns**. La memoria RAM tiene un retardo de lectura de 30ns y de 20ns para la escritura.
 
-También se conocen los retardos de las siguientes fases, que son iguales para todas las instrucciones:
+El cable de bus **Addr** que conecta con la memoria RAM añade un **retardo de 5ns**, debido a un defecto en su fabricación. En el esquemático se ha indicado con el componente rojo R. Los retardos introducidos por el resto de componentes se describen a continuación:
 
-* **Decodificación**: 5 ns
-* **Ejecución**: 5 ns
-* **Write-back**: 0ns
-
-Las fases de Fetch y acceso a memoria están determinadas por los retardos de las memorias utilizadas
+* **Memoria ROM**: 30ns
+* **Memoria RAM**: 10ns de lectura, y 16ns de escritura
+* **Fase de decodificación**: Retardo de 10ns
+* **Fase de ejecución**: 15ns
+* **Fase de Write-back**: 0 ns
 
 El resto de retardos se consideran despreciables (0 ns)
 
+Se pide: 
 
-**Se pide**:
-
-**a)** (0.6 ptos) Calcula cuál es el retardo de la fase de Fetch  
-**b)** (0.6 ptos) Calcula el tiempo que tardan las instrucciones de tipo R  
-**c)** (0.6 ptos) Calcula el tiempo que tarda la instrucción ld  
-**d)** (0.7 ptos) Calcula la frecuencia máxima de funcionamiento de este computador  
+**a)** (1 pto) Calcula el retardo de la fase de Fetch  
+**b)** (1 pto) Calcula el tiempo que tarda la instrucción `or t5,t1,t2`  
+**c)** (1 pto) Calcula el tiempo que tarda la instrucción `ld t2,0(zero)`   
+**d)** (1 pto) Calcula la frecuencia máxima de funcionamiento de este computador  
+**e)** (1 pto) Si ahora arreglamos el error del cable de manera que no introduzca ningún retraso, ¿Cual sería la nueva frecuencia de funcionamiento? 
 
 
 ## Solución al examen
@@ -230,22 +229,35 @@ Por tanto, en los ciclos 1,2 y 3, el valor de out será de 4, 8 y 12 respectivam
 
 ### Problema 4 (2.5 ptos): Computador nanoRiscV
 
- **a)** En la fase de Fetch es donde se cargan las instrucciones de la memoria ROM. Su retardo está determinado por el retardo de **lectura de la memoria ROM** que es de **20ns**. El resto de retardos es cero, por tanto:
+**a)** Puesto que el retardo del PC es despreciable (0ns), la fase de fetch está determinada por el retardo de la memoria ROM: 30ns
 
-Retardo Fetch = 20 ns
+* **Retardo de Fetch**:  **30 ns**
 
+**b)** La instrucción `or` NO accede a memoria por lo que el tiempo de la fase de acceso a memoria es de 0 ns. En la fase de ejecutación tarda 15ms (según especificaciones). Sumando los retardos de todas las fases obtenemos:
 
-**b)** En el caso de las instrucciones de **tipo R**, que en el nano-RISC son *add*, *sub*, *and* y *or*, NO hay fase de acceso a memoria. Los retardos de estas instrucciones están datos por:
+* **Retardo de or**: Retardo Fetch + Retardo decodificación + retardo ejecución + retardo acceso memoria + retardo write back = 30 + 10 + 15 + 0 + 0 = 55ns
 
-retardo_R = R_fetch + R_decodificación + R_ejecución + R_memoria + R_writeback = 20ns + 5ns + 5ns + 0ns + 0ns = **30ns**
+**c)** La instrucción ld tarda los siguientes tiempos en las fases:
 
-**c)** La instrucción *ld* además de los retardos anteriores (que en este ejemplo son iguales para todas las instrucciones) tenemos el retardo debido a la lectura de los datos de la memoria RAM, que es de 30ns. Por tanto, el retardo de ls es de 20ns + 5ns + 5ns + 30ns + 0ns = **60ns**
+* Fetch: 30
+* Decodificación: 10
+* Ejecución: 15
+* Acceso memoria: 10 (lectura ram) + 5ns (fallo cable) = 15ns
+* Write-back: 0ns
 
-**d)** Para calcular la frecuencia máxima necesitamos conocer el caso peor (la instrucción más lenta). La instrucción de *beq* y de *sd*, en este problema, tienen los mismos retrasos que las instrucciones R
+El retardo del bus Addr influye sólo en el acceso a memoria, por lo que el retardo es el de la RAM + 5ns = 15ns
 
-La escritura en la memoria RAM tarda 20ns, pero se realiza en paralelo con las fases de fetch y decodifación por lo que no forma parte del retardo del ciclo actual
+* **Retardo de ld**: 30 + 10 + 15 + 15 + 0 = 70ns
 
-Por ello, la instrucción que más tarda es **ld**, y por ello, la frecuencia máxima está dada por **fmax** = 1 / 60ns = **16.7 MHZ** (aprox).
+**d)** Para calcular la frecuencia máxima de funcionamiento hay que encontrar el caso peor. La fase de Fetch es la misma para todas las instrucciones. El retardo de la decodificación está fijado a 10ns. Y La fase de ejecución a 15.
+
+El caso pero, por tanto, es la instrucción de load (ld), que además de los tiempos anteriores añade el acceso a memoria: 15ns (contando con el fallo del cable)
+
+Por tanto, El periodo mínimo del reloj es de 70ns. Lo que nos da una frecuencia máxima de: 1 / 70ns = **14.3 Mhz (aprox)**
+
+**e)** En este caso se ve afectado sólo el ciclo de acceso a memoria, que pasaría a ser de 10 ns. El caso peor sigue siendo la instrucción de load que ahora tendrá un retardo de 30 + 10 + 15 + 10 + 0 = 65ns.
+
+La nueva frecuencia de funcionamiento es de 1 / 65ns = **15.4 Mhz (aprox)**
 
 
 # Autores
