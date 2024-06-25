@@ -5,7 +5,7 @@
 * **Tiempo**: 2h 
 * **Tipo de examen**: Presencial. Realizado a través de Aula Virtual. Acceso a la wiki (internet)
 * **Objetivo**:
-  * Resolver el problema de examen de la convocatoria ordinadira de GISAM, con fecha 2024/Junio/17
+  * Resolver el problema de examen de la convocatoria ordinaria de GISAM, con fecha 2024/Junio/17
   
 ## Contenido
 
