@@ -43,8 +43,9 @@ Es el **libro de referencia** en arquitectura de computadores. Será el que se u
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)  
-* Juan Ignacio Pérez
+* [Juan Ignacio Pérez](https://github.com/jipandres)  
 * [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
+* [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
 * [Juan González-Gómez](https://github.com/Obijuan)  
 
 ![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
