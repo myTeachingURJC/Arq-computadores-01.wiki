@@ -102,7 +102,7 @@ Aplicamos directamente la **ecuación 3**, colocando los tiempos que tarda en ej
 
 En su forma general, las unidades en la que se mide el rendimiento son **Programas por segundo**: La cantidad de veces que se puede ejecutar el **programa de prueba** en 1 segundo
 
-También se pueden usar como unidades el número de **instrucciones por sengundo** (inst/seg). Se entiende por instrucciones las que ejecuta la CPU (código máquina). Para calcular el rendimiento en instrucciones/seg basta con suponer que **el programa de pruebas tiene una única instrucción**
+También se pueden usar como unidades el número de **instrucciones por segundo** (inst/seg). Se entiende por instrucciones las que ejecuta la CPU (código máquina). Para calcular el rendimiento en instrucciones/seg basta con suponer que **el programa de pruebas tiene una única instrucción**
 
 ### El reloj del sistema
 
@@ -132,13 +132,13 @@ Aplicando la **fórmula 4** directamente, usando los **30 ciclos** de reloj y la
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Solucion-02.png)
 
-* **Ejemplo 2**: El mismo programa anterior se ejecuta en un **computador similar** pero que tiene una **frecuencia de reloj 1.2 Ghz**. El programa sigue tardando 30 ciclos de reloj. ¿Cuanto tiempo tarda en ejecutarse ahora?
+* **Ejemplo 2**: El mismo programa anterior se ejecuta en un **computador similar** pero que tiene una **frecuencia de reloj 1.2 Ghz**. El programa sigue tardando 30 ciclos de reloj. ¿Cuánto tiempo tarda en ejecutarse ahora?
 
 Volviendo a aplicar la **fórmula 4** directamente, tenemos que ahora tarda **25ns**
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Solucion-03.png)
 
-* **Ejemplo 3**: Un programa tarda **10 segundos** en ejecutarse en un **computador A**, que tiene un **reloj de 2GHz**. Estamos ayudando en el diseño de un nuevo **comptuador B**, y queremos que sea capaz de ejecutar el programa en **6 segundos**. El diseñador nos dice que sí se puede subir la frecuencia de reloj, pero que este incremento hará que el computador B requiera **1.2 veces** más ciclos que el A. **Calcula la frecuencia del reloj de B**
+* **Ejemplo 3**: Un programa tarda **10 segundos** en ejecutarse en un **computador A**, que tiene un **reloj de 2GHz**. Estamos ayudando en el diseño de un nuevo **computador B**, y queremos que sea capaz de ejecutar el programa en **6 segundos**. El diseñador nos dice que sí se puede subir la frecuencia de reloj, pero que este incremento hará que el computador B requiera **1.2 veces** más ciclos que el A. **Calcula la frecuencia del reloj de B**
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Solucion-04.png)
 
@@ -150,7 +150,7 @@ El **número total de ciclos** que tarda un programa en ejecutarse se puede calc
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Formula-05.png)
 
-El **CPI** nos permite **comparar dos CPU** con el **mismo juego de instrucciones** (Misma ISA), pero diferentes implementaciones, ya que el **número de instrucciones** del programa será el mismo
+El **CPI** nos permite **comparar dos CPU** con el **mismo juego de instrucciones** (misma ISA), pero diferentes implementaciones, ya que el **número de instrucciones** del programa será el mismo
 
 #### Ejemplo
 
@@ -160,7 +160,7 @@ Tenemos **dos implementaciones** del mismo juego de instrucciones. El **ordenado
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Solucion-05.png)
 
-El **ordenador A** ejecuta el programa en **menos tiempo** que el B. Para saber cuánto **más de rápido** es usamos la **fórmula 3** del **rendimiento relativo**:
+El **ordenador A** ejecuta el programa en **menos tiempo** que el B. Para saber cuánto **más de rápido** es, usamos la **fórmula 3** del **rendimiento relativo**:
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Solucion-06.png)
 
@@ -217,7 +217,7 @@ La **secuencia de código 2** es más rápida porque tiene un **CPI menor**
 
 El **rendimiento** de un programa depende de estos **4 factores**:
 
-* **Algoritmo**: Determina el **número de líneas** del programa fuente, escrito en un **lenguaje de alto nivel**.  Y por tanto determina el **número de instrucciones**. Unos algoritmos requieren más instrucciones, y otros menos. El algoritmos posiblemente también afecta al **CPI** favoreciendo instrucciones más rápidos o más lentas. Por ejemplo, las divisiones son en general más lentas. Y el algoritmo puede utilizar muchas divisiones. Otro algoritmo utilizará menos
+* **Algoritmo**: Determina el **número de líneas** del programa fuente, escrito en un **lenguaje de alto nivel**.  Y por tanto determina el **número de instrucciones**. Unos algoritmos requieren más instrucciones, y otros menos. El algoritmos posiblemente también afecta al **CPI** favoreciendo instrucciones más rápidas o más lentas. Por ejemplo, las divisiones son en general más lentas. Y el algoritmo puede utilizar muchas divisiones. Otro algoritmo utilizará menos
 
 * **Lenguaje de programación**: Un mismo algoritmo se puede implementar en diferentes lenguajes de programación. Según el lenguaje elegido, el **número de instrucciones** que se generarán será diferente. También afecta al **CPI**
 
