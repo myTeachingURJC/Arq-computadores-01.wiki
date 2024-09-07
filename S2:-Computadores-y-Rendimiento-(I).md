@@ -56,7 +56,7 @@ Para hacer que los **diseños complejos** sean abordables se usan **abstraccione
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/picasso-1.jpg)
 
-Un ejemplo muy sencillo de abstracción es el **bit**. El bit es la **unidad mínima de información**, que representamos como 0 ó 1. Tal y como se implementan con la tecnología actual, los bits son **voltajes** en el nivel inferior, y se consigue conmutar un bit usando **transistores**. Un estado aparece cuando el transistor **conduce** y el otro cuando **no conduce**. Pero en el nivel superior trabajamos con los bits, y **nos da igual** si son debidos a transisotres que conducen, a válvulas de vacío, a relés que se conectan/desconectan, etc. En el **nivel superior** se hace **abstracción** de todos estos detalles y nos quedamos con lo mínimo: un bit a 0 ó 1
+Un ejemplo muy sencillo de abstracción es el **bit**. El bit es la **unidad mínima de información**, que representamos como 0 ó 1. Tal y como se implementan con la tecnología actual, los bits son **voltajes** en el nivel inferior, y se consigue conmutar un bit usando **transistores**. Un estado aparece cuando el transistor **conduce** y el otro cuando **no conduce**. Pero en el nivel superior trabajamos con los bits, y **nos da igual** si son debidos a transistores que conducen, a válvulas de vacío, a relés que se conectan/desconectan, etc. En el **nivel superior** se hace **abstracción** de todos estos detalles y nos quedamos con lo mínimo: un bit a 0 ó 1
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/bits.png) 
 
@@ -95,7 +95,7 @@ Gracia a la **caché**, los programadores tenemos la ilusión de que la **memori
 
 ### Fiabilidad mediante redundancia
 
-Las computadoras no sólo tiene que ser rápidas, sino que **¡tienen que ser fiables!**. Puesto que cualquier sistema físico puede fallar, podemos aumentar la fiabilidad añadiendo **omponentes redundantes**. Si uno falla, actúa el otro
+Las computadoras no sólo tiene que ser rápidas, sino que **¡tienen que ser fiables!**. Puesto que cualquier sistema físico puede fallar, podemos aumentar la fiabilidad añadiendo **componentes redundantes**. Si uno falla, actúa el otro
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/redundancia.png)
 
@@ -104,7 +104,7 @@ Las computadoras no sólo tiene que ser rápidas, sino que **¡tienen que ser fi
 
 Una **aplicación típica**, como un navegador, procesador de texto o una hoja de cálculo tiene **millones de líneas de código** y depende de unas **bibliotecas** donde están implementadas funciones fundamentales que dan soporte a esa aplicación
 
-Sin embargo, el **hardware** de un ordenador (el procesador), sólo puede ejecutar unas **instrucciones extremadamente simples**: sumar registros, asignar valores, almacenar un registro en memoria... Pasar de una **aplición compleja** a las **instrucciones primitivas** del procesador involucra varias **capas de software** que interpretan o traducen las operaciones de alto nivel a las instrucciones sencillas del ornador. Es un gran ejemplo del potencial de la **abstracción**
+Sin embargo, el **hardware** de un ordenador (el procesador), sólo puede ejecutar unas **instrucciones extremadamente simples**: sumar registros, asignar valores, almacenar un registro en memoria... Pasar de una **aplición compleja** a las **instrucciones primitivas** del procesador involucra varias **capas de software** que interpretan o traducen las operaciones de alto nivel a las instrucciones sencillas del ordenador. Es un gran ejemplo del potencial de la **abstracción**
 
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/hw-sw-hierarchical.png)
@@ -149,7 +149,7 @@ add x5, x10, x11
 
 Los programadores escribían sus programas en **lenguaje ensamblador** en una **hoja de papel**, lo simulaban "mentalmente" y lo convertían **manualmente** a código máquina. Para hacer esa tarea más sencilla, se creó un programa para **automatizar** esta conversión de **lenguaje ensamblador** a **código máquina**: el **programa ensamblador**
 
-Esto supuso un **gran avance**, aunque el lenguaje ensamblador seguía estando muy lejos de la notación humana usada por los científicos para simular fluidos por ejemplo o de los contables para hacer sus balances. Al programar en ensamblador, se está **obligando** a los humanos a **pensar como los computadores**. Y este proceso **no es trivial** y requiere esfuerzo
+Esto supuso un **gran avance**, aunque el lenguaje ensamblador seguía estando muy lejos de la notación humana usada, por ejemplo, por los científicos para simular fluidos o por los contables para hacer sus balances. Al programar en ensamblador, se está **obligando** a los humanos a **pensar como los computadores**. Y este proceso **no es trivial** y requiere esfuerzo
 
 Por ello, otro **gran avance** fue la aparición de los **lenguajes de alto nivel** y de unos programas que **traducen** estos lenguajes cercanos a los humanos a lenguaje ensamblador: los **compiladores**
 
