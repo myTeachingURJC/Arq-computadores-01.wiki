@@ -129,7 +129,7 @@ Los compiladores **traducen** un programa escrito en un lenguaje de alto nivel, 
 
 ###  Del lenguaje de alto nivel al código máquina
 
-El procesador **ejecuta instrucciones** que están almacenadas en la memoria en **binario**. Por ejemplo, para el Risc-V, esta instrucción de 32 bits realiza la **suma de dos números** situados en dos registros:
+El procesador **ejecuta instrucciones** que están almacenadas en la memoria en **binario**. Por ejemplo, para el RISC-V, esta instrucción de 32 bits realiza la **suma de dos números** situados en dos registros:
 
 ```
 00000000101101010000001010110011
@@ -160,10 +160,10 @@ En esta **figura** vemos un ejemplo concreto. Un programador ha escrito la funci
 
 ```python
 def expresion(a, b, c, d):
-  return (a + b) -c + d + 50
+  return (a + b) - c + d + 50
 ```
 
-Esta información se encuentra almacenada en un fichero, que llamamos **fichero fuente**. El compilador **traduce del lenguaje Python** al **lenguaje ensamblador**. El resultado sería un código como este, que en este ejemplo se está usando el Risc-V de 32 bits (que ya conocemos de las prácticas del laboratorio):
+Esta información se encuentra almacenada en un fichero, que llamamos **fichero fuente**. El compilador **traduce del lenguaje Python** al **lenguaje ensamblador**. El resultado sería un código como este, que en este ejemplo se está usando el RISC-V de 32 bits (que ya conocemos de las prácticas del laboratorio):
 
 
 ```asm
@@ -213,7 +213,7 @@ Debido a todas estas ventajas, prácticamente ya no se programa en lenguaje ensa
 
 ## Lecturas del libro de referencia
 
-Os propongo que leais estas páginas del libro de referencia: "Computer Organization and Design. Hardware/Software interface. Risc-V"
+Os propongo que leais estas páginas del libro de referencia: "Computer Organization and Design. Hardware/Software interface. RISC-V"
 
 * **Apartado 1.2**: Eight Great Ideas in Computer Architecture (Pag 11-12)  
 * **Apartado 1.3**: Below your program (Pag 13-16)  
