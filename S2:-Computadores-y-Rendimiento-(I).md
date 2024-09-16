@@ -46,7 +46,8 @@ Estas ideas estarán presentes durante todo el curso
  
 Hay algo que permanece constante en el diseño los computadores: la **rápida evolución**. La [Ley de Moore](https://es.wikipedia.org/wiki/Ley_de_Moore) es una **regla empírica** que afirma que los recursos de los circuitos integrados se duplican cada 18 - 24 meses. Esto significa que al cabo de **2 años**, los chips tendrán el **doble de transitores** (o serán el doble de potentes)
 
-![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Ley_de_Moore.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Ley_de_Moore.png)  
+(Fuente: [Wikipedia](https://es.wikipedia.org/wiki/Ley_de_Moore))  
 
 Así, en los proyectos grandes, que duran varios años, desde la especificación inicial hasta que el prototipo del nuevo ordenador está terminado, los recursos de los chips se habrán duplicado o cuadriplicado. Los ingenieros deben anticiparse a eso, y tenerlo en cuenta. ¿Dónde estará la tecnología dentro de dos años?
 
@@ -213,10 +214,12 @@ Debido a todas estas ventajas, prácticamente ya no se programa en lenguaje ensa
 
 ## Lecturas del libro de referencia
 
-Os propongo que leais estas páginas del libro de referencia: "Computer Organization and Design. Hardware/Software interface. RISC-V"
+Te propongo que leas esta página del libro de referencia: "Computer Organization and Design. Hardware/Software interface. RISC-V"
 
 * **Apartado 1.2**: Eight Great Ideas in Computer Architecture (Pag 11-12)  
-* **Apartado 1.3**: Below your program (Pag 13-16)  
+* **Apartado 1.3**: Below your program (Pag 13-16)
+
+Hecha un vistazo al artículo en Wikipedia sobre [La ley de Moore](https://es.wikipedia.org/wiki/Ley_de_Moore)  
 
 ## Resolución de los Ejercicios de PRACTICAS
 
