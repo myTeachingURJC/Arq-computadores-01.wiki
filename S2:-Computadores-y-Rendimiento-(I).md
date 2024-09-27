@@ -14,7 +14,7 @@
   * [Diseñar teniendo en cuenta la ley de Moore](#dise%C3%B1ar-teniendo-en-cuenta-la-ley-de-moore)  
   * [Usar Abstracciones para Simplificar el Diseño](#usar-abstracciones-para-simplificar-el-dise%C3%B1o)  
   * [Acelerar el caso más frecuente](#acelerar-el-caso-m%C3%A1s-frecuente)  
-  * [Rendimiento mediante paralelismo](#rendimiento-mediante-paralelislo)  
+  * [Rendimiento mediante paralelismo](#rendimiento-mediante-paralelismo)  
   * [Rendimiento mediante segmentación](#rendimiento-mediante-segmentaci%C3%B3n)  
   * [Rendimiento mediante predicción](#rendimiento-mediante-predicci%C3%B3n)  
   * [Jerarquía de memorias](#jerarqu%C3%ADa-de-memorias)  
@@ -67,7 +67,7 @@ Un ejemplo muy sencillo de abstracción es el **bit**. El bit es la **unidad mí
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/common-case.png)
 
-### Rendimiento mediante Paralelislo
+### Rendimiento mediante Paralelismo
 
 El rendimiento se incrementa realizando **operaciones en paralelo**
 
@@ -82,7 +82,7 @@ Un caso particular de **paralelismo** muy importante en la arquitectura de compu
 
 ### Rendimiento mediante predicción
 
-En algunos casos se consigue **mayor velocidad media** si se hace una **suposición** y se empieza a trabajar en ella que si simplemente se espera hasta tener la certeza. Es es válido siempre y cuando el **mecanismos para recuperarse** de una **predicción incorrecta** no sea demasiado caro
+En algunos casos se consigue **mayor velocidad media** si se hace una **suposición** y se empieza a trabajar en ella que si simplemente se espera hasta tener la certeza. Es válido siempre y cuando el **mecanismos para recuperarse** de una **predicción incorrecta** no sea demasiado caro
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/prediccion.png)
 
@@ -96,7 +96,7 @@ Gracia a la **caché**, los programadores tenemos la ilusión de que la **memori
 
 ### Fiabilidad mediante redundancia
 
-Las computadoras no sólo tiene que ser rápidas, sino que **¡tienen que ser fiables!**. Puesto que cualquier sistema físico puede fallar, podemos aumentar la fiabilidad añadiendo **componentes redundantes**. Si uno falla, actúa el otro
+Las computadoras no sólo tiene que ser rápidas, sino que **¡tienen que ser fiables!** Puesto que cualquier sistema físico puede fallar, podemos aumentar la fiabilidad añadiendo **componentes redundantes**. Si uno falla, actúa el otro
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/redundancia.png)
 
@@ -105,7 +105,7 @@ Las computadoras no sólo tiene que ser rápidas, sino que **¡tienen que ser fi
 
 Una **aplicación típica**, como un navegador, procesador de texto o una hoja de cálculo tiene **millones de líneas de código** y depende de unas **bibliotecas** donde están implementadas funciones fundamentales que dan soporte a esa aplicación
 
-Sin embargo, el **hardware** de un ordenador (el procesador), sólo puede ejecutar unas **instrucciones extremadamente simples**: sumar registros, asignar valores, almacenar un registro en memoria... Pasar de una **aplición compleja** a las **instrucciones primitivas** del procesador involucra varias **capas de software** que interpretan o traducen las operaciones de alto nivel a las instrucciones sencillas del ordenador. Es un gran ejemplo del potencial de la **abstracción**
+Sin embargo, el **hardware** de un ordenador (el procesador), sólo puede ejecutar unas **instrucciones extremadamente simples**: sumar registros, asignar valores, almacenar un registro en memoria... Pasar de una **aplicación compleja** a las **instrucciones primitivas** del procesador involucra varias **capas de software** que interpretan o traducen las operaciones de alto nivel a las instrucciones sencillas del ordenador. Es un gran ejemplo del potencial de la **abstracción**
 
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/hw-sw-hierarchical.png)
@@ -136,7 +136,7 @@ El procesador **ejecuta instrucciones** que están almacenadas en la memoria en 
 00000000101101010000001010110011
 ```
 
-Para representar números binarios de muchos bits utilizamos una notación más compacta: El **sistema hexadecimal**. Cada **dígito hexadecimal** se corresponde con **4 bits**. Así, el número binario anterior de 32 bits lo podemos representar en hexadecimal mediante **8 dígitos** hexadecimales:
+Para representar números binarios de muchos bits utilizamos una notación más compacta: el **sistema hexadecimal**. Cada **dígito hexadecimal** se corresponde con **4 bits**. Así, el número binario anterior de 32 bits lo podemos representar en hexadecimal mediante **8 dígitos** hexadecimales:
 
 ```
 00B502B3
