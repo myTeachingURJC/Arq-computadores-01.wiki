@@ -45,7 +45,7 @@ El tiempo restante lo usaremos para **corregir** algunos de los ejercicios de la
 
 ## Rendimiento
 
-**Evaluar** el **rendimiento de los computadores** es todo un reto. Lo necesitamos **calcular** para poder **seleccionar** qué computador utilizar en cada aplicación, y tener un **critero objetivo** para **compararlos**. Como ingeniero/a tendrás que decidir qué equipos comprar. Todos los venderores te dirán que sus equipos son los mejores: ese es su trabajo. Sin embargo, tú necesitarás tener un **critero objetivo** para **decidir** cuál es la mejor opción, técnicamente hablando. Necesitamos entender perfectamente **cómo medir el rendidmiento**
+**Evaluar** el **rendimiento de los computadores** es todo un reto. Lo necesitamos **calcular** para poder **seleccionar** qué computador utilizar en cada aplicación, y tener un **criterio objetivo** para **compararlos**. Como ingeniero/a tendrás que decidir qué equipos comprar. Todos los vendedores te dirán que sus equipos son los mejores: ese es su trabajo. Sin embargo, tú necesitarás tener un **criterio objetivo** para **decidir** cuál es la mejor opción, técnicamente hablando. Necesitamos entender perfectamente **cómo medir el rendimiento**
 
 ### Definiendo el rendimiento
 
@@ -61,7 +61,7 @@ Así, tenemos **dos métricas** para **evaluar el rendimiento**, según el conte
 
 * **Throughput**: También denominado **ancho de banda**. Número de tareas completadas por unidad de tiempo. Se utiliza más en los **servidores**
 
-En estos primeros temas, nos centraremos en evaluar el rendimiento a partir del **tiempo de respueta** (tiempo de ejecución, o tiempo de CPU). 
+En estos primeros temas, nos centraremos en evaluar el rendimiento a partir del **tiempo de respuesta** (tiempo de ejecución, o tiempo de CPU). 
 
 El **rendimiento de un ordenador X**, será mayor que el de un ordenador Y, si tarda **menos tiempo** en ejecutar un programa. Es decir, si su **tiempo de CPU** es menor (por tanto es más rápido)
 
@@ -83,7 +83,7 @@ Así, diremos que **el computador X es n veces más rápido que el computador Y*
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Ejemplo-02.png)
 
-Puesto que el **rendimiento es la inversa del tiempo de CPU**, la ecuacion 2 del **rendimiento relativo** se puede escribir también en función del **tiempo de CPU** de las máquinas que se están comparando:
+Puesto que el **rendimiento es la inversa del tiempo de CPU**, la ecuación 2 del **rendimiento relativo** se puede escribir también en función del **tiempo de CPU** de las máquinas que se están comparando:
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Formula-03.png)
 
@@ -100,7 +100,7 @@ Aplicamos directamente la **ecuación 3**, colocando los tiempos que tarda en ej
 
 #### Unidades del rendimiento
 
-En su forma general, las unidades en la que se mide el rendimiento son **Programas por segundo**: La cantidad de veces que se puede ejecutar el **programa de prueba** en 1 segundo
+En su forma general, las unidades en la que se mide el rendimiento son **Programas por segundo**: la cantidad de veces que se puede ejecutar el **programa de prueba** en 1 segundo
 
 También se pueden usar como unidades el número de **instrucciones por segundo** (inst/seg). Se entiende por instrucciones las que ejecuta la CPU (código máquina). Para calcular el rendimiento en instrucciones/seg basta con suponer que **el programa de pruebas tiene una única instrucción**
 
@@ -114,19 +114,19 @@ Es una **señal digital periódica**, que alterna entre 1 y 0 (señal cuadrada) 
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/reloj-02.png)
 
- Los **bits** dentro del procesador **se mueven al ritmo** indicado por esta señal. Los **humanos** tenemos un **corazón** que late a unas 70 veces por minuto (Frecuencia cercana a 1Hz). Con cada latido se bombea sangre. Los **procesadores** tiene la **señal de reloj** que **bombea los bits**. Con cada **nuevo ciclo** de reloj (tic) los bits pasan de un elemento a otro dentro del procesador
+ Los **bits** dentro del procesador **se mueven al ritmo** indicado por esta señal. Los **humanos** tenemos un **corazón** que late a unas 70 veces por minuto (frecuencia cercana a 1Hz). Con cada latido se bombea sangre. Los **procesadores** tiene la **señal de reloj** que **bombea los bits**. Con cada **nuevo ciclo** de reloj (tic) los bits pasan de un elemento a otro dentro del procesador
 
-En esta **animación** se muestra un **corazón bombeando bits** a la frecuencia de 1Hz (Periodo de 1 segundo) hacia un LED. Cuando llega un 1 el LED se enciende, y cuando llega un 0 se apaga. Es un ejemplo visual muy sencillo, pero así es como se mueven los bits dentro del procesador
+En esta **animación** se muestra un **corazón bombeando bits** a la frecuencia de 1Hz (periodo de 1 segundo) hacia un LED. Cuando llega un 1 el LED se enciende, y cuando llega un 0 se apaga. Es un ejemplo visual muy sencillo, pero así es como se mueven los bits dentro del procesador
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/bombeo-animation.gif)
 
-El tiempo dentro del procesador se mide en **ciclos de reloj**. Al ejecutarse un programa, tardará un número determinado de ciclos de reloj. **Multiplicando el número de ciclos por el periodo del reloj** obtenemos el **tiempo de CPU** de ese programa. Como la frecuencia es la inversa del perido, también lo obtenemos **diviendo** el **tiempo de CPU** entre la **frecuencia del reloj**: Ecuación 4
+El tiempo dentro del procesador se mide en **ciclos de reloj**. Al ejecutarse un programa, tardará un número determinado de ciclos de reloj. **Multiplicando el número de ciclos por el periodo del reloj** obtenemos el **tiempo de CPU** de ese programa. Como la frecuencia es la inversa del periodo, también lo obtenemos **dividiendo** el **tiempo de CPU** entre la **frecuencia del reloj**: ecuación 4
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Formula-04.png)
 
 #### Ejercicios de ejemplo
 
-* **Ejemplo 1**: Un computador funciona a la **frecuencia de 1Ghz**. Se ejecuta un programa que tarda **30 ciclos** de reloj. ¿Cuanto tiempo tarda el programa en ejecutarse?)
+* **Ejemplo 1**: Un computador funciona a la **frecuencia de 1Ghz**. Se ejecuta un programa que tarda **30 ciclos** de reloj. ¿Cuánto tiempo tarda el programa en ejecutarse?)
 
 Aplicando la **fórmula 4** directamente, usando los **30 ciclos** de reloj y la **frecuencia del reloj**, obtenemos que el programa tarda **30ns** en ejecutarse
 
@@ -144,7 +144,7 @@ Volviendo a aplicar la **fórmula 4** directamente, tenemos que ahora tarda **25
 
 ### Rendimiento de instrucción
 
-Normalmente **no conocemos** el número todal de **ciclos de reloj** que tarda un programa en ejecutarse. Lo que sí sabemos son las **instrucciones del programa**. Y cada instrucción tarda un número de ciclos de reloj, determinado por la implementación del procesador
+Normalmente **no conocemos** el número total de **ciclos de reloj** que tarda un programa en ejecutarse. Lo que sí sabemos son las **instrucciones del programa**. Y cada instrucción tarda un número de ciclos de reloj, determinado por la implementación del procesador
 
 El **número total de ciclos** que tarda un programa en ejecutarse se puede calcular multiplicando el **número de instrucciones** por el **número medio de ciclos por instrucción** (CPI). Unas instrucciones requieren más ciclos que otras, por eso se usa su valor medio. **Fórmula 5**:
 
@@ -156,7 +156,7 @@ El **CPI** nos permite **comparar dos CPU** con el **mismo juego de instruccione
 
 Tenemos **dos implementaciones** del mismo juego de instrucciones. El **ordenador A** tiene un periodo de reloj de **250 ps** y un **CPI de 2.0** para un determinado programa. El **ordenador B** tiene un periodo de reloj de **500 ps** y un **CPI de 1.2** para ese mismo programa. **¿Qué ordenador ejecuta más rápido ese programa y por cuanto?**
 
-**Solución**: El programa es el mismo para los dos ordenadores. No conocemos su número de instrucciones. Lamémoslo **I**. Aplicando la **fórmula 5** obtenemos el número total de ciclos de reloj, en función de I. Y luego aplicamos la **fórmula 4** para calculos los **tiempos de CPU** de cada ordenador y determina cuál es más rápido
+**Solución**: El programa es el mismo para los dos ordenadores. No conocemos su número de instrucciones. Llamémoslo **I**. Aplicando la **fórmula 5** obtenemos el número total de ciclos de reloj, en función de I. Y luego aplicamos la **fórmula 4** para cálculos los **tiempos de CPU** de cada ordenador y determina cuál es más rápido
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Solucion-05.png)
 
@@ -172,7 +172,7 @@ La fórmula para calcular el **rendimiento** en función del **número de instru
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Formula-06.png)
 
-Esta **fórmula** es especialmente **importante** porque muestras **los tres factores** clave que afectan al **rendimiento**: El **número de instrucciones**, el número de **ciclos por instruccion** y el **reloj del sistema**
+Esta **fórmula** es especialmente **importante** porque muestras **los tres factores** clave que afectan al **rendimiento**: el **número de instrucciones**, el número de **ciclos por instrucción** y el **reloj del sistema**
 
 #### Ejemplo
 
@@ -191,7 +191,7 @@ Hay dos **secuencias de código**, cada uno con su **número de instrucciones** 
 
 > a) ¿Qué secuencia de código tiene **más instrucciones**?  
 > b) ¿Qué secuencia de código se ejecuta **más rápido**?  
-> c) ¿Cual es el **CPI** de cada secuencia? 
+> c) ¿Cuál es el **CPI** de cada secuencia? 
 
 * **Solución**:
 > a) Hacemos un **recuento de instrucciones**. La **secuencia de código 1** tiene en total 2 + 1 + 2 = **5 instrucciones**. La **secuencia de código 2** tiene 4 + 1 + 1 = **6 instrucciones**
@@ -217,7 +217,7 @@ La **secuencia de código 2** es más rápida porque tiene un **CPI menor**
 
 El **rendimiento** de un programa depende de estos **4 factores**:
 
-* **Algoritmo**: Determina el **número de líneas** del programa fuente, escrito en un **lenguaje de alto nivel**.  Y por tanto determina el **número de instrucciones**. Unos algoritmos requieren más instrucciones, y otros menos. El algoritmos posiblemente también afecta al **CPI** favoreciendo instrucciones más rápidas o más lentas. Por ejemplo, las divisiones son en general más lentas. Y el algoritmo puede utilizar muchas divisiones. Otro algoritmo utilizará menos
+* **Algoritmo**: Determina el **número de líneas** del programa fuente, escrito en un **lenguaje de alto nivel**.  Y por tanto determina el **número de instrucciones**. Unos algoritmos requieren más instrucciones, y otros menos. El algoritmo posiblemente también afecta al **CPI** favoreciendo instrucciones más rápidas o más lentas. Por ejemplo, las divisiones son en general más lentas. Y el algoritmo puede utilizar muchas divisiones. Otro algoritmo utilizará menos
 
 * **Lenguaje de programación**: Un mismo algoritmo se puede implementar en diferentes lenguajes de programación. Según el lenguaje elegido, el **número de instrucciones** que se generarán será diferente. También afecta al **CPI**
 
@@ -229,7 +229,7 @@ El **rendimiento** de un programa depende de estos **4 factores**:
 
 * Una aplicación escrita en JAVA se ejecuta en **15 segundos** en un procesador de un ordenador de escritorio. Se desarrolla **un nuevo compilador** que rebaja el número de instrucciones a un **60%** del anterior, pero el **CPI** se incrementa un factor de **1.1**. ¿Cuanto tarda la aplicación en ejecutarse usando el nuevo compilador?
 
-Los **tiempos de CPU** asociados a los dos compiladores los calculamos con la **ecuación 6**. A partir del TCPU1 del primer compilador despejamos y otenemos una expresión en función del número de instrucciones I1 y el CPI1. El **periodo de Reloj** es **el mismo** en ambas ecuaciones, ya que **el ordenador es el mismo**
+Los **tiempos de CPU** asociados a los dos compiladores los calculamos con la **ecuación 6**. A partir del TCPU1 del primer compilador despejamos y obtenemos una expresión en función del número de instrucciones I1 y el CPI1. El **periodo de Reloj** es **el mismo** en ambas ecuaciones, ya que **el ordenador es el mismo**
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Solucion-09.png)
 
@@ -237,7 +237,7 @@ Por tanto, con el **nuevo compilador** la aplicación tarda **9.9 segundos** en 
 
 ## Ejercicios
 
-Ejercicios para practicar los conceptos. Hazlos. Busca qué ecuaciones necesitas. Practica. Una vez hechos comprueba tus resultado con las [soluciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-1:-Soluciones-a-los-ejercicios)
+Ejercicios para practicar los conceptos. Hazlos. Busca qué ecuaciones necesitas. Practica. Una vez hechos comprueba tus resultados con las [soluciones](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-1:-Soluciones-a-los-ejercicios)
 
 ### Ejercicio 1
 
@@ -275,7 +275,7 @@ Las **instrucciones** de una arquitectura de un procesador se pueden agrupar en 
 |  P1        |  1  |  2  |   3  | 3 |
 |  P2        |  2  |  2  |   2  | 2 |
 
-Por ejemplo, el procesasdor P1 ejecuta las instrucciones de la clase A en 1 ciclo de reloj, mientras que el procesador tarda 2 ciclos de reloj para estas mismas instrucciones.
+Por ejemplo, el procesador P1 ejecuta las instrucciones de la clase A en 1 ciclo de reloj, mientras que el procesador tarda 2 ciclos de reloj para estas mismas instrucciones.
 
 La frecuencia del procesador **P1** es de **2.5Ghz** mientras que la de **P2** es de **3Ghz**
 
