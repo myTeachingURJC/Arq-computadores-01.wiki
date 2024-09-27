@@ -44,7 +44,7 @@ Estas ideas estarán presentes durante todo el curso
 
 ### Diseñar Teniendo en cuenta la Ley de Moore
  
-Hay algo que permanece constante en el diseño los computadores: la **rápida evolución**. La [Ley de Moore](https://es.wikipedia.org/wiki/Ley_de_Moore) es una **regla empírica** que afirma que los recursos de los circuitos integrados se duplican cada 18 - 24 meses. Esto significa que al cabo de **2 años**, los chips tendrán el **doble de transitores** (o serán el doble de potentes)
+Hay algo que permanece constante en el diseño los computadores: la **rápida evolución**. La [Ley de Moore](https://es.wikipedia.org/wiki/Ley_de_Moore) es una **regla empírica** que afirma que los recursos de los circuitos integrados se duplican cada 18 - 24 meses. Esto significa que al cabo de **2 años**, los chips tendrán el **doble de transistores** (o serán el doble de potentes)
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/Ley_de_Moore.png)  
 (Fuente: [Wikipedia](https://es.wikipedia.org/wiki/Ley_de_Moore))  
