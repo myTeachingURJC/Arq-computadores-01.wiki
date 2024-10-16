@@ -74,7 +74,7 @@ Nos proporcionan los siguientes datos:
   Tcpu = (I * CPI) / F = 10⁶ * 2 / 2 Ghz = 1 ms
 
 **b)** El CPI se incrementa en un 20: CPI_A = 1.2*CPI, pero la frecuencia cae un 20: F_A = F - 0.2F = 0.8F = 1.6 Ghz
-  Tcpu_A = (I * CPI_A) / F_A = 10⁶ * 1.2CPI / 0.8F = Tcpu * 1.2/0.8 = 1.5 ms
+  Tcpu_A = (I * CPI_A) / F_A = 2*10⁶ * 1.2CPI / 0.8F = 3 ms
 
 **c)** Ciclos = 1.1*I * (0.2*3 + 0.2*2 + 0.6*1) = 1.76 Millones de ciclos
     Tcpu_B = 1.76 * 10⁶ / F = 1.76 10⁶ / 2 GHz = 0.88ms
