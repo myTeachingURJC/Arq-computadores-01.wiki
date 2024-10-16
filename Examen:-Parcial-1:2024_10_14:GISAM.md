@@ -71,15 +71,15 @@ Nos proporcionan los siguientes datos:
 
 **a)** El tiempo que nos piden es el tiempo de CPU, que se calcula aplicando directamente la fórmula del rendimiento clásico: 
 
-  Tcpu = (I * CPI) / F = 10⁶ * 2 / 2 Ghz = 1 ms
+  Tcpu = (I * CPI) / F = 2*10⁶ * 2 / 2 Ghz = 2 ms
 
 **b)** El CPI se incrementa en un 20: CPI_A = 1.2*CPI, pero la frecuencia cae un 20: F_A = F - 0.2F = 0.8F = 1.6 Ghz
   Tcpu_A = (I * CPI_A) / F_A = 2*10⁶ * 1.2CPI / 0.8F = 3 ms
 
-**c)** Ciclos = 1.1*I * (0.2*3 + 0.2*2 + 0.6*1) = 1.76 Millones de ciclos
-    Tcpu_B = 1.76 * 10⁶ / F = 1.76 10⁶ / 2 GHz = 0.88ms
+**c)** Ciclos = 1.1*2*I * (0.2*3 + 0.2*2 + 0.6*1) = 3.52 Millones de ciclos
+    Tcpu_B = 3.52 * 10⁶ / F = 3.52*10⁶ / 2 GHz = 1.76ms
 
-**d)**  Opcion A:  n = Rend_O / R_A = Tcpu_A / Tcpu = 1.5 / 1 = 1.5.  El original es 1.5 veces mejor!!!!
+**d)**  Opcion A:  n = Rend_O / R_A = Tcpu_A / Tcpu = 3 / 2 = 1.5.  El original es 1.5 veces mejor!!!!
         Opcion B:  n = Rend_O / R_B = Tcpu_B / tcpu = 0.88 / 1 --> n = 1 / 0.88 = 1.14 (aprox). El B es 1.14 veces mejor!!!
 
 **e)** Elegiría la opción B (Software), que mejora el rendimiento en 1.14!
