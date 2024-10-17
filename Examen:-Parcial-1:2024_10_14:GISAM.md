@@ -30,7 +30,7 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 ### Problema (5 ptos): Rendimiento
 
 Tenemos un computador con un procesador de frecuencia 2Ghz. Para evaluar su rendimiento se utiliza
-un programa de prueba que tiene 2 Millones de instrucciones. El CPI del procesador es de 2.0, con este programa
+un programa de prueba que tiene **2 Millones** de instrucciones. El **CPI** del procesador es de **2.0**, con este programa
 de pruebas
 
 **a)** Calcula el tiempo que tarda el procesador en ejecutar el programa de prueba
