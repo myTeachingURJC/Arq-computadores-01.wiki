@@ -98,7 +98,15 @@ $n_A = \frac{R_o}{R_A} = \frac{T_{cpu_A}}{T_{cpu}} = \frac{3}{2} = 1.5$
 El original es 1.5 veces mejor!!!!  
 
 
-* **Opcion B**:  n = Rend_O / R_B = Tcpu_B / tcpu = 0.88 / 1 --> n = 1 / 0.88 = 1.14 (aprox). El B es 1.14 veces mejor!!!
+* **Opcion B**:  
+
+$n_B = \frac{R_o}{R_B} = \frac{T{cpu_B}}{T_{cpu}} = 0.88
+
+Como obtenemos un valor menor a 1, lo ponemos en forma normalizada (el rendimiento es siempre mayor o igual a 1 por defeinición). Le damos la vuelta:
+
+$n_B = \frac{R_B}{R_o} = \frac{1}{0.88} = 1.14$
+
+La opción B tiene 1.14 veces mejor rendimiento!!
 
 **e)** Elegiría la opción B (Software), que mejora el rendimiento en 1.14!
 
