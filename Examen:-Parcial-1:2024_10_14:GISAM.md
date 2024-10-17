@@ -57,8 +57,7 @@ Nos proporcionan los siguientes datos:
  |  2   | 2   |
  |  3   | 1   |
 
- * Al compilar el programa de prueba con este compilar, se obtiene la siguiente distribución de instrucciones: 20% de tipo 1, 20%  
- de tipo 2 y 60% de tipo 3
+ * Al compilar el programa de prueba con este compilar, se obtiene la siguiente distribución de instrucciones: 20% de tipo 1, 20% de tipo 2 y 60% de tipo 3
 
 **c**) Calcula los ciclos que tarda en ejecutarse el programa con este compilador (Opción B)
 
