@@ -78,7 +78,9 @@ Nos proporcionan los siguientes datos:
 * El CPI se incrementa en un 20: $CPI_A = 1.2CPI$  
 * La frecuencia cae un 20: $F_A = F - 0.2F = 0.8F = 1.6 Ghz$  
 
-  Tcpu_A = (I * CPI_A) / F_A = 2*10⁶ * 1.2CPI / 0.8F = 3 ms
+Con estos datos recalculamos el tiempo de cpu de la **opción A**
+
+* $T_{cpu_A} = \frac{I.CPI_A}{F_A} = \frac{2.10^6 * 1.2CPI}{0.8F} = 3 ms$
 
 **c)** Ciclos = 1.1*2*I * (0.2*3 + 0.2*2 + 0.6*1) = 3.52 Millones de ciclos
     Tcpu_B = 3.52 * 10⁶ / F = 3.52*10⁶ / 2 GHz = 1.76ms
