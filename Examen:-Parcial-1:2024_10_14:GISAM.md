@@ -100,7 +100,7 @@ El original es 1.5 veces mejor!!!!
 
 * **Opcion B**:  
 
-$n_B = \frac{R_o}{R_B} = \frac{T{cpu_B}}{T_{cpu}} = 0.88
+$n_B = \frac{R_o}{R_B} = \frac{T{cpu_B}}{T_{cpu}} = 0.88$
 
 Como obtenemos un valor menor a 1, lo ponemos en forma normalizada (el rendimiento es siempre mayor o igual a 1 por defeinición). Le damos la vuelta:
 
