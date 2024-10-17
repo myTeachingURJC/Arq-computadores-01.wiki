@@ -73,11 +73,11 @@ Nos proporcionan los siguientes datos:
 
 * $T_{cpu} = \frac{I.CPI}{F}=\frac{2.10^6.2}{2 Ghz}=\frac{2.10^6.2}{2.10^{9}Hz}=\frac{2.10^{-3}}{Hz} = 2 ms$
 
- = 2*10⁶ * 2 / 2 Ghz = 2 ms
+**b)** 
 
-\frac{f_p}{N}
+* El CPI se incrementa en un 20: $CPI_A = 1.2CPI$  
+* La frecuencia cae un 20: $F_A = F - 0.2F = 0.8F = 1.6 Ghz$  
 
-**b)** El CPI se incrementa en un 20: CPI_A = 1.2*CPI, pero la frecuencia cae un 20: F_A = F - 0.2F = 0.8F = 1.6 Ghz
   Tcpu_A = (I * CPI_A) / F_A = 2*10⁶ * 1.2CPI / 0.8F = 3 ms
 
 **c)** Ciclos = 1.1*2*I * (0.2*3 + 0.2*2 + 0.6*1) = 3.52 Millones de ciclos
