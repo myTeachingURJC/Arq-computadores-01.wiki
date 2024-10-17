@@ -90,8 +90,15 @@ Recalculamos el tiempo de cpu (**Opción B**):
 
 * $T_{cpu_B} = \frac{ciclos_B}{F} = \frac{3.52 * 10^6}{2 GHz} = 1.76 ms$    
 
-**d)**  Opcion A:  n = Rend_O / R_A = Tcpu_A / Tcpu = 3 / 2 = 1.5.  El original es 1.5 veces mejor!!!!
-        Opcion B:  n = Rend_O / R_B = Tcpu_B / tcpu = 0.88 / 1 --> n = 1 / 0.88 = 1.14 (aprox). El B es 1.14 veces mejor!!!
+**d)**  
+* **Opcion A**:  
+
+$n_A = \frac{R_o}{R_A} = \frac{T_{cpu_A}}{T_{cpu}} = \frac{3}{2} = 1.5$  
+
+El original es 1.5 veces mejor!!!!  
+
+
+* **Opcion B**:  n = Rend_O / R_B = Tcpu_B / tcpu = 0.88 / 1 --> n = 1 / 0.88 = 1.14 (aprox). El B es 1.14 veces mejor!!!
 
 **e)** Elegiría la opción B (Software), que mejora el rendimiento en 1.14!
 
