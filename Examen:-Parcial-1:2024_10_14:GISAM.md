@@ -79,7 +79,7 @@ Nos proporcionan los siguientes datos:
 * La frecuencia cae un 20%: $F_A = F - 0.2F = 0.8F = 1.6 Ghz$  
 
 > [!Note]
-> Había una errata en el enunciado que se hizo en el examen. La corrección inicial se hizo suponiendo un aumento del CPI del 20%. Por tanto se dan por válidas ambos cálculos: Uno con un CPI que se incrementa en un 20% y otro con el CPI que se decrementa un 20%
+> Había una **errata** en el enunciado que se hizo en el examen. La corrección inicial se hizo suponiendo un aumento del CPI del 20%. Por tanto se dan por válidas ambos cálculos: Uno con un CPI que se incrementa en un 20% y otro con el CPI que se decrementa un 20%
 
 Con estos datos recalculamos el tiempo de cpu de la **opción A**
 
