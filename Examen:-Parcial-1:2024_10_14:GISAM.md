@@ -82,8 +82,13 @@ Con estos datos recalculamos el tiempo de cpu de la **opción A**
 
 * $T_{cpu_A} = \frac{I.CPI_A}{F_A} = \frac{2.10^6 * 1.2CPI}{0.8F} = 3 ms$
 
-**c)** Ciclos = 1.1*2*I * (0.2*3 + 0.2*2 + 0.6*1) = 3.52 Millones de ciclos
-    Tcpu_B = 3.52 * 10⁶ / F = 3.52*10⁶ / 2 GHz = 1.76ms
+**c)** 
+
+* Hay un 10% más de instrucciones: $I_B = 1.1I$  
+* $ciclos_B = I_B.CPI_B = 1.1I (0.2 * 3 + 0.2 * 2 + 0.6 * 1) = 3.52$ Millones de ciclos  
+* Recalculamos el tiempo de cpu (**Opción B**): 
+
+  $T_{cpu_B} = \frac{ciclos_B}{F} = \frac{3.52 * 10⁶}{2 GHz} = 1.76 ms
 
 **d)**  Opcion A:  n = Rend_O / R_A = Tcpu_A / Tcpu = 3 / 2 = 1.5.  El original es 1.5 veces mejor!!!!
         Opcion B:  n = Rend_O / R_B = Tcpu_B / tcpu = 0.88 / 1 --> n = 1 / 0.88 = 1.14 (aprox). El B es 1.14 veces mejor!!!
