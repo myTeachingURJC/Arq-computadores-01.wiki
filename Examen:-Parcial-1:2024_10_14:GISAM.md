@@ -64,7 +64,7 @@ Nos proporcionan los siguientes datos:
 
 **d**) Calcula el tiepo que tarda el programa, con este compilador (Opción B)
 
-**d**) Calcula el rendimiento relativo del procesador frente a las opciones A y B. ¿Qué opción elegirías? Justifícalo
+**e**) Calcula el rendimiento relativo del procesador frente a las opciones A y B. ¿Qué opción elegirías? Justifícalo
 
 
 ## Solución al problema
@@ -86,16 +86,18 @@ Con estos datos recalculamos el tiempo de cpu de la **opción A**
 
 * Hay un 10% más de instrucciones: $I_B = 1.1I$  
 * $ciclos_B = I_B.CPI_B = 1.1I (0.2 * 3 + 0.2 * 2 + 0.6 * 1) = 3.52$ Millones de ciclos  
-Recalculamos el tiempo de cpu (**Opción B**): 
+
+**d)**
 
 * $T_{cpu_B} = \frac{ciclos_B}{F} = \frac{3.52 * 10^6}{2 GHz} = 1.76 ms$    
 
-**d)**  
+**e)**  Comparamos el procesador original con las dos opciones de mejora (Opción A y Opción B)
+
 * **Opcion A**:  
 
 $n_A = \frac{R_o}{R_A} = \frac{T_{cpu_A}}{T_{cpu}} = \frac{3}{2} = 1.5$  
 
-El original es 1.5 veces mejor!!!!  
+El original es 1.5 veces mejor!!!!  (No hay mejora por usar la opción A)
 
 
 * **Opcion B**:  
@@ -108,7 +110,7 @@ $n_B = \frac{R_B}{R_o} = \frac{1}{0.88} = 1.14$
 
 La opción B tiene 1.14 veces mejor rendimiento!!
 
-**e)** Elegiría la opción B (Software), que mejora el rendimiento en 1.14!
+Elegiría la opción B (Software), que mejora el rendimiento en 1.14!
 
 
 # Autores
