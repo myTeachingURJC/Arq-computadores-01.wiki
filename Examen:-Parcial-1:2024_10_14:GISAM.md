@@ -74,12 +74,17 @@ Nos proporcionan los siguientes datos:
 
 **b)** 
 
-* El CPI se incrementa en un 20: $CPI_A = 1.2CPI$  
-* La frecuencia cae un 20: $F_A = F - 0.2F = 0.8F = 1.6 Ghz$  
+* El CPI mejora en un 20%: $CPI_A = CPI - 0.2CPI = 0.8CPI = 1.6$  
+* El CPI aumenta en un 20%: $CPI_A = CPI + 0.2CPI = 1.2CPI = 2.4$  (opción también válida)
+* La frecuencia cae un 20%: $F_A = F - 0.2F = 0.8F = 1.6 Ghz$  
+
+> [!Note]
+> Había una errata en el enunciado que se hizo en el examen. La corrección inicial se hizo suponiendo un aumento del CPI del 20%. Por tanto se dan por válidas ambos cálculos: Uno con un CPI que se incrementa en un 20% y otro con el CPI que se decrementa un 20%
 
 Con estos datos recalculamos el tiempo de cpu de la **opción A**
 
 * $T_{cpu_A} = \frac{I.CPI_A}{F_A} = \frac{2.10^6 * 1.2CPI}{0.8F} = 3 ms$
+* $T_{cpu_A} = \frac{I.CPI_A}{F_A} = \frac{2.10^6 * 0.8CPI}{0.8F} = 2 ms$ (Opción también válida)  
 
 **c)** 
 
@@ -95,8 +100,10 @@ Con estos datos recalculamos el tiempo de cpu de la **opción A**
 * **Opcion A**:  
 
 $n_A = \frac{R_o}{R_A} = \frac{T_{cpu_A}}{T_{cpu}} = \frac{3}{2} = 1.5$  
-
 El original es 1.5 veces mejor!!!!  (No hay mejora por usar la opción A)
+
+$n_A = \frac{R_o}{R_A} = \frac{T_{cpu_A}}{T_{cpu}} = \frac{2}{2} = 1$  (Opción también válida)  
+El original es exactamente igual que con la opción A  
 
 
 * **Opcion B**:  
