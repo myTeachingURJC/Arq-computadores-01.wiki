@@ -29,10 +29,6 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 ### Problema (5 ptos): Ordenacion/alineamiento/direccionamiento
 
-
-
-# S5: Problema de Ordenacion/alineamiento/direccionamiento
-
 Tenemos un computador de 32-bits que dispone de 8 registros de propósito general (t0-t7). La anchura de la memoria es de 32-bits.  La ordenación que usa es **Big-endian**. Para acceder a los datos de la memoria utiliza un direccionamiento **indirecto con desplazamiento**.  Puede acceder tanto a datos alineados como no alineados. Estas son algunas de las instrucciones disponibles:
 
 * `li rd, valor`: Asignar el valor inmediato `valor` al registro desitno `rd`
@@ -65,7 +61,7 @@ lw t5, 0x0F(t0)  #-- Instr. 5
 **b)** (2.5 ptos) Indica el número de accesos a memoria al ejecutarse **cada una** de las 5 instrucciones indicadas en los comentarios (No tengas en cuenta los accesos para leer la propia instrucción)
 
 
-# Solución
+### Solución
 
 **a)**
 
