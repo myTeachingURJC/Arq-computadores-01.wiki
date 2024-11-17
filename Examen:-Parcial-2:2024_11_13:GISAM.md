@@ -2,6 +2,7 @@
 
 # Examen Parcial 2: 2024-11-13. GISAM
 
+* **Fecha**: 13-Nov-2024
 * **Tiempo**: 50 minutos
 * **Tipo de examen**: Presencial. Realizado a través de Aula Virtual. Acceso a la wiki (Internet)
 * **Temario**: S5,S6,S7 y S8
