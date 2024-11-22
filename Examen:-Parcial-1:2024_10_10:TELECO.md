@@ -110,7 +110,7 @@ Si utilizamos la opción A, mejoramos el rendimiento 1.13 veces. Con la opción 
 # Autores
 
 * [Miguel Ángel de Miguel](https://github.com/midemig)
-* Javier Macías
+* [Obijuan](https://github.com/obijuan)
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
