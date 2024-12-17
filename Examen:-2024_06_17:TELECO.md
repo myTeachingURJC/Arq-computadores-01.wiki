@@ -272,13 +272,13 @@ Fetch: 200ps, Decode: 90ps, Ejec: 120ps, Mem: 250, WB: 0. Total = 660ps
 
 Asumimos que la instrucción crítica es ld, ya que el acceso a memoria toma más tiempo en comparación con el resto de componentes.
 
-Freq = 1 / Tcrit = 1 / 660ps = 1.51MHz
+Freq = 1 / Tcrit = 1 / 660ps = 1.51GHz
 
 **e)** Al fabricar los procesadores, un fallo en el proceso hace que el multiplexor situado entre el banco de registros y la ALU tenga un retardo de 10ps. ¿Afectará este error a la frecuancia máxima?¿En caso de afectar, cuál será la nueva frecuencia máxima?
 
 Este fallo en el MUX afectaría a la fase de Decode, que pasaría a tener un retardo de 90 + 10 = 100ps. La fase de decode lleva el mismo tiempo para todas las instrucciones, por lo que el retardo de todas las instrucciones se incrementaría en 10ps. El nuevo retardo crítico será 660 + 10 = 670ps
 
-La nueva Frecuencia máxima será 1 / 670 ps = 1.49MHz
+La nueva Frecuencia máxima será 1 / 670 ps = 1.49GHz
 
 
 # Autores
