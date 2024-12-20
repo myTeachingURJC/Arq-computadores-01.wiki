@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2021-01-21-Examen-ASA2/Portada/Portada.png)
 
-# Examen Parcial 3: 2023-12-22. Robótica
+# Examen Parcial 3: 2023-12-22. Teleco
 
 * **Tiempo**: 55 minutos
 * **Tipo de examen**: Presencial. Realizado a través de Aula Virtual. Acceso a la wiki (Internet)
