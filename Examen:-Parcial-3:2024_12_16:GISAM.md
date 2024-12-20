@@ -32,7 +32,7 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 Tenemos el siguiente circuito:
 
-![imagen](Problema-dibujo-01.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/Examenes/2024-12-16-Parcial3-GISAM/Problema-dibujo-01.svg)  
 
 El retardo de la ALU (R) depende de la operación realizada. El fabricante nos proporciona la siguiente información:
 
