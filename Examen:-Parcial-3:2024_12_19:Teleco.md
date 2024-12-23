@@ -116,7 +116,7 @@ El retardo de beq es de 420 + 130 + 230 + 0 + 240 = **1020 ps**
 
 **f)** Para calcular la frecuencia máxima de funcionamiento hay que encontrar el caso peor, es decir la instrucción con mayor retardo, que en este caso es ld. La frecuencia se calcula como la inversa del periodo:
 
-Frecuencia máxima = 1/1020ps = **862 MHz**
+Frecuencia máxima = 1/1160 = **862 MHz**
 
 
 # Autores
