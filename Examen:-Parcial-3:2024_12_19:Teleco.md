@@ -63,6 +63,8 @@ Se pide:
 
 ## Solución al problema
 
+**NOTA:** Los valores de los retardos de los componentes pueden variar en cada versión de examen, por lo que el resultado final puede ser distinto, pero los cálculos y el procedimiento son comunes a todas las versiones.
+
 **a)** La fase de fetch transcurre desde el final del ciclo anterior (donde se actualiza el estado de procesador y por tanto se inicia la escritura en el PC) hasta que tenemos la instrucción disponible (código máquina). El retardo total está dado por el retardo del registro PC (55ps) más el retardo de la memoria de instrucciones: 355ps más el retardo a la salida de la memoria por el error de construcción.
 
 * **Retardo de Fetch**: 55 + 355 + 10 = **420 ps**
