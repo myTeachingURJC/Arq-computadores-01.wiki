@@ -24,7 +24,7 @@
   * [Ejercicio 7](#ejercicio-7)  
   * [Ejercicio 8](#ejercicio-8)  
   * [Ejercicio 9](#ejercicio-9)  
-* [S13: Procesador NanoRISC-V Multiciclo](#s12-procesador-nanorisc-v-multiciclo)
+* [S13: Procesador NanoRISC-V Multiciclo](#s13-procesador-nanorisc-v-multiciclo)
   * [Ejercicio 1](#ejercicio-1-3)  
   * [Ejercicio 2](#ejercicio-2-3)  
 * [Autores](#autores)
@@ -318,7 +318,7 @@ Por tanto, el periodo mínimo deberá ser igual a Tmin = 1.07ns. La frecuencia m
   * Frecuencia máxima: 813Mhz
 
 
-## S12: Procesador NanoRISC-V Multiciclo
+## S13: Procesador NanoRISC-V Multiciclo
 
 
 Soluciones a los ejercicios propuestos en la [sesión 13: Procesador NanoRISC-V Multiciclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S13)
