@@ -75,7 +75,7 @@ S8: Ejercicios
 
 [Tema 1: Sesión S3](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-1:-Soluciones-a-los-ejercicios)  
 [Tema 2: Sesiones S5, S6 y S7](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-2:-Soluciones-a-los-ejercicios)  
-[Tema 3: Sesiones S9, S10, S11 y S12](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-3:-Soluciones-a-los-ejercicios)  
+[Tema 3: Sesiones S9, S10, S11, S12 y s13](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-3:-Soluciones-a-los-ejercicios)  
 [Tema 4: Sesiones S14 y S15](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Tema-4:-Soluciones-a-los-ejercicios)  
  
 ### ESTUDIANTES
