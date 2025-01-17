@@ -14,7 +14,7 @@
   * [Ejercicio 1](#ejercicio-1-1)   
   * [Ejercicio 2](#ejercicio-2-1)   
   * [Ejercicio 3](#ejercicio-3-1)
-* [S11: El procesador NanoRisc-V monociclo](#sesi%C3%B3n-11-procesador-nanorisc-v-monociclo)  
+* [S11: El procesador NanoRisc-V monociclo](#s11-procesador-nanorisc-v-monociclo)  
   * [Ejercicio 1](#ejercicio-1-2)  
   * [Ejercicio 2](#ejercicio-2-2)  
   * [Ejercicio 3](#ejercicio-3-2)  
@@ -24,6 +24,9 @@
   * [Ejercicio 7](#ejercicio-7)  
   * [Ejercicio 8](#ejercicio-8)  
   * [Ejercicio 9](#ejercicio-9)  
+* [S13: Procesador NanoRISC-V Multiciclo](#s13-procesador-nanorisc-v-multiciclo)  
+  * [Ejercicio 1](#ejercicio-1-3)  
+  * [Ejercicio 2](#ejercicio-2-3)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -170,7 +173,7 @@ Soluciones correspondientes a la [Sesión 10: Computador NanoRisc-V](https://git
 
 * **Apartado i)**: El tiempo total que tarda el programa se obtiene multiplicando los 15 ciclos por el periodo de la frecuencia de reloj (70ns): 1050ns. Tarda aproximadamente 1ms
 
-## Sesión 11: Procesador NanoRisc-V monociclo
+## S11: Procesador NanoRisc-V monociclo
 
 Soluciones a los ejercicios de la [Sesión 11: NanoRisc-V monociclo (I)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S11)  
 
