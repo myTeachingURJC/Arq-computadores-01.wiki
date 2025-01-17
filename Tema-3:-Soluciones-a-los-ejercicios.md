@@ -314,10 +314,85 @@ Por tanto, el periodo mínimo deberá ser igual a Tmin = 1.07ns. La frecuencia m
   * Retardo total: Fetch(400ps+ 20ps) + decod(200ps) + exe(5ps + 150ps) + mem(450ps) + WB(5ps) = 1230ps
   * Frecuencia máxima: 813Mhz
 
+
+## S12: Procesador NanoRISC-V Multiciclo
+
+
+Soluciones a los ejercicios propuestos en la [sesión 13: Procesador NanoRISC-V Multiciclo](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S13)
+
+### Ejercicio 1
+
+* **a)** Cálculo de la frecuencia máxima para la instrucción `addi`
+
+El ciclo de reloj debe ser suficientemente largo para cubrir la fase más lenta. En este caso, el retardo máximo es:
+
+**Retardo máximo** = 350 ps (fase IF)
+
+La frecuencia máxima se calcula como el inverso del tiempo del ciclo de reloj:
+
+**f_max** = 1 / T_ciclo = 1 / 350 ps = 2.86 GHz
+
+
+
+* **b)** Determina cuánto tiempo tardará en ejecutarse una instrucción `addi`
+
+El procesador es multiciclo, lo que significa que cada fase ocurre en un ciclo de reloj. Para `addi`, las fases requeridas son **IF**, **ID**, **EX** y **WB**, es decir, 4 fases, por lo que se necesitan 4 ciclos de reloj.
+
+Con el valor del período del reloj calculado en el apartado (a), calculamos el tiempo de ejecución:
+
+**T_addi** = 4 * 350 ps = 1400 ps
+
+
+
+* **c)** Calcula la nueva frecuencia máxima del procesador
+
+La instrucción `ld` tiene una fase **MEM** (de acceso a memoria) que tarda **450 ps** en ejecutarse. Por lo tanto, para que el procesador pueda ejecutar también esta instrucción, debemos reducir su frecuencia:
+
+**f_max** = 1 / T_ciclo = 1 / 450 ps = 2.22 GHz
+
+
+
+* **d)** ¿Cuánto tardará en ejecutarse el siguiente programa como mínimo?
+
+El nuevo período del reloj es **450 ps** (calculado en el apartado anterior).
+
+Para ejecutar las instrucciones `addi`, necesitamos **4 ciclos de reloj**, mientras que para la instrucción `ld` necesitamos **5 ciclos** (ya que tiene cinco fases).
+
+El tiempo total se calcula multiplicando el número de ciclos que necesita el programa por el período de cada ciclo:
+
+**T** = 450 ps * (4 + 5 + 4) = 5850 ps
+
+
+
+### Ejercicio 2
+
+* **a)** Calcula la nueva frecuencia máxima del procesador considerando sólo las instrucciones `addi`, `ld` y `mul`
+
+De manera similar al ejercicio anterior, el período del reloj está determinado por la fase más lenta. En este caso, la fase **EX** de la instrucción `mul` tarda **900 ps**.
+
+La nueva frecuencia máxima será la inversa del retardo de la fase más lenta:
+
+**f_max** = 1 / T_ciclo = 1 / 900 ps = 1.11 GHz
+
+
+
+* **b)** ¿Cómo podríamos reducir la frecuencia máxima del procesador sin modificar los retardos de los distintos módulos del circuito?
+
+Podríamos dividir la fase más lenta (**EX** de la instrucción `mul`) en **dos fases de 450 ps**. De esta forma, el mayor retardo de todas las fases sería **450 ps**, y la frecuencia máxima del procesador sería:
+
+**f_max** = 1 / 450 ps = 2.22 GHz
+
+Ahora, la instrucción `mul` necesitará **5 ciclos** en lugar de 4, pero hemos conseguido mejorar el rendimiento global del procesador, ya que las otras instrucciones se ejecutarán más rápido.
+
+Esto ilustra la ventaja de la implementación multiciclo: las instrucciones que más tardan se ejecutan en más ciclos (tendrán un CPI mayor), mientras que las instrucciones más cortas se ejecutan en menos ciclos (CPI menor), mejorando el rendimiento global del procesador.
+
+
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+* [Miguel Ángel de Miguel](https://github.com/midemig)
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
