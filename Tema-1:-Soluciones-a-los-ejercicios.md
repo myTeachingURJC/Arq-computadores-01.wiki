@@ -91,7 +91,7 @@ El programa de prueba tiene un total de **un millón** de instrucciones. Como ha
 
 Siendo que N es el número total de instrucciones (1 millón), calculamos fácilmente cuántas instrucciones hay de cada clase: Tipo A (N * 0.1), Tipo B (N * 0.2), Tipo C (N * 0.5) y Tipo D (N * 0.2)
 
-**a)** Para calcular el número de cilos que tarda el programa en ejecutarse en el procesador P1, hay que multiplicar el número de ciclos que tarda cada tipo de instrucciones (CPI) y sumarlo todo. Así, tendremos que:
+**a)** Para calcular el número de ciclos que tarda el programa en ejecutarse en el procesador P1, hay que multiplicar el número de ciclos que tarda cada tipo de instrucciones (CPI) y sumarlo todo. Así, tendremos que:
 
 ```
 Ciclos_P1 = N*0.1*1 + N*0.2*2 + N*0.5*3 + N*0.2*3 = N[0.1 + 0.4 + 1.5 + 0.6] = N * 2.6
