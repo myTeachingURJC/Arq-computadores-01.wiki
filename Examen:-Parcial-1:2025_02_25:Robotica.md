@@ -91,9 +91,9 @@ $$ Tcpu_2 = \frac{Ciclos_2}{Fclk_2} = \frac{I \times CPI_2}{Fclk_2} = \frac{I \t
 
 **e)** (1 pto) Para comparar utilizamos el rendimiento relativo: 
 
-$$ n = \frac{R_2}{R_1} = \frac{TCPU_1}{TCPU_2} = 1.5 $$
+$$ n = \frac{R_2}{R_1} = \frac{TCPU_1}{TCPU_2} = \frac{TCPU_1}{\frac{0.8}{1.2} TCPU_1} = \frac{1.2}{0.8} = 1.5 $$
 
-El rendimiento del computador de JANEL-II es mejor que el de JANEL-II. Es 1.5 veces más rápido que JANEL-I
+El rendimiento del computador de **JANEL-II es mejor** que el de JANEL-II. Es **1.5** veces más rápido que JANEL-I
 
 
 # Autores
