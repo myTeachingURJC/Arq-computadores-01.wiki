@@ -68,9 +68,9 @@ $$  TCPU_1 = \frac{Ciclos_1}{Fclk_1} = \frac{2 \times 10^6}{4 Ghz} = \frac{2 \ti
 
 **El procesador del robot JANEL-I tarda 500 µs en ejecutar el programa de prueba**
 
-**c)** (1 pto)  El número de instrucciones del programa de prueba es I, que es el mismo que usamos para probar JANEL-I. Denotamos por CPI2 al CPI de la CPU del robot JANEL-II, que es un 20% menor que el de JANEL-I:
+**c)** (1 pto)  El número de instrucciones del programa de prueba es I, que es el mismo que usamos para probar JANEL-I. Denotamos por $CPI_2$ al CPI de la CPU del robot JANEL-II, que es un 20% menor que el de JANEL-I:
 
-  * CPI2 = CPI1 - 0.2*CPI1 = 0.8*CPI1
+$$ CPI_2 = CPI_1 - 0.2 \times CPI_1 = 0.8 \times CPI_1 $$
 
   * Ciclos2 = I * CPI2 = I * 0.8*CPI1 = 0.8* (I*CPI1) = 0.8 * Ciclos1 = 1.6 millones de ciclos
 
