@@ -37,7 +37,7 @@ una mejora del rendimiento por hardware
 
 El Ingeniero hardware de la empresa ha elegido una nueva CPU para JANEL-II, que tienes las siguientes características:
 * El **CPI** del procesador de JANEL-II es un **20% menor** que el de JANEL-I
-* La frecuencia del reloj del procesador de JANEL-II es un **20% mayor** que el de JANEL-I
+* La **frecuencia del reloj** del procesador de JANEL-II es un **20% mayor** que el de JANEL-I
 
 Se pide:
 
