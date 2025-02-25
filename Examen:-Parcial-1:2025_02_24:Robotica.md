@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2021-01-21-Examen-ASA2/Portada/Portada.png)
 
-# Examen Parcial 1: 2025-02-25. Robótica
+# Examen Parcial 1: 2025-02-24. Robótica
 
 * **Tiempo**: 45 minutos
 * **Tipo de examen**: Presencial. Realizado a través de Aula Virtual. Acceso a la wiki (Internet)
