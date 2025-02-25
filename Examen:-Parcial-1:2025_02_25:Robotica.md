@@ -56,7 +56,7 @@ Se pide:
 
 ## Solución al problema
 
-**a)** Denotamos I como el número de instrucciones del programa de prueba y CPI1 es el CPI de JANEL-I. Entonces el número de ciclos totales lo calculamos con la ecuación: 
+**a)** Denotamos I como el número de instrucciones del programa de prueba y $CPI_1$ es el CPI de JANEL-I. Entonces el número de **ciclos totales** lo calculamos con la ecuación: 
 
 $$  Ciclos_1 = I.CPI_1 = 10^6.2 $$
 
