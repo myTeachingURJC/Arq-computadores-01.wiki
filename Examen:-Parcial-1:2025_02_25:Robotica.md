@@ -1,0 +1,111 @@
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2021-01-21-Examen-ASA2/Portada/Portada.png)
+
+# Examen Parcial 1: 2025-02-25. Robótica
+
+* **Tiempo**: 45 minutos
+* **Tipo de examen**: Presencial. Realizado a través de Aula Virtual. Acceso a la wiki (Internet)
+* **Temario**: S1-S4
+  
+## Contenido
+
+* [Enunciado](#enunciado)  
+  * [Test (5 ptos)](#test-5-ptos)  
+  * [Problema (5 ptos)](#problema-5-ptos-rendimiento)  
+* [Solución al problema](#soluci%C3%B3n-al-problema)
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
+## Enunciado
+
+El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** y un **problema**
+
+### Test (5 ptos)
+
+* Realizado a través de Aula virtual
+* 10 preguntas tipo test
+* Las respuesats incorrectas restan un 25% del valor de la pregunta
+* Solución disponible en Aula virtual
+
+### Problema (5 ptos): Rendimiento
+
+Una empresa de robótica ha desarrollado el robot móvil JANEL-I que usa un computador con un procesador  
+de frecuencia 4Ghz. Para evaluar su rendimiento se utiliza un programa de prueba que tiene 1 Millón de instrucciones.  
+El CPI del procesador es de 2.0, con este programa
+
+Esta empresa quiere mejora el rendimiento del robot para sacar el nuevo modelo JANEL-II. Para esta nueva versión se plantea
+una mejora del rendimiento por hardware
+
+El Ingeniero hardware de la empresa ha elegido una nueva CPU para JANEL-II, que tienes las siguientes características:
+* El CPI del procesador de JANEL-II es un **20% menor** que el de JANEL-I
+* La frecuencia del reloj del procesador de JANEL-II es un **20% mayor** que el de JANEL-I
+
+Se pide:
+
+**a)** (1 pto) Calcula los ciclos totales que tarda el procesador del robot JANEL-I en ejecutar el programa de prueba
+
+**b)** (1 pto) Calcula el tiempo de cpu del procesador del robot JANEL-I
+
+**c)** (1 pto) Calcula los ciclos totales que tarda el procesador del robot JANEL-II en ejecutar el programa de prueba
+
+**d)** (1 pto) Calcula el tiempo de cpu del procesador del robot JANEL-II
+
+**e)** ¿Qué robot ofrece un mejor rendimiento, JANEL-I ó JANEL-II? Calcula la mejora del rendimiento
+
+**NOTA**: Justifica todas las respuestas, indicando las ecuaciones y razonamientos usados
+
+## Solución al problema
+
+**a)** Denotamos I como el número de instrucciones del programa de prueba y CPI1 es el CPI de JANEL-I. Entonces el número de ciclos totales lo calculamos con la ecuación: 
+
+$$  Ciclos_1 = I.CPI_1 = 10^6.2 $$
+
+El procesador del robot JANEL-I tarda **2 millones de ciclos** en ejecutar el programa de pruebas
+
+**b)** Denotamos por Fclk1 la Frecuencia del reloj del procesador de JANEL-I y por TCPU1 su tiempo de cpu. Aplicamos directamente la fórmula del  
+rendimiento:
+
+TCPU1 = Ciclos1 / Fclk1 = 2 * 10⁶ / 4 Ghz = 0.5 * 10^-3 = 0.5 ms = 500 µs
+
+**El procesador del robot JANEL-I tarda 500 µs en ejecutar el programa de prueba**
+
+**c)**  El número de instrucciones del programa de prueba es I, que es el mismo que usamos para probar JANEL-I. Denotamos por CPI2 al CPI de la CPU del robot JANEL-II, que es un 20% menor que el de JANEL-I:
+
+  * CPI2 = CPI1 - 0.2*CPI1 = 0.8*CPI1
+
+  * Ciclos2 = I * CPI2 = I * 0.8*CPI1 = 0.8* (I*CPI1) = 0.8 * Ciclos1 = 1.6 millones de ciclos
+
+El procesador del robot JANEL-II tarda **1.6 millones de ciclos** en ejecutar el programa de pruebas
+
+
+**d)** La frecuencia del reloj de JANEL-II es un 20% mayor que la de JANEL-I:
+
+  * Fclk2 = Fclk1 + 0.2 * Fclk1 = 1.2 * Fclk1 = 1.2 * 4Hz = 4.8 Ghz
+
+  Aplicando la fórmula del rendimiento clásico obtenemos el tiempo de Tcpu de JANEL-II (Tcpu2)
+
+  * TCPU2 = Ciclos2 / Fclk2 = I * 0.8 * CPI1 / 1.2 * Fclk1 = (I * CPI1 / Fclk1)*(0.8/1.2) = (Ciclos1 / Fclk1) * (0.8/1.2) = TCPU1 * (0.2/0.3) = 333 µs (aprox)
+
+**El procesador del robot JANEL-II tarda 333 µs en ejecutar el programa de prueba**
+
+**e)** Para comparar utilizamos el rendimiento relativo: n = R2 / R1 = TCPU1 / TCPU2 = 500 µs / 333 µs = (3/2) = 1.5
+
+El rendimiento del computador de JANEL-II es mejor que el de JANEL-II. Es 1.5 veces más rápido que JANEL-I
+
+
+# Autores
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Documentación de la ABI del RISCV](https://github.com/riscv/riscv-elf-psabi-doc/blob/master/riscv-elf.md)
+* [Simulador RARS, en github](https://github.com/TheThirdOne/rars)
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
