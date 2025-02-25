@@ -56,19 +56,19 @@ Se pide:
 
 ## Solución al problema
 
-**a)** Denotamos I como el número de instrucciones del programa de prueba y $CPI_1$ es el CPI de JANEL-I. Entonces el número de **ciclos totales** lo calculamos con la ecuación: 
+**a)** (1 pto) Denotamos por I el número de instrucciones del programa de prueba y $CPI_1$ es el CPI de JANEL-I. Entonces el número de **ciclos totales** lo calculamos con la ecuación: 
 
 $$  Ciclos_1 = I.CPI_1 = 10^6.2 = 2 \times 10^6 $$
 
 El procesador del robot JANEL-I tarda **2 millones de ciclos** en ejecutar el programa de pruebas
 
-**b)** Denotamos por $Fclk_1$ la Frecuencia del reloj del procesador de JANEL-I y por $TCPU_1$ su tiempo de cpu. Aplicamos directamente la fórmula del rendimiento:
+**b)** (1 pto) Denotamos por $Fclk_1$ la Frecuencia del reloj del procesador de JANEL-I y por $TCPU_1$ su tiempo de cpu. Aplicamos directamente la fórmula del rendimiento:
 
 $$  TCPU_1 = \frac{Ciclos_1}{Fclk_1} = \frac{2 \times 10^6}{4 Ghz} = \frac{2 \times 10^6}{4 \times 10^{9}} = 0.5 \times 10^{-3} = 0.5 ms = 500 µs $$
 
 **El procesador del robot JANEL-I tarda 500 µs en ejecutar el programa de prueba**
 
-**c)**  El número de instrucciones del programa de prueba es I, que es el mismo que usamos para probar JANEL-I. Denotamos por CPI2 al CPI de la CPU del robot JANEL-II, que es un 20% menor que el de JANEL-I:
+**c)** (1 pto)  El número de instrucciones del programa de prueba es I, que es el mismo que usamos para probar JANEL-I. Denotamos por CPI2 al CPI de la CPU del robot JANEL-II, que es un 20% menor que el de JANEL-I:
 
   * CPI2 = CPI1 - 0.2*CPI1 = 0.8*CPI1
 
@@ -77,7 +77,7 @@ $$  TCPU_1 = \frac{Ciclos_1}{Fclk_1} = \frac{2 \times 10^6}{4 Ghz} = \frac{2 \ti
 El procesador del robot JANEL-II tarda **1.6 millones de ciclos** en ejecutar el programa de pruebas
 
 
-**d)** La frecuencia del reloj de JANEL-II es un 20% mayor que la de JANEL-I:
+**d)** (1 pto) La frecuencia del reloj de JANEL-II es un 20% mayor que la de JANEL-I:
 
   * Fclk2 = Fclk1 + 0.2 * Fclk1 = 1.2 * Fclk1 = 1.2 * 4Hz = 4.8 Ghz
 
@@ -87,7 +87,7 @@ El procesador del robot JANEL-II tarda **1.6 millones de ciclos** en ejecutar el
 
 **El procesador del robot JANEL-II tarda 333 µs en ejecutar el programa de prueba**
 
-**e)** Para comparar utilizamos el rendimiento relativo: n = R2 / R1 = TCPU1 / TCPU2 = 500 µs / 333 µs = (3/2) = 1.5
+**e)** (1 pto) Para comparar utilizamos el rendimiento relativo: n = R2 / R1 = TCPU1 / TCPU2 = 500 µs / 333 µs = (3/2) = 1.5
 
 El rendimiento del computador de JANEL-II es mejor que el de JANEL-II. Es 1.5 veces más rápido que JANEL-I
 
