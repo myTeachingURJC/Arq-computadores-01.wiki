@@ -85,7 +85,7 @@ $$ Fclk_2 = Fclk_1 + 0.2 \times Fclk_1 = 1.2 \times Fclk_1 = 1.2 * 4Ghz = 4.8 Gh
 
   Aplicando la fórmula del rendimiento clásico obtenemos el tiempo de Tcpu de JANEL-II ( $Tcpu_2$ )
 
-$$ Tcpu_2 = \frac{Ciclos_2}{Fclk_2} = \frac{I \times CPI_2}{Fclk_2} = \frac{I \times 0.8 \times CPI_1}{1.2 \times Fclk_1} = \frac{0.8}{1.2} \frac{I \times CPI_1}{Fclk_1} = \frac{0.8}{1.2} \frac{Ciclos_1}{Fclk_1} = \frac{0.8}{1.2} TCPU_1 = 333 µs (aprox) $$   
+$$ Tcpu_2 = \frac{Ciclos_2}{Fclk_2} = \frac{I \times CPI_2}{Fclk_2} = \frac{I \times 0.8 \times CPI_1}{1.2 \times Fclk_1} = \frac{0.8}{1.2} \frac{I \times CPI_1}{Fclk_1} = \frac{0.8}{1.2} \frac{Ciclos_1}{Fclk_1} = \frac{0.8}{1.2} TCPU_1 \approx 333 µs $$   
 
 **El procesador del robot JANEL-II tarda 333 µs en ejecutar el programa de prueba**
 
