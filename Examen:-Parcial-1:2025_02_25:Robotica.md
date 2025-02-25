@@ -58,14 +58,13 @@ Se pide:
 
 **a)** Denotamos I como el número de instrucciones del programa de prueba y $CPI_1$ es el CPI de JANEL-I. Entonces el número de **ciclos totales** lo calculamos con la ecuación: 
 
-$$  Ciclos_1 = I.CPI_1 = 10^6.2 $$
+$$  Ciclos_1 = I.CPI_1 = 10^6.2 = 2 \times 10^6 $$
 
 El procesador del robot JANEL-I tarda **2 millones de ciclos** en ejecutar el programa de pruebas
 
-**b)** Denotamos por Fclk1 la Frecuencia del reloj del procesador de JANEL-I y por TCPU1 su tiempo de cpu. Aplicamos directamente la fórmula del  
-rendimiento:
+**b)** Denotamos por $Fclk_1$ la Frecuencia del reloj del procesador de JANEL-I y por $TCPU_1$ su tiempo de cpu. Aplicamos directamente la fórmula del rendimiento:
 
-TCPU1 = Ciclos1 / Fclk1 = 2 * 10⁶ / 4 Ghz = 0.5 * 10^-3 = 0.5 ms = 500 µs
+$$  TCPU_1 = \frac{Ciclos_1}{Fclk_1} = \frac{2 \times 10^6}{4 Ghz} = 0.5 \times 10^{-3} = 0.5 ms = 500 µs $$
 
 **El procesador del robot JANEL-I tarda 500 µs en ejecutar el programa de prueba**
 
