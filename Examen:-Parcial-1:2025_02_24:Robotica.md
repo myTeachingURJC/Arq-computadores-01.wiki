@@ -30,8 +30,7 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 ### Problema (5 ptos): Rendimiento
 
 Una empresa de robótica ha desarrollado el robot móvil JANEL-I que usa un computador con un procesador  
-de frecuencia **4Ghz**. Para evaluar su rendimiento se utiliza un programa de prueba que tiene **1 Millón de instrucciones**.  
-El **CPI** del procesador es de **2.0**, con este programa
+de frecuencia **4Ghz**. Para evaluar su rendimiento se utiliza un programa de prueba que tiene **1 Millón de instrucciones**. El **CPI** del procesador es de **2.0**, con este programa
 
 Esta empresa quiere **mejorar el rendimiento** del robot para sacar el nuevo modelo JANEL-II. Para esta nueva versión se plantea
 una mejora del rendimiento por hardware
