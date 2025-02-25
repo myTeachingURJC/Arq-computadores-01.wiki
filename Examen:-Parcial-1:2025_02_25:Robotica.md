@@ -64,7 +64,7 @@ El procesador del robot JANEL-I tarda **2 millones de ciclos** en ejecutar el pr
 
 **b)** Denotamos por $Fclk_1$ la Frecuencia del reloj del procesador de JANEL-I y por $TCPU_1$ su tiempo de cpu. Aplicamos directamente la fórmula del rendimiento:
 
-$$  TCPU_1 = \frac{Ciclos_1}{Fclk_1} = \frac{2 \times 10^6}{4 Ghz} = 0.5 \times 10^{-3} = 0.5 ms = 500 µs $$
+$$  TCPU_1 = \frac{Ciclos_1}{Fclk_1} = \frac{2 \times 10^6}{4 Ghz} = \frac{2 \times 10^6}{4 \times 10^{9}} = 0.5 \times 10^{-3} = 0.5 ms = 500 µs $$
 
 **El procesador del robot JANEL-I tarda 500 µs en ejecutar el programa de prueba**
 
