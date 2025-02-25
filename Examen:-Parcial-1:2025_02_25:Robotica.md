@@ -89,7 +89,9 @@ $$ Tcpu_2 = \frac{Ciclos_2}{Fclk_2} = \frac{I \times CPI_2}{Fclk_2} = \frac{I \t
 
 **El procesador del robot JANEL-II tarda 333 µs en ejecutar el programa de prueba**
 
-**e)** (1 pto) Para comparar utilizamos el rendimiento relativo: n = R2 / R1 = TCPU1 / TCPU2 = 500 µs / 333 µs = (3/2) = 1.5
+**e)** (1 pto) Para comparar utilizamos el rendimiento relativo: 
+
+$$ n = \frac{R_2}{R_1} = \frac{TCPU_1}{TCPU_2} = 1.5 $$
 
 El rendimiento del computador de JANEL-II es mejor que el de JANEL-II. Es 1.5 veces más rápido que JANEL-I
 
