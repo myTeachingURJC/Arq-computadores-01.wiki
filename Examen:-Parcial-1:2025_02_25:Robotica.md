@@ -72,7 +72,9 @@ $$  TCPU_1 = \frac{Ciclos_1}{Fclk_1} = \frac{2 \times 10^6}{4 Ghz} = \frac{2 \ti
 
 $$ CPI_2 = CPI_1 - 0.2 \times CPI_1 = 0.8 \times CPI_1 $$
 
-  * Ciclos2 = I * CPI2 = I * 0.8*CPI1 = 0.8* (I*CPI1) = 0.8 * Ciclos1 = 1.6 millones de ciclos
+Ahora calculamos los ciclos de manera similar al apartado *a*:
+
+$$ Ciclos_2 = I \times CPI_2 = I \times 0.8 \times CPI_1 = 0.8 \times I \times CPI_1 = 0.8 \times Ciclos_1 = 1.6 \times 10^6 $$ 
 
 El procesador del robot JANEL-II tarda **1.6 millones de ciclos** en ejecutar el programa de pruebas
 
