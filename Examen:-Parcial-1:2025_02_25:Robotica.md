@@ -81,11 +81,11 @@ El procesador del robot JANEL-II tarda **1.6 millones de ciclos** en ejecutar el
 
 **d)** (1 pto) La frecuencia del reloj de JANEL-II es un 20% mayor que la de JANEL-I:
 
-  * Fclk2 = Fclk1 + 0.2 * Fclk1 = 1.2 * Fclk1 = 1.2 * 4Hz = 4.8 Ghz
+$$ Fclk_2 = Fclk_1 + 0.2 \times Fclk_1 = 1.2 \times Fclk_1 = 1.2 * 4Ghz = 4.8 Ghz $$
 
-  Aplicando la fórmula del rendimiento clásico obtenemos el tiempo de Tcpu de JANEL-II (Tcpu2)
+  Aplicando la fórmula del rendimiento clásico obtenemos el tiempo de Tcpu de JANEL-II ( $Tcpu_2$ )
 
-  * TCPU2 = Ciclos2 / Fclk2 = I * 0.8 * CPI1 / 1.2 * Fclk1 = (I * CPI1 / Fclk1)*(0.8/1.2) = (Ciclos1 / Fclk1) * (0.8/1.2) = TCPU1 * (0.2/0.3) = 333 µs (aprox)
+$$ Tcpu_2 = \frac{Ciclos_2}{Fclk_2} = \frac{I \times CPI_2}{Fclk_2} = \frac{I \times 0.8 \times CPI_1}{1.2 \times Fclk_1} = \frac{0.8}{1.2} \frac{I \times CPI_1}{Fclk_1} = \frac{0.8}{1.2} \frac{Ciclos_1}{Fclk_1} = \frac{0.8}{1.2} TCPU_1 = 333 µs (aprox) $$   
 
 **El procesador del robot JANEL-II tarda 333 µs en ejecutar el programa de prueba**
 
