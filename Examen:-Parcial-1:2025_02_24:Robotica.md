@@ -94,6 +94,11 @@ $$ n = \frac{R_2}{R_1} = \frac{TCPU_1}{TCPU_2} = \frac{TCPU_1}{\frac{0.8}{1.2} T
 
 El rendimiento del computador de **JANEL-II es mejor** que el de JANEL-II. Es **1.5** veces más rápido que JANEL-I
 
+## Criterio de evaluación
+
+* Cada apartado vale 1 pto, que se divide en estos conceptos:
+  * Justificación: 0.5.  La justificación debe ser clara y concisa. Qué ecuación se ha usado y qué nombre se ha usado para cada concepto
+  * Resultado: 0.5. Que el resultado sea numéricamente correcto, y los cálculos planteados estén bien realizados y bien expresados en sus unidades correspondientes
 
 # Autores
 
