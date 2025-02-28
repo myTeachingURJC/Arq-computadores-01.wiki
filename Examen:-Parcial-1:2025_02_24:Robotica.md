@@ -11,7 +11,8 @@
 * [Enunciado](#enunciado)  
   * [Test (5 ptos)](#test-5-ptos)  
   * [Problema (5 ptos)](#problema-5-ptos-rendimiento)  
-* [Solución al problema](#soluci%C3%B3n-al-problema)
+* [Solución al problema](#soluci%C3%B3n-al-problema)  
+* [Criterio de evaluación](#criterio-de-evaluaci%C3%B3n)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -97,8 +98,8 @@ El rendimiento del computador de **JANEL-II es mejor** que el de JANEL-II. Es **
 ## Criterio de evaluación
 
 * Cada apartado vale 1 pto, que se divide en estos conceptos:
-  * Justificación: 0.5.  La justificación debe ser clara y concisa. Qué ecuación se ha usado y qué nombre se ha usado para cada concepto
-  * Resultado: 0.5. Que el resultado sea numéricamente correcto, y los cálculos planteados estén bien realizados y bien expresados en sus unidades correspondientes
+  * **Justificación**: 0.5.  La justificación debe ser clara y concisa. Qué ecuación se ha usado y qué nombre se ha usado para cada concepto
+  * **Resultado**: 0.5. Que el resultado sea numéricamente correcto, y los cálculos planteados estén bien realizados y bien expresados en sus unidades correspondientes
 
 # Autores
 
