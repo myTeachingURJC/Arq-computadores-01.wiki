@@ -168,7 +168,7 @@ Soluciones a los ejercicios propuestos en la [sesión 6: ISA. Almacenamiento de 
 
 * **Apartado a)** Escribe el programa en ensamblador del computador A que realiza esta operación 
 
- Como el computador A tiene una **arquitectura Registro-Registro+*, lo primero es **cargar** en los registros las variables. Luego se realizan las operaciones y finalmente se **almacena** el resultado en la **variable f**, en la memoria principal. Los registros los denominamos `x0 - x15` y como son de **propósito general**, podemos usar los que queramos para el almacenamiento de los cálculos intermedios
+ Como el computador A tiene una **arquitectura Registro-Registro**, lo primero es **cargar** en los registros las variables. Luego se realizan las operaciones y finalmente se **almacena** el resultado en la **variable f**, en la memoria principal. Los registros los denominamos `x0 - x15` y como son de **propósito general**, podemos usar los que queramos para el almacenamiento de los cálculos intermedios
 
 
 ```asm
