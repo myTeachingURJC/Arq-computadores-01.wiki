@@ -59,6 +59,7 @@ S8: Ejercicios
 [ROBOTICA. Parcial 3. 2024-May-06](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-3:2024_06_08:Robotica)  
 [ROBOTICA.Extra. 2024-Jun-24](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-2024_06_24:ROBOTICA)  
 [ROBOTICA. Parcial 1. 2025-Feb-24](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-1:2025_02_24:Robotica)  
+[ROBOTICA. Parcial 2. 2025-Mar-31](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-2:2025_03_31:Robotica)  
 [TELECO. Parcial 1. 2023-Oct-20](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-1:2023_10_20:TELECO)  
 [TELECO. Parcial 2. 2023-Nov-17](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-2:2023_11_17:Teleco)  
 [TELECO. Parcial 3. 2023-Dic-22](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-3:2023_12_22:Teleco)  
