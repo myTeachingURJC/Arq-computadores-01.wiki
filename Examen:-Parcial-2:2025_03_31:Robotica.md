@@ -72,7 +72,7 @@ Tras ejecutar todas las instrucciones, el valor de los registros pedidos es el s
 * x22 = 0xBEDA. Lectura de una media palabra (16-bits) de la dirección 0xBACA0006. Ordenación Big endian (0.5)
 * x23 = 0xBEDAFF07. Lectura de una palabra (32-bits) de la dirección 0xBACA0006. Ordenación Big endian (0.5)
 * x24 = 0xFF07CC13. Lectura de una palabra (32-bits) de la dirección 0xBACA0008. Ordenación Big endian (0.5)
-* x25 = 0x55A987300112233. Lectura de una doble-palabra (32-bits) de la dirección 0xBACA000C. Ordenación Big endian (0.5)
+* x25 = 0x55AA987300112233. Lectura de una doble-palabra (32-bits) de la dirección 0xBACA000C. Ordenación Big endian (0.5)
 
 **b)**
 
