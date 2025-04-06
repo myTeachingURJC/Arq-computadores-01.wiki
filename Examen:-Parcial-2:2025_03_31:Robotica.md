@@ -76,6 +76,8 @@ Tras ejecutar todas las instrucciones, el valor de los registros pedidos es el s
 
 **b)**
 
+Como la memoria tiene anchura de 64-bits, el concepto de dirección alineada es que sea múltiplo de 8. Si el dato leído cae dentro de una doble palabra alineada, sólo habrá un único acceso. Si cae entre dos dobles palabras alineadas, entonces habrá dos accesos
+
 * Inst 1: Un acceso. Lectura de un byte. No aplica el concepto de alineación (0.5)
 * Inst 2: Un acceso. La media palabra tiene sus dos bytes en la primera doble palabra a partir de la dirección 0xBACA0000
 * Inst 3: Dos accesos. La palabra está situada entre dos dobles palabras
