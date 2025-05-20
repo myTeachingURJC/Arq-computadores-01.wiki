@@ -35,9 +35,13 @@ Analiza el siguiente circuito digital y responde a las preguntas, justificando a
 
 
 **a)** (1 pto) Describe brevemente el circuito, indicando cuál es la parte secuencial y cuál la combinacional  
+
 **b)** (1 pto) Calcula el retardo de la parte combinacional  
+
 **c)** (1 pto) Calcula la frecuencia máxima del circuito  
+
 **d)** (1 pto) Suponiendo que el registro tiene un valor inicial de 0, y que las señales C1 y C2 están ambas a 0, Indica el valor de Q en los primeros 3 ciclos de reloj (Desde el ciclo 0 hasta el ciclo 2). ¿Qué hace el circuito?  
+
 **e)** (1 pto) Suponiendo que el registro tiene ahora un valor inicial de 4, C1 es 0, y  C2 es 1, Indica el valor de Q en los primeros 3 ciclos de reloj. ¿Qué hace ahora el circuito? ¿Cómo se relaciona con el comportamiento descrito en el apartado d?  
 
 
