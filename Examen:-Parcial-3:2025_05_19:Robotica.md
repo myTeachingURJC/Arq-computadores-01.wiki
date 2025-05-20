@@ -34,45 +34,24 @@ Analiza el siguiente circuito digital y responde a las preguntas, justificando a
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/Examenes/2025-05-19-Parcial3-Robotica/Problema-dibujo.svg)
 
 
-**a)** (1 pto) Describe brevemente el circuito, indicando cuál es la parte secuencial y cuál la combinacional
-**b)** (1 pto) Calcula el retardo de la parte combinacional
-**c)** (1 pto) Calcula la frecuencia máxima del circuito
-**d)** (1 pto) Suponiendo que el registro tiene un valor inicial de 0, y que las señales C1 y C2 están ambas a 0, Indica el valor de Q en los primeros 3 ciclos de reloj (Desde el ciclo 0 hasta el ciclo 2). ¿Qué hace el circuito?
-**e)** (1 pto) Suponiendo que el registro tiene ahora un valor inicial de 4, C1 es 0, y  C2 es 1, Indica el valor de Q en los primeros 3 ciclos de reloj. ¿Qué hace ahora el circuito? ¿Cómo se relaciona con el comportamiento descrito en el apartado d?
+**a)** (1 pto) Describe brevemente el circuito, indicando cuál es la parte secuencial y cuál la combinacional  
+**b)** (1 pto) Calcula el retardo de la parte combinacional  
+**c)** (1 pto) Calcula la frecuencia máxima del circuito  
+**d)** (1 pto) Suponiendo que el registro tiene un valor inicial de 0, y que las señales C1 y C2 están ambas a 0, Indica el valor de Q en los primeros 3 ciclos de reloj (Desde el ciclo 0 hasta el ciclo 2). ¿Qué hace el circuito?  
+**e)** (1 pto) Suponiendo que el registro tiene ahora un valor inicial de 4, C1 es 0, y  C2 es 1, Indica el valor de Q en los primeros 3 ciclos de reloj. ¿Qué hace ahora el circuito? ¿Cómo se relaciona con el comportamiento descrito en el apartado d?  
 
 
-## Solución al problema
+# Solución
 
-**a)** La fase de acceso a memoria transcurre desde que el procesador coloca valores estables en las salidas addr, dout y memwr, hasta que la memoria deposita datos estables en la entrada Din del procesador. Típicamente este retardo está dado por el de lectura de la RAM: 10ns. Pero a eso hay que añadirle el retardo debido al fallo en la soldadura. Por tanto, el retardo introducido en la fase de acceso a memoria es de 10ns + 5ns = **15ns**
+**a)** Es un circuito digital con dos entradas (C1 y C2) y una salida (Q), que tiene una parte combinacional en serie con una secuencial. La parte secual es un registro del sistema de 64 bits, que captura los datos de entrada y los saca por su salida a la velocidad del reloj del sistema. La parte combinacional está formada por 3 elementos: Un sumador de dos operandos de 64 bits, y dos multiplexores 2 a 1 de 64-bits
 
-**Retardo acceso a memoria**: 10ns + 5ns = 15ns
+**b)** Para calcular el retardo de la parte combinacional tenemos que analizar los difefentes caminos desde la entrada a la salida y quedarnos con el crítico: el que tiene más retardo. Tenemos dos caminos. Uno que pasa por el sumador y el multiplexor, con un retardo de 5ns + 4ns = 9ns. Otro que pasa por ambos multiplexores con un retardo de 6ns + 4ns = 10ns. Por tanto el retardo de la parte combinacionl es de 10ns
 
-**b)** Para conoder el retardo de la instrucción pedida, hay que calcular el de todas sus fases:
-* Fetch: Retardo del PC (escritura) + acceso a memoria rom = 2ns + 20ns = 22ns
-* Decodificación: Nos lo da el enunciado: 8ns
-* Ejecución: Nos lo da el enunciado: 20 ns
-* Acceso a memoria: La instrucción addi NO accede a memoria, por lo que el retardo es 0
-* Write-back: 0 ns (Dato del enunciado)
+**c)** Dado que se trata de un circuito que tiene la parte secuencia en serie con la combinacional, el tiempo mínimo entre dos flancos de reloj será la suma de ambos retardos: el secuencial más el combinacional: 12ns. La frecuencia que garantiza que siempre se calculan valores estables será por tanto F = 1 / 12ns = 83.3 Mhz (aprox)
 
-Por tanto, el tiempo total de la instrucción addi es la suma de los anteriores: 22 ns (fetch) + 8 ns (decod) + 20 ns (ejecucion) + 0 ns (acceso memoria) + 0 ns (write-back) = **50ns**
+**d)** Al estar la señal C2 a 0, siempre se selecciona  el canal 0 del segundo multiplexor. Esta señal se obtiene sumando 4 al valor actual del registro. Por tanto, en el ciclo 0, Q vale 0. En el siguiente se actualiza a 4 y luego a 8. Es decir, que es **un contador de 64 bits**, que se incrementa de 4 en cada, a la velocidad del reloj del sistema (Se comporta como el contador de programa del nano-RISCV cuando NO está ejecutando la instrucción de salto condicional)
 
-**Retardo addi t1,t0,1**: 50ns
-
-**c)** La instrucción ld tarda los siguientes tiempos en las fases:
-
-* Fetch: 22 ns (Todas las instrucciones tardan ese tiempo en fetch)
-* Decodificación: 8 ns
-* Ejecución: 20ns
-* Acceso memoria: 15ns (Calculado en apartado a)
-* Write-back: 0ns
-
-* **Retardo de ld**: 22 + 8 + 20 + 15 = 65ns
-
-**d)** Para calcular la frecuencia máxima de funcionamiento hay que encontrar el caso peor. La fase de Fetch es la misma para todas las instrucciones. El retardo de la decodificación está fijado a 8ns. También el de la ejecución (20ns) y write-back (0ns). Por tanto, todas las instrucciones tardan lo mismo (50ns) salvo la de lectura de memoria (ld), que tarda 65ns. Este es nuestro caso peor. El periodo mínimo de reloj es de 1 / 65ns, lo que nos da una frecuencia máxima de 1 / 65ns = **15.4Mhz aprox**
-
-**e)** Ese retardo sólo afecta a la instrucción ld, que ahora tardaría 10ns en el acceso a memoria, dando un total de 22 + 8 + 20 + 10 = 60ns. Sigue siendo el caso peor, pero ahora tarda menos. 
-
-La nueva frecuencia máxima de funcionamiento sería Fmax = 1 / 60ns = **16.7 Mhz (aprox)** 
+**e)** Ahora el valor que selecciona el multiplexor C1 es la propia salida del registro. Y por tanto lo que le llega a Next, a través del segundo multiplexor, es el valor actual del registro. Por tanto, el siguiente valor del registro es el propio registro. Es decir, que NO se incrementa. La salida Q valdrá 4 en todos los ciclos (ciclos 0, 1 y 2). Lo que hace este circuito es detener el contador, y que se mantenga su valor mientas C1 y C2 valgan 0 y 1 respectivamente. Si ahora pasase C2 a 0, se continuaría con la cuenta. Este circuito describe **un contador de 64 bits que cuenta de 4 en cuatro  y que se puede detener en cualquier momento** (NOTA adicional, no pedida en el examen: Este registro también se puede inicializar a 0, cuando C1=1 y C2=1. Es por tanto un registro con 3 modos: cuenta, parado y reinicio)
 
 
 # Autor
