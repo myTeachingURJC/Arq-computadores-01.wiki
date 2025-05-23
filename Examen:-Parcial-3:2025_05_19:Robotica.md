@@ -47,7 +47,7 @@ Analiza el siguiente circuito digital y responde a las preguntas, justificando a
 
 # Solución
 
-**a)** Es un circuito digital con dos entradas (C1 y C2) y una salida (Q), que tiene una parte combinacional en serie con una secuencial. La parte secual es un registro del sistema de 64 bits, que captura los datos de entrada y los saca por su salida a la velocidad del reloj del sistema. La parte combinacional está formada por 3 elementos: Un sumador de dos operandos de 64 bits, y dos multiplexores 2 a 1 de 64-bits
+**a)** Es un circuito digital con dos entradas (C1 y C2) y una salida (Q), que tiene una parte combinacional en serie con una secuencial. La parte secuencial es un registro del sistema de 64 bits, que captura los datos de entrada y los saca por su salida a la velocidad del reloj del sistema. La parte combinacional está formada por 3 elementos: Un sumador de dos operandos de 64 bits, y dos multiplexores 2 a 1 de 64-bits
 
 **b)** Para calcular el retardo de la parte combinacional tenemos que analizar los difefentes caminos desde la entrada a la salida y quedarnos con el crítico: el que tiene más retardo. Tenemos dos caminos. Uno que pasa por el sumador y el multiplexor, con un retardo de 5ns + 4ns = 9ns. Otro que pasa por ambos multiplexores con un retardo de 6ns + 4ns = 10ns. Por tanto el retardo de la parte combinacionl es de 10ns
 
