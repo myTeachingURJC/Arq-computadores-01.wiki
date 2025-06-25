@@ -5,7 +5,7 @@
 * **Tiempo**: 2h 
 * **Tipo de examen**: Presencial. Realizado a través de Aula Virtual. Acceso a la wiki (internet)
 * **Objetivo**:
-  * Resolver el problema de examen de la convocatoria ordinaria de ROBOTICA SOFTWARE, con fecha 2025/Junio/24
+  * Resolver el problema de examen de la convocatoria extraordinaria de ROBOTICA SOFTWARE, con fecha 2025/Junio/24
   
 ## Contenido
 
