@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2021-01-21-Examen-ASA2/Portada/Portada.png)
 
-# Examen convocatoria Extraordinaria: 2025-06-25. GISAM
+# Examen convocatoria Extraordinaria: 2025-06-24
 
 * **Tiempo**: 2h 
 * **Tipo de examen**: Presencial. Realizado a través de Aula Virtual. Acceso a la wiki (internet)
