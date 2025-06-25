@@ -159,29 +159,40 @@ Se pide:
 
 ### Problema 1 (2.5 ptos): Rendimiento
 
-**a)** Para obtener el CPI del P1 al ejecutar el programa basta con calcular la media de los ciclos. Sabemos que el 60% de las instrucciones tardan 5 ciclos y que el 40% restante 1 ciclo, en media tardarán:
+**a)** (0.5 pto). ¿Cuantos ciclos tarda en ejecutarse la aplicación cuando se usa el compilador A?
 
-    CPI1 = 0.6 * 5 + 0.4 * 1 = 3.4
+Cada grupo de instrucción de un tipo dado tardará en total: I * CPI ciclos. Sumando todos los ciclos obtenemos el total:
 
-**b)** El tiempo que tarda P1 en ejecutar el programa es su tiempo de CPU. Lo calculamos utilizando la ecuación clásica del rendimiento:
+Ciclos totales = ciclos instrucciones tipo 1 + ciclos instrucciones tipo 2 + ciclos instrucciones tipo 3 =  
+I1 * CPI1 + I2 * CPI2 + I3 * CPI3 = 1500 * 1.2 + 1500 * 2 + 2000 * 1 = 6800 Ciclos
 
-Tcpu1 = (I * CPI1) / F1, siendo I = 2 millones de instrucciones y F1 = 200Mhz
-Tcpu1 = (2*10^6 * 3.4) / (200 * 10^6) = 0.034 s = 34 ms
+La aplicación tarda **6800 ciclos** cuando se usa el compilador A
 
-No nos lo piden en este apartado, pero ya vemos que el P1 NO cumple con lo necesario para el proyecto: tarda más de 20 ms en ejecutar el programa. NO nos sirve
+**b)** (0.5 pto). ¿Cuanto tiempo tarda la aplicación cuando se usa el compilador A?
 
-**c)** Repetimos los cálculos para P2:
+La frecuencia del procesador es F = 1Ghz
 
-  CPI2 = 0.6 * 2 + 0.4 * 1 = 1.6
+El tiempo será: Tcpu = Ciclos / F = 6800 / 1Ghz = 6800 ns = 6.8µs
 
-**d)** Recalculamos el tiempo de CPU para P2
+La aplicación tarda **6.8µs** en ejecutarse cuando se usa el compilador A
 
-  Tcpu2 = (I * CPI2) / F2, siendo I = 2 millones de instrucciones y F1 = 160Mhz
-  Tcpu2 = (2*10^6 * 1.6) / (160 * 10^6) = 0.02 s = 20 ms
- 
+**c)** (0.5 pto). ¿Cuantos ciclos tarda en ejecutarse la aplicación cuando se usa el compilador B?
 
-**e)** Hay que elegir el **procesador P2**, que es el que cumple con los requisitos pedidos: ejecutar el programa de pruebas en como máximo 20ms. P2 lo hace (aunque por los pelos). El procesador P1 tarda más de 20 ms, por lo que NO nos vale (¡P2, te elijo a tí!)
+El cálculo es el mismo que para el apartado 1:
 
+Ciclos totales = 1200 * 1.2 + 1800 * 2 + 3000 * 1 = 8040 Ciclos
+
+La aplicación tarda **8040 ciclos** cuando se usa el compilador B
+
+**d)** (0.5 pto). ¿Cuanto tiempo tarda la aplicación cuando se usa el compilador B?
+
+Tcpu = Ciclos / F = 8040 / 1 Ghz = 8040 ns = 8.04µs
+
+**e)** (0.5 pto). Calcula el rendimiento relativo. ¿Qué compilador elegirías?
+
+Rendimiento relativo n = Rendimiento A / Rendimiento B = 8.04µs / 6.8µs =  1.18 (aprox)
+
+El compilador A genera un código que es **1.18 veces más rápido** que el generado por el compilador B. Por tanto, **elegiría el Compilador A**
 
 
 ### Problema 2 (2.5 ptos): Ordenacion/alineaiento/direccionamiento
@@ -190,22 +201,22 @@ No nos lo piden en este apartado, pero ya vemos que el P1 NO cumple con lo neces
 
 En ambas instrucciones se lee un byte, por lo que no afecta el tipo de ordenación. Los valores de los registros son:
 
-* t1 = 0xAA (Byte en la posición 0xA000000A)
-* t2 = 0xE0 (Byte en la posicion 0xA000001A)
+* a1 = 0xBA (Byte en la posición 0xF000F00A)
+* a2 = 0xF0 (Byte en la posicion 0xF000F01A)
 
 **b)** 
 
 En estas instrucciones se leen medias palabras (2 bytes), por lo que la ordenación sí afecta. Como es Little endian, el byte situado en la dirección menor será el de menor peso
 
-* t3 = 0x1100 (Media palabra a partir de la dirección 0xA0000000, con ordenación little endian)
-* t4 = 0x5040 (Media palabra a partir de la dirección 0xA0000010, con ordenación little endian)
+* a3 = 0x2110 (Media palabra a partir de la dirección 0xF000F000, con ordenación little endian)
+* a4 = 0x6050 (Media palabra a partir de la dirección 0xF000F010, con ordenación little endian)
 
 **c)**
 
 En estas instrucciones se leen palabras (4 bytes), por lo que la ordenación sí afecta. Como es Little endian, el byte situado en la dirección menor será el de menor peso
 
-* t5 = 0x33221100 (Palabra a partir de la dirección 0xA0000000, con ordenación little endian)
-* t6 = 0x5040FFEE (Palabra a partir de la dirección 0xA000000E, con ordenación little endian)
+* a5 = 0x43322110 (Palabra a partir de la dirección 0xF000F000, con ordenación little endian)
+* a6 = 0x60500FFE (Palabra a partir de la dirección 0xF000F00E, con ordenación little endian)
 
 **d)**  
 
@@ -213,59 +224,64 @@ Como se trata de la lectura de 1 byte, el concepto de alineación no afecta. Só
 
 **e)**
 
-La instrucción lee una palabra (4 bytes). Pero como la dirección NO está alineada, hay que realizar 2 accesos a memoria. Uno para leer la palabra situada en la dirección alineada anterior (0xA00000C), y otro para leer la palabra en la dirección alineada posterior (0xA0000010)
+La instrucción lee una palabra (4 bytes). Pero como la dirección NO está alineada, hay que realizar 2 accesos a memoria. Uno para leer la palabra situada en la dirección alineada anterior (0xF000F00C), y otro para leer la palabra en la dirección alineada posterior (0xF000F010)
+
+
 
 
 ### Pregunta 3 (2.5 Puntos): Circuitos lógicos
 
-**a)** Este cicuito está formado por dos elementos: un registro de 8 bits (secuencial) y un sumador de 2 operandos de 8 bits (combinacional). La parte combinacional es este circuito sumador, que tiene un retardo de 2 ns
 
-**b)** La parte secuencial del circuito es el registro de 8 bits, que tiene un retardo de 6 ns
+**a)** Este cicuito está formado por dos elementos: un registro de 8 bits (secuencial) y un sumador de 2 operandos de 8 bits (combinacional). La parte combinacional es este circuito sumador, que tiene un retardo de 4 ns
 
-**c)** Se trata de la conexión en cascada de un circuito secuencial con otro combinacional, por tanto el retardo total es la suma de ambos retardos: 6 ns + 2 ns = 8 ns
+**b)** La parte secuencial del circuito es el registro de 8 bits, que tiene un retardo de 8 ns
 
-**d)** La frecuencia máxima de este circuito es la inversa del retardo mínimo del circuito, calculado en el apartado anterior. Fmax = 1 / Tmin = 1 / 8 ns = 125 Mhz
+**c)** Se trata de la conexión en cascada de un circuito secuencial con otro combinacional, por tanto el retardo total es la suma de ambos retardos: 8 ns + 4 ns = 12 ns
 
-**e)** En el ciclo 0, la señal cnt vale 1, y el valor el registro es de 0 (situación inicial).  El valor en el siguiente ciclo (ciclo 1) será el valor del contador en el ciclo 0 (0) al que se le suma 4. Como cnt está a '1', este valor se captura en el siguiente ciclo. Esto se repite en el resto de ciclos obteniéndose una de cuenta de 4 en 4: 0, 4, 8, 12...
+**d)** La frecuencia máxima de este circuito es la inversa del retardo mínimo del circuito, calculado en el apartado anterior. Fmax = 1 / Tmin = 1 / 12 ns = 83.3 Mhz (aprox.)
 
-Por tanto, en los ciclos 1,2 y 3, el valor de out será de 4, 8 y 12 respectivamente
+**e)** En el ciclo 0, la señal Q vale 1, y el valor el registro es de 3 (situación inicial).  El valor en el siguiente ciclo (ciclo 1) será el valor del contador en el ciclo 0 (0) al que se le suma 3. Como write está a '1', este valor se captura en el siguiente ciclo. Esto se repite en el resto de ciclos obteniéndose una de cuenta de 3 en 3: 3, 6, 9, 12...
+
+Por tanto, en los ciclos 1,2 y 3, el valor de out será de 6, 9 y 12 respectivamente
+
+
+
 
 ### Problema 4 (2.5 ptos): Computador nanoRiscV
 
-**a)** Puesto que el retardo del PC es despreciable (0ns), la fase de fetch está determinada por el retardo de la memoria ROM: 30ns
+**a)** Puesto que el retardo del PC es despreciable (0ns), la fase de fetch está determinada por el retardo de la memoria ROM: 20ns
 
-* **Retardo de Fetch**:  **30 ns**
+* **Retardo de Fetch**:  **20 ns**
 
-**b)** La instrucción `or` NO accede a memoria por lo que el tiempo de la fase de acceso a memoria es de 0 ns. En la fase de ejecutación tarda 15ms (según especificaciones). Sumando los retardos de todas las fases obtenemos:
+**b)** La instrucción `and` NO accede a memoria por lo que el tiempo de la fase de acceso a memoria es de 0 ns. En la fase de ejecutación tarda 10ms (según especificaciones). Sumando los retardos de todas las fases obtenemos:
 
-* **Retardo de or**: Retardo Fetch + Retardo decodificación + retardo ejecución + retardo acceso memoria + retardo write back = 30 + 10 + 15 + 0 + 0 = 55ns
+* **Retardo de and**: Retardo Fetch + Retardo decodificación + retardo ejecución + retardo acceso memoria + retardo write back = 20 + 6 + 10 + 0 + 0 = 36ns
 
 **c)** La instrucción ld tarda los siguientes tiempos en las fases:
 
-* Fetch: 30
-* Decodificación: 10
-* Ejecución: 15
-* Acceso memoria: 10 (lectura ram) + 5ns (fallo cable) = 15ns
+* Fetch: 20
+* Decodificación: 6
+* Ejecución: 10
+* Acceso memoria: 8 (lectura ram) + 2ns (fallo cable) = 10ns
 * Write-back: 0ns
 
-El retardo del bus Addr influye sólo en el acceso a memoria, por lo que el retardo es el de la RAM + 5ns = 15ns
+El retardo del bus Addr influye sólo en el acceso a memoria, por lo que el retardo es el de la RAM + 2ns = 10ns
 
-* **Retardo de ld**: 30 + 10 + 15 + 15 + 0 = 70ns
+* **Retardo de ld**: 20 + 6 + 10 + 10 + 0 = 46ns
 
-**d)** Para calcular la frecuencia máxima de funcionamiento hay que encontrar el caso peor. La fase de Fetch es la misma para todas las instrucciones. El retardo de la decodificación está fijado a 10ns. Y La fase de ejecución a 15.
+**d)** Para calcular la frecuencia máxima de funcionamiento hay que encontrar el caso peor. La fase de Fetch es la misma para todas las instrucciones. El retardo de la decodificación está fijado a 6ns. Y La fase de ejecución a 10.
 
-El caso pero, por tanto, es la instrucción de load (ld), que además de los tiempos anteriores añade el acceso a memoria: 15ns (contando con el fallo del cable)
+El caso pero, por tanto, es la instrucción de load (ld), que además de los tiempos anteriores añade el acceso a memoria: 10ns (contando con el fallo del cable)
 
-Por tanto, El periodo mínimo del reloj es de 70ns. Lo que nos da una frecuencia máxima de: 1 / 70ns = **14.3 Mhz (aprox)**
+Por tanto, El periodo mínimo del reloj es de 46ns. Lo que nos da una frecuencia máxima de: 1 / 70ns = **21.7 Mhz (aprox)**
 
-**e)** En este caso se ve afectado sólo el ciclo de acceso a memoria, que pasaría a ser de 10 ns. El caso peor sigue siendo la instrucción de load que ahora tendrá un retardo de 30 + 10 + 15 + 10 + 0 = 65ns.
+**e)** En este caso se ve afectado sólo el ciclo de acceso a memoria, que pasaría a ser de 8 ns. El caso peor sigue siendo la instrucción de load que ahora tendrá un retardo de 20 + 6 + 10 + 8 + 0 = 44ns.
 
-La nueva frecuencia de funcionamiento es de 1 / 65ns = **15.4 Mhz (aprox)**
+La nueva frecuencia de funcionamiento es de 1 / 44ns = **22.7 Mhz (aprox)**
 
 
-# Autores
+# Autor
 
-* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
