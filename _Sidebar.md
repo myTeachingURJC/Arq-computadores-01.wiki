@@ -9,7 +9,8 @@
 [S1: Introducción a los computadores](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S01)  
 [S2: Computadores y Rendimiento (I)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S2:-Computadores-y-Rendimiento-(I))   
 [S3: Computadores y Rendimiento (II)](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S3:-Computadores-y-Rendimiento-(II))  
-S4: Ejercicios  
+[S4: Memorias Caché](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04)  
+Ejercicios  
 
 ### Tema 2: Diseño de un repertorio de instrucciones
 
