@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Portada/portada.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/Portada/portada.svg)
 
 # Información
 
