@@ -53,22 +53,23 @@ Es el **libro de referencia** en arquitectura de computadores. Será el que se u
 2. **Guia Practica de RISC-V: El Atlas de una Arquitectura Abierta** ([PDF](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Portada/guia-practica-de-risc-v-1.0.5.pdf)). David A. Patterson, Andrew Waterman. Descargado de [http://riscvbook.com/spanish/](http://riscvbook.com/spanish/) 
 
 # Autores
-
+* [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
+* [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)  
 * [Juan Ignacio Pérez](https://github.com/jipandres)  
-* [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
 * [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
-* [Juan González-Gómez](https://github.com/Obijuan)  
+* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+[![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
 # Enlaces
 
-* [Guía docente](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Curso-2020-2021/GuiaDocente_ARQUITECTURA%20DE%20SISTEMAS%20AUDIOVISUALES%20II.pdf)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
-* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+* [Escuela de Ingeniería de Fuenlabrada (URJC)](https://www.urjc.es/eif)  
+
+
+
 
