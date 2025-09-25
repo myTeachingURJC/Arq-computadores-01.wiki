@@ -55,9 +55,8 @@ Es el **libro de referencia** en arquitectura de computadores. Será el que se u
 # Autores
 * [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
 * [Miguel Ángel de Miguel Paraíso](https://github.com/midemig)  
-* [Katia Leal Algara](https://gsyc.urjc.es/~katia/)  
-* [Juan Ignacio Pérez](https://github.com/jipandres)  
 * [Javier Macias del Campo](https://github.com/javierMaciasGMAIL)  
+* [Juan Ignacio Pérez](https://github.com/jipandres)  
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 
 
