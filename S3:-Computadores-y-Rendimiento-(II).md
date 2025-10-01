@@ -51,7 +51,7 @@ El tiempo restante lo usaremos para **corregir** algunos de los ejercicios de la
 
 El **rendimiento depende del contexto** en el que se utilice el computador. Si estamos ejecutando un programa en dos ordenadores de escritorio diferentes (o en dos teléfonos móviles), diríamos que el que **acabe antes el programa** es el más rápido, y por tanto que su **rendimiento es mejor**: Más rápido = mejor rendimiento
 
-Sin embargo, si estás en el contexto de un **centro de datos**, donde hay muchos servidores ejecutando tareas enviadas por los usuarios, dirías que el computador más rápido es el que es capaz de **completar el mayor número de tareas** en un día
+Sin embargo, si estás en el contexto de un **centro de datos**, donde hay muchos servidores ejecutando tareas enviadas por los usuarios, dirías que el computador **más eficiente** es el que es capaz de **completar el mayor número de tareas** en un día (o lo que es lo mismo, atender la mayor cantidad de usuarios en un día)
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/rendimiento.png)
 
