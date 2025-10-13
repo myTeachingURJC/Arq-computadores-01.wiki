@@ -11,6 +11,10 @@
   * [Ejercicio 4](#ejercicio-4)  
   * [Ejercicio 5](#ejercicio-5)  
   * [Ejercicio 6](#ejercicio-6)  
+* [Sesión 4: Jerarquía de Memorias](#sesi%C3%B3n-4-jerarqu%C3%ADa-de-memorias)  
+  * [Ejercicio 1](#ejercicio-1-1)  
+  * [Ejercicio 2](#ejercicio-2-1)  
+  * [Ejercicio 3](#ejercicio-3-1)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -125,10 +129,98 @@ El **procesador P2** es **1.56** veces más rápido que el **procesador P1**
 * `CPI_1 = Ciclos_totales_1 / Instrucciones = N * 2.6 / N = 2.6`. El procesador P1 tiene un CPI de 2.6 (2.6 ciclos de media por instrucción)
 * `CPI_2 = Ciclos_totales_2 / Instrucciones = N * 2  / N = 2`. El procesador P2 tiene un CPI de 2 (una media de 2 ciclos por instrucción)
 
+
+
+
+## Sesión 4: Jerarquía de Memorias
+
+Soluciones a los ejercicios propuestos en la [Sesión 4: Jerarquía de Memorias](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04)
+
+### Ejercicio 1
+
+Para calcular el tiempo de acceso a memoria utilizaremos la siguiente expresión:
+
+```
+t = t_cache * N_aciertos + (t_cache + t_penalizacion) * N_fallos.
+```
+
+Para los accesos a la memoria de instrucciones tenemos una tasa de fallos del 4%, por lo que, de los 100 accesos a la memoria de instrucciones, se darán 96 aciertos y 4 fallos. Para los accesos a la memoria de datos, con 25 accesos y una tasa de fallos del 8%, tenemos 2 fallos y 23 aciertos.
+
+El tiempo de acceso de la memoria de instrucciones es:
+
+```
+t = 8 * 96 + (8 + 100) * 4 = 1200ns
+```
+
+El tiempo de acceso de la memoria de datos es:
+
+```
+t = 8 * 23 + (8 + 115) * 2 = 430ns
+```
+
+El tiempo total de acceso a memoria es de:
+
+```
+t_total = 1200 + 430 = 1630ns = 1.63 microsegundos
+```
+
+
+### Ejercicio 2
+
+Para resolver el ejercicio utilizaremos la fórmula recursiva del tiempo medio. Empezaremos por calcular el tiempo medio de acceso al último nivel, L2
+
+**a)**
+
+```
+t_medio_L2 = t_L2 + T_fallo_L2 * t_penalizacion
+
+t_medio_L2 = 12 + 0.05 * 110 = 17.5ns
+```
+
+Con este dato, podemos calcular el tiempo medio total de acceso a la memoria
+
+```
+t_medio = t_L1 + T_fallo_L1 * t_medio_L2
+
+t_medio = 1 + 0.1 * 17.5 = 2.75ns
+```
+
+**b)**
+
+Si la memoria caché tuviera únicamente el primer nivel, el tiempo medio sería:
+
+```
+t_medio = t_L1 + T_fallo_L1 * t_penalizacion
+
+t_medio = 1 + 0.1 * 110 = 12ns
+```
+
+Por lo tanto, si merece la pena utilizar los 2 niveles
+
+
+
+
+### Ejercicio 3
+
+Vamos a calcular la tasa de fallos que nos iguala el tiempo medio a no utilizar caché. Por ello calculamos:
+
+```
+t_medio = t_cache + T_fallo * t_penalizacion
+
+110 = 8 + t_fallo * 110
+
+t_fallo = (110 - 8) / 110 = 0.927
+```
+
+Por lo tanto, mientras tengamos una tasa de fallos menor que 92.7%, nos compensará uilizar la memoria caché
+
+
+
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+* [Miguel Ángel de Miguel](https://github.com/midemig)
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
