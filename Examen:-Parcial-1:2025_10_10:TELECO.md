@@ -11,7 +11,7 @@
 * [Enunciado](#enunciado)  
   * [Test (5 ptos)](#test-5-ptos)  
   * [Problema (5 ptos)](#problema-5-ptos-rendimiento)  
-* [Solución al problema](#soluci%C3%B3n-al-problema)
+* [Solución](#soluci%C3%B3n)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
