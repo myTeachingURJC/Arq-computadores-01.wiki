@@ -79,7 +79,7 @@ $$T_{cpu_o} = \frac{0.9I\ CPI_o}{F} = \frac{0.9\ 10^6 \ 2.2}{100\ 10^6} = \frac{
 
 **e)** (1 pto) Justifica si debemos o no usar esta optimización para generar el ejecutable de nuestra aplicación
 
-$T_{cpu_o}=19.8ms < 20ms$ El nuevo tiempo de CPU es ahora MENOR a 20ms. Por tanto ahora **sí CUMPLIMOS LOS REQUISITOS**. Es obligatorio utilizar esta optimización para que la aplicación sea viable
+$T_{cpu_o}=19.8ms < 20ms$. El nuevo tiempo de CPU es ahora MENOR a 20ms. Por tanto ahora **sí CUMPLIMOS LOS REQUISITOS**. Es obligatorio utilizar esta optimización para que la aplicación sea viable
 
 
 # Autores
