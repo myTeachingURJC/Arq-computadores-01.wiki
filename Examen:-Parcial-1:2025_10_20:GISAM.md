@@ -70,16 +70,16 @@ Ciclos totales = ciclos que tardan las instrucciones de multiplicación + ciclos
 
 $$CPI_o = \frac{Ciclos\ totales}{I_o} =  0.5 \  3 + 0.5 \ 1.4 = 2.2$$
 
-d) (1 pto) Calcula el tiempo que tarda la aplicación con esta optimización
+**d)** (1 pto) Calcula el tiempo que tarda la aplicación con esta optimización
 
 Aplicamos directamente la ecuación del tiempo de cpu, con los nuevos valores
 
 $$T_{cpu_o} = \frac{0.9I\ CPI_o}{F} = \frac{0.9\ 10^6 \ 2.2}{100\ 10^6} = \frac{0.9 \ 2.2}{100} = \frac{19.8}{100} = 0.0198 = 19.8ms$$
 
 
-e) (1 pto) Justifica si debemos o no usar esta optimización para generar el ejecutable de nuestra aplicación
+**e)** (1 pto) Justifica si debemos o no usar esta optimización para generar el ejecutable de nuestra aplicación
 
-El nuevo tiempo de CPU es ahora MENOR a 20ms. Por tanto ahora SÍ CUMPLIMOS LOS REQUISITOS. Es obligatorio utilizar esta optimización para que la aplicación sea viable
+$T_{cpu_o}=19.8ms < 20ms$ El nuevo tiempo de CPU es ahora MENOR a 20ms. Por tanto ahora **sí CUMPLIMOS LOS REQUISITOS**. Es obligatorio utilizar esta optimización para que la aplicación sea viable
 
 
 # Autores
