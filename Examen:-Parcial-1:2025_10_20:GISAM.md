@@ -58,19 +58,17 @@ El tiempo pedido es el **tiempo de CPU**. Aplicamos directamente la ecuación:
 
 $$T_{cpu} = \frac{I.CPI}{F} = \frac{10^6\ 2.4}{100\ 10^6} = \frac{2.4}{100} = 0.024 = 24ms$$
 
-b) (1 pto). Justifica si la aplicación es viable utilizando el computador del proyecto CUBE
+**b)** (1 pto). Justifica si la aplicación es viable utilizando el computador del proyecto CUBE
 
-El tiempo de cpu obtenido es MAYOR que el tiempo máximo permitido, por lo que NO cumple con las especificaciones. NO ES VIABLE
+$T_{cpu} > 20ms$. El tiempo de cpu obtenido es **MAYOR** que el **tiempo máximo** permitido, por lo que **NO cumple** con las especificaciones. La aplicación NO ES VIABLE con este computador
 
-c) (1 pto) Calcula el CPI cuando utilizamos la optimizacion O1 esta
+**c)** (1 pto) Calcula el CPI cuando utilizamos la optimizacion O1 esta
 
-Calculamos los ciclos totales que tarda el programa optimizado
-Sabemos que tiene un 10% menos de instrucciones, por lo que el nuevo número de instrucciones es: Io = I - I*0.1 = 0.9*I
+Calculamos los **ciclos totales** que tarda el programa optimizado. Sabemos que tiene un 10% menos de instrucciones, por lo que el nuevo número de instrucciones es: $I_o = I - 0.1I = 0.9I$
 
-Ciclos totales = ciclos que tardan las instrucciones de multiplicación + ciclos que tardan el resto de instrucciones =  
-= 0.9*I*0.5*3 + 0.9*I*0.5*1.4 = 0.9*I (0.5 * 3 + 0.5 * 1.4)
+Ciclos totales = ciclos que tardan las instrucciones de multiplicación + ciclos que tardan el resto de instrucciones = $0.9I\ 0.5\ 3 + 0.9I\ 0.5\ 1.4 = 0.9I (0.5 \ 3 + 0.5 \  1.4)$
 
-CPIo = Ciclos totales / Io =  0.5 * 3 + 0.5 * 1.4 = 2.2
+$$CPI_o = \frac{Ciclos totales}{I_o} =  0.5 \  3 + 0.5 \ 1.4 = 2.2$$
 
 d) (1 pto) Calcula el tiempo que tarda la aplicación con esta optimización
 
