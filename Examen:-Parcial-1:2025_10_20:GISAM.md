@@ -29,94 +29,60 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 ### Problema (5 ptos): Rendimiento
 
-Tenemos un computador con un procesador de frecuencia 2Ghz. Para evaluar su rendimiento se utiliza
-un programa de prueba que tiene **2 Millones** de instrucciones. El **CPI** del procesador es de **2.0**, con este programa
-de pruebas
+Dentro de una empresa que se dedica a la proyección de imágenes de vídeo sobre fachadas de edificios se está desarrollando un proyecto nuevo que se denomina CUBE. Se trata de utilizar computadores empotrados para la generación de las imágenes. Se ha decidido utilizar un **procesador Risc-V** de 32-bits, que funciona a la frecuencia de **100Mhz**, lo que garantiza que el consumo es bajo
 
-**a)** Calcula el tiempo que tarda el procesador en ejecutar el programa de prueba
+La aplicación de generación de imágenes se ha portado a este procesador, utilizando el **compilador GCC**, sin utilizar ninguna optimización. Por requisitos del proyecto, necesitamos que la aplicación tarde como máximo **20ms** en ejecutarse. En cada ejecución se genera un frame de video
 
-Nos gustaría mejorar el rendimiento. Tenemos dos opciones. **Opción A**: Hacerlo por hardware. **Opción B**: Hacerlo
-por software
+Analizando el programa ejecutable generador por el GCC, observamos que el programa tiene **1 millón de instrucciones**, y que el **CPI es de 2.4**
 
+**a)** (1 pto) Calcula el tiempo que tarda la aplicación en ejecutarse en el procesador RISCV
 
-Evaluamos primero la **Opcion A**. El Ingeniero hardware nos reporta que puede mejorar el CPI  
-del procesador en un 20%, pero entonces la frecuencia disminuye en un 20%
+**b)** (1 pto) Justifica si la aplicación es viable utilizando el computador del proyecto CUBE
 
-**b)** Calcula el tiempo que tarda el procesador en ejecutar el programa de prueba con las modificaciones
-  indicadas por el ingeniero Hardware (Opción A). 
+Nos gustaría mejorar el rendimiento de la aplicación, sin tener que cambiar el computador. Por ello probamos la optimización O1 de GCC. Al usar esta optimización en la compilación, obtenemos un ejecutable con un **10% menos de instrucciones**. Además, el **50% de las instrucciones** obtenidas son de multiplicación
 
-Por otro lado tenemos la **Opción B**: Una empresa externa nos ofrece un compilador, que según ellos, aumentará el rendimiento. 
-Nos proporcionan los siguientes datos:  
+En las especificaciones del procesador RISC-V encontramos que las **instrucciones de multiplicación*** tardan **3 ciclos**, mientras que el resto de instrucciones tardan **1.4 ciclos** de media
 
-* Al compilar el programa de prueba se obtienen un 10% más de instrucciones que con el compilador original
-* El procesador tiene 3 tipos de instrucciones (tipos 1, 2 y 3), cada con los siguientes CPIs
+**c)** (1 pto) Calcula el CPI cuando utilizamos la optimizacion O1
 
- | Tipo | CPI |
- |------|-----|
- |  1   | 3   |
- |  2   | 2   |
- |  3   | 1   |
+**d)** (1 pto) Calcula el tiempo que tarda la aplicación con esta optimización
 
- * Al compilar el programa de prueba con este compilar, se obtiene la siguiente distribución de instrucciones: 20% de tipo 1, 20% de tipo 2 y 60% de tipo 3
-
-**c**) Calcula los ciclos que tarda en ejecutarse el programa con este compilador (Opción B)
-
-**d**) Calcula el tiepo que tarda el programa, con este compilador (Opción B)
-
-**e**) Calcula el rendimiento relativo del procesador frente a las opciones A y B. ¿Qué opción elegirías? Justifícalo
+**e)** (1 pto) Justifica si debemos o no usar esta optimización para generar el ejecutable de nuestra aplicación
 
 
 ## Solución al problema
 
-**a)** El tiempo que nos piden es el tiempo de CPU, que se calcula aplicando directamente la fórmula del rendimiento clásico: 
+**a)** (1 pto). Calcula el tiempo que tarde la aplicación en ejecutarse en el procesador RISCV
 
-* $T_{cpu} = \frac{I.CPI}{F}=\frac{2.10^6.2}{2 Ghz}=\frac{2.10^6.2}{2.10^{9}Hz}=\frac{2.10^{-3}}{Hz} = 2 ms$
+El tiempo pedido es el **tiempo de CPU**. Aplicamos directamente la ecuación:
 
-**b)** 
+$$T_{cpu} = \frac{I * CPI}{F} = \frac{10^6 2.4}{100 10^6} = \frac{2.4 / 100} = 0.024 = 24ms
+Tcpu = (I * CPI) / F = (10⁶ * 2.4) / 100*10⁶ = 2.4 / 100 = 0.024 = 24ms
 
-* El CPI mejora en un 20%: $CPI_A = CPI - 0.2CPI = 0.8CPI = 1.6$  
-* El CPI aumenta en un 20%: $CPI_A = CPI + 0.2CPI = 1.2CPI = 2.4$  (opción también válida)
-* La frecuencia cae un 20%: $F_A = F - 0.2F = 0.8F = 1.6 Ghz$  
+b) (1 pto). Justifica si la aplicación es viable utilizando el computador del proyecto CUBE
 
-> [!Note]
-> Había una **errata** en el enunciado que se hizo en el examen. La corrección inicial se hizo suponiendo un aumento del CPI del 20%. Por tanto se dan por válidas ambos cálculos: Uno con un CPI que se incrementa en un 20% y otro con el CPI que se decrementa un 20%
+El tiempo de cpu obtenido es MAYOR que el tiempo máximo permitido, por lo que NO cumple con las especificaciones. NO ES VIABLE
 
-Con estos datos recalculamos el tiempo de cpu de la **opción A**
+c) (1 pto) Calcula el CPI cuando utilizamos la optimizacion O1 esta
 
-* $T_{cpu_A} = \frac{I.CPI_A}{F_A} = \frac{2.10^6 * 1.2CPI}{0.8F} = 3 ms$
-* $T_{cpu_A} = \frac{I.CPI_A}{F_A} = \frac{2.10^6 * 0.8CPI}{0.8F} = 2 ms$ (Opción también válida)  
+Calculamos los ciclos totales que tarda el programa optimizado
+Sabemos que tiene un 10% menos de instrucciones, por lo que el nuevo número de instrucciones es: Io = I - I*0.1 = 0.9*I
 
-**c)** 
+Ciclos totales = ciclos que tardan las instrucciones de multiplicación + ciclos que tardan el resto de instrucciones =  
+= 0.9*I*0.5*3 + 0.9*I*0.5*1.4 = 0.9*I (0.5 * 3 + 0.5 * 1.4)
 
-* Hay un 10% más de instrucciones: $I_B = 1.1I$  
-* $ciclos_B = I_B.CPI_B = 1.1I (0.2 * 3 + 0.2 * 2 + 0.6 * 1) = 3.52$ Millones de ciclos  
+CPIo = Ciclos totales / Io =  0.5 * 3 + 0.5 * 1.4 = 2.2
 
-**d)**
+d) (1 pto) Calcula el tiempo que tarda la aplicación con esta optimización
 
-* $T_{cpu_B} = \frac{ciclos_B}{F} = \frac{3.52 * 10^6}{2 GHz} = 1.76 ms$    
+Aplicamos directamente la ecuación del tiempo de cpu, con los nuevos valores
 
-**e)**  Comparamos el procesador original con las dos opciones de mejora (Opción A y Opción B)
-
-* **Opcion A**:  
-
-$n_A = \frac{R_o}{R_A} = \frac{T_{cpu_A}}{T_{cpu}} = \frac{3}{2} = 1.5$  
-El original es 1.5 veces mejor!!!!  (No hay mejora por usar la opción A)
-
-$n_A = \frac{R_o}{R_A} = \frac{T_{cpu_A}}{T_{cpu}} = \frac{2}{2} = 1$  (Opción también válida)  
-El original es exactamente igual que con la opción A  
+Tcpuo = (0.9I * CPIo)/F = (0.9*10⁶ * 2.2) / (100*10⁶) = 0.9 * 2.2 / 100 = 19.8 / 100 = 0.0198 = 19.8ms
 
 
-* **Opcion B**:  
+e) (1 pto) Justifica si debemos o no usar esta optimización para generar el ejecutable de nuestra aplicación
 
-$n_B = \frac{R_o}{R_B} = \frac{T{cpu_B}}{T_{cpu}} = 0.88$
-
-Como obtenemos un valor menor a 1, lo ponemos en forma normalizada (el rendimiento es siempre mayor o igual a 1 por defeinición). Le damos la vuelta:
-
-$n_B = \frac{R_B}{R_o} = \frac{1}{0.88} = 1.14$
-
-La opción B tiene 1.14 veces mejor rendimiento!!
-
-Elegiría la opción B (Software), que mejora el rendimiento en 1.14!
+El nuevo tiempo de CPU es ahora MENOR a 20ms. Por tanto ahora SÍ CUMPLIMOS LOS REQUISITOS. Es obligatorio utilizar esta optimización para que la aplicación sea viable
 
 
 # Autores
