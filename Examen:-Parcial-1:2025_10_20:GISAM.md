@@ -56,7 +56,7 @@ En las especificaciones del procesador RISC-V encontramos que las **instruccione
 
 El tiempo pedido es el **tiempo de CPU**. Aplicamos directamente la ecuación:
 
-$$T_{cpu} = \frac{I.CPI}{F} = \frac{10^6\ 2.4}{100\ 10^6} = \frac{2.4}}{100} = 0.024 = 24ms$$
+$$T_{cpu} = \frac{I.CPI}{F} = \frac{10^6\ 2.4}{100\ 10^6} = \frac{2.4}{100} = 0.024 = 24ms$$
 
 b) (1 pto). Justifica si la aplicación es viable utilizando el computador del proyecto CUBE
 
