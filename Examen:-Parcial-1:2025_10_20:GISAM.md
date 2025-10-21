@@ -68,13 +68,13 @@ Calculamos los **ciclos totales** que tarda el programa optimizado. Sabemos que 
 
 Ciclos totales = ciclos que tardan las instrucciones de multiplicación + ciclos que tardan el resto de instrucciones = $0.9I\ 0.5\ 3 + 0.9I\ 0.5\ 1.4 = 0.9I (0.5 \ 3 + 0.5 \  1.4)$
 
-$$CPI_o = \frac{Ciclos totales}{I_o} =  0.5 \  3 + 0.5 \ 1.4 = 2.2$$
+$$CPI_o = \frac{Ciclos\ totales}{I_o} =  0.5 \  3 + 0.5 \ 1.4 = 2.2$$
 
 d) (1 pto) Calcula el tiempo que tarda la aplicación con esta optimización
 
 Aplicamos directamente la ecuación del tiempo de cpu, con los nuevos valores
 
-Tcpuo = (0.9I * CPIo)/F = (0.9*10⁶ * 2.2) / (100*10⁶) = 0.9 * 2.2 / 100 = 19.8 / 100 = 0.0198 = 19.8ms
+$$T_{cpu}_o = \frac{0.9I\ CPI_o}{F} = \frac{0.9\ 10^6 \n 2.2}{100\ 10^6} = \frac{0.9 \ 2.2}{100} = \frac{19.8}{100} = 0.0198 = 19.8ms$$
 
 
 e) (1 pto) Justifica si debemos o no usar esta optimización para generar el ejecutable de nuestra aplicación
