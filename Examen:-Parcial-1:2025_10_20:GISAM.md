@@ -74,7 +74,7 @@ d) (1 pto) Calcula el tiempo que tarda la aplicación con esta optimización
 
 Aplicamos directamente la ecuación del tiempo de cpu, con los nuevos valores
 
-$$T_{cpu}_o = \frac{0.9I\ CPI_o}{F} = \frac{0.9\ 10^6 \n 2.2}{100\ 10^6} = \frac{0.9 \ 2.2}{100} = \frac{19.8}{100} = 0.0198 = 19.8ms$$
+$$T_{cpu_o} = \frac{0.9I\ CPI_o}{F} = \frac{0.9\ 10^6 \n 2.2}{100\ 10^6} = \frac{0.9 \ 2.2}{100} = \frac{19.8}{100} = 0.0198 = 19.8ms$$
 
 
 e) (1 pto) Justifica si debemos o no usar esta optimización para generar el ejecutable de nuestra aplicación
