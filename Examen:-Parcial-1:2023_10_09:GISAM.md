@@ -54,7 +54,7 @@ Se pide:
 **e)** (1 pto) ¿Qué procesador elegirías para la aplicación?
 
 
-## Solución al problema
+## Solución comentada al problema
 
 **a)** Para obtener el CPI del P1 al ejecutar el programa basta con calcular la media de los ciclos. Sabemos que el 80% de las instrucciones tardan 5 ciclos y que el 20% restante 1 ciclo, en media tardarán:
 
