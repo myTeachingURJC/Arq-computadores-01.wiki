@@ -96,7 +96,7 @@ El tiempo pedido es el **tiempo de CPU**. Aplicamos directamente la ecuación:
 $$T_{cpu} = \frac{I.CPI}{F}$$
 
 Datos del enunciado:
-* I = Número de instrucciones = 10^6
+* I = Número de instrucciones = 10⁶
 * CPI = 2.4
 * F = 100Mhz
 
