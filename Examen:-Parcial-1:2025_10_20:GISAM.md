@@ -93,7 +93,14 @@ El resultado obtenido sólo será evaluado si hay una justificación. En caso de
 
 El tiempo pedido es el **tiempo de CPU**. Aplicamos directamente la ecuación:
 
-$$T_{cpu} = \frac{I.CPI}{F} = \frac{10^6\ 2.4}{100\ 10^6} = \frac{2.4}{100} = 0.024 = 24ms$$
+$$T_{cpu} = \frac{I.CPI}{F}$$
+
+Datos del enunciado:
+* I = Número de instrucciones = 10^6
+* CPI = 2.4
+* F = 100Mhz
+
+$$ T_{cpu} = \frac{10^6\ 2.4}{100\ 10^6} = \frac{2.4}{100} = 0.024 = 24ms$$
 
 **b)** 
 
