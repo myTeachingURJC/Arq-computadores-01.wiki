@@ -15,6 +15,7 @@
   * [Ejercicio 1](#ejercicio-1-1)  
   * [Ejercicio 2](#ejercicio-2-1)  
   * [Ejercicio 3](#ejercicio-3-1)  
+  * [Ejercicio 4](#ejercicio-4-1)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -214,7 +215,54 @@ t_fallo = (110 - 8) / 110 = 0.927
 
 Por lo tanto, mientras tengamos una tasa de fallos menor que 92.7%, nos compensará uilizar la memoria caché
 
+### Ejercicio 4
 
+**a)** Correspondencia Directa
+
+En la correspondencia directa, los cálculos se basan en el **tamaño total de la Memoria Caché (MC)**, que es de 256 direcciones.
+
+* **Dirección MP:** 321
+* **Tamaño MC:** 256
+
+**1. Dirección de la MC (Línea):**
+Usamos la operación **Módulo** (resto de la división) para encontrar la línea.
+
+* **Fórmula:** `Línea = (Dirección MP) % (Tamaño MC)`
+* **Cálculo:** `321 mod 256`
+* **Resultado:** **65**
+
+**2. Etiqueta (Tag):**
+Usamos la **División Entera** (cociente) para encontrar la etiqueta.
+
+* **Fórmula:** `Etiqueta = (Dirección MP) / (Tamaño MC)` (parte entera)
+* **Cálculo:** `321 / 256`
+* **Resultado:** **1**
+
+> El dato de la dirección 321 de la MP se guardará en la **línea 65** de la MC con la **etiqueta 1**.
+
+
+**b)** Correspondencia Asociativa por Conjuntos
+
+En la correspondencia asociativa por conjuntos, los cálculos se basan en el **número de conjuntos**, que es 64. (El dato de "4 bloques" nos dice la asociatividad, pero no se usa para calcular el conjunto o la etiqueta).
+
+* **Dirección MP:** 321
+* **Número de Conjuntos:** 64
+
+**1. Dirección de la MC (Conjunto):**
+Usamos la operación **Módulo** con el número de conjuntos.
+
+* **Fórmula:** `Conjunto = (Dirección MP) % (Número de Conjuntos)`
+* **Cálculo:** `321 mod 64`
+* **Resultado:** **1**
+
+**2. Etiqueta (Tag):**
+Usamos la **División Entera** con el número de conjuntos.
+
+* **Fórmula:** `Etiqueta = (Dirección MP) / (Número de Conjuntos)` (parte entera)
+* **Cálculo:** `321 / 64`
+* **Resultado:** **5**
+
+> El dato de la dirección 321 de la MP irá al **conjunto 1** de la MC y se guardará con la **etiqueta 5**. (Podrá ocupar cualquiera de los 4 bloques disponibles en ese conjunto).
 
 # Autores
 
