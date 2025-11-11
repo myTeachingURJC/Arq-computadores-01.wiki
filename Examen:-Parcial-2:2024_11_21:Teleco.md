@@ -71,7 +71,7 @@ sd x5, 0xA(x1)
 **c)** A continuación de las instrucciones del apartado **a)** se ejecutan estas instrucciones secuencialmente:
 
 ```
-lb x2, 5(x1)
+lb x2, 6(x1)
 lh x1, 6(x1)
 lw x3, 4(x1)
 ld x4, 6(x1)
@@ -160,7 +160,7 @@ El procesador usa ordenación little endian por lo que el byte guardado en la pr
 
 * Inst 1:
 
-Como se indica que estas instrucciones se ejecutan a continuación del código anterior, x1 sigue valiendo 0xBAC2, por lo tanto se carga en x2 el byte de la dirección 0xBAC2 + 5 -> 0xBAC7.
+Como se indica que estas instrucciones se ejecutan a continuación del código anterior, x1 sigue valiendo 0xBAC2, por lo tanto se carga en x2 el byte de la dirección 0xBAC2 + 6 -> 0xBAC8.
 
 x2 = F0
 
@@ -169,17 +169,17 @@ x2 = F0
 
 Se carga en x1 la media palabra que hay en x1 0xBAC2 + 6 -> 0xBAC8
 
-x1 = 0xBAC0
+x1 = 0xCAFO
 
 * Inst 3:
 
-Se carga en x3 la palabra que hay en x1 + 4. Mucho cuidado!!, **x1 acaba de cambiar su valor**. La dirección de la que se lee es por lo tanto 0xBAC0 + 4 -> 0xBAC4
+Se carga en x3 la palabra que hay en x1 + 4. Mucho cuidado!!, **x1 acaba de cambiar su valor**. La dirección de la que se lee es por lo tanto 0xCAFO + 4 -> 0xCAF4
 
 x3 = 0x40302010
 
 * Inst 4:
 
-Se carga en x4 la doble palabra que hay en x1 + 6 -> 0xBAC6
+Se carga en x4 la doble palabra que hay en x1 + 6 -> 0xCAF6
 
 x4 = 0xBADACABAFECA4030
 
