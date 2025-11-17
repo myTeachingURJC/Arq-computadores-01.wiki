@@ -64,6 +64,8 @@ lw t5, 0x0F(t0)  #-- Instr. 5
 
 ### Solución
 
+Solución explicada
+
 **a)**
 
 El procesador usa ordenación Big endian por lo que el byte leido en la primera posición es el de mayor peso
