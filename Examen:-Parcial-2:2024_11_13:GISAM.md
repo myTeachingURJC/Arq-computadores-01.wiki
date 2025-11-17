@@ -84,7 +84,7 @@ Tras ejecutar todas las instrucciones, el valor de los registros pedidos es el s
 * Inst 2: Un Acceso. Mismo razonamiento que con la instrucción 1 (0.5)
 * Inst 3: Un Acceso. La media palabra tiene sus dos bytes en la palabra de la dirección 0x8000CA0C (0.5)
 * Inst 4: Dos Accesos. Lectura de una media palabra situada en las palabras 0x8000CA10 y 0x8000CA14 (0.5)
-* Inst 5: Dos acceso. Lectura de una palabra situada en una dirección alineada (0.5)
+* Inst 5: Dos acceso. Lectura de una palabra situada en una dirección NO alineada (0.5)
 
 En total se realizan 7 accesos para leer datos de memoria
 
