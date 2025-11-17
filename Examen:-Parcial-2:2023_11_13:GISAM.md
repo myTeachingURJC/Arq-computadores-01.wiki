@@ -76,8 +76,8 @@ El resto de registros valen 0
 
 * Inst 1: Un acceso. Es una lectura de un byte. Nos da igual el alineamiento y la ordenación
 * Inst 2: Un Acceso. Mismo razonamiento que con la instrucción 1
-* Inst 3: Dos accesos a memoria. La media palabra tiene un byte en una palabra y el otro en la siguiente (Acceso a dirección no alineada)
-* Inst 4: Un Acceso. Lectura de la media palabra situada en una dirección alineada
+* Inst 3: Dos accesos a memoria. La media palabra tiene un byte en la palabra de la dir 0xCAFEBAC0 y el otro en la palabra siguiente (0xCAFEBAC4)
+* Inst 4: Un Acceso. Lectura de la media palabra situada en la palabra de la direccion 0xCAFEBACC
 * Inst 5: Dos accesos. Lectura de una palabra situada en una dirección NO alineada
 
 Número total de accesos: 1 + 1 + 2 + 1+ 2 = 7 (No pedido en el enunciado)
