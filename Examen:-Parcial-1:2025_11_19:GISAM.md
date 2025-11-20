@@ -140,15 +140,15 @@ r3 = 0x7271605F. Lectura de una palabra de la dirección 0x10010005. Como la ord
 **d)** 
 
 El número de accesos es 3  
-La primera instrucción genera 2 accesos a memoria, porque se lee una palabra de una dirección no alineada
-La segunda instrucción genera 1 acceso, por se lee una palabra de una dirección alineada
-Sabemos si es una dirección alinea si es múltiplo de 4 (el número hexadeecimal acaba en 0, 4, 8 ó C)
+La primera instrucción genera 2 accesos a memoria, porque se lee una palabra de una dirección no alineada  
+La segunda instrucción genera 1 acceso, por se lee una palabra de una dirección alineada  
+Sabemos si es una dirección alinea si es múltiplo de 4 (el número hexadeecimal acaba en 0, 4, 8 ó C)  
 
 **e)**
 
-A partir del formato de las instrucciones vemos que las instrucciones de load ocupan 9 + 3 + 4 + 32 = 48 bits --> 6 bytes
-Las instrucciones add ocupan: 9 + 7 + 4 + 4 + 32 = 56 bits --> 7 bytes
-El tamaño del programa es 2*6 + 2*7 =  26 bytes
+A partir del formato de las instrucciones vemos que las instrucciones de load ocupan 9 + 3 + 4 + 32 = 48 bits --> 6 bytes  
+Las instrucciones add ocupan: 9 + 7 + 4 + 4 + 32 = 56 bits --> 7 bytes  
+El tamaño del programa es 2*6 + 2*7 =  26 bytes  
 
 
 
