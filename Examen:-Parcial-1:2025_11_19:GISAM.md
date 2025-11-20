@@ -139,7 +139,7 @@ r3 = 0x7271605F. Lectura de una palabra de la dirección 0x10010005. Como la ord
     
 **d)** 
 
-El número de accesos es 3
+El número de accesos es 3  
 La primera instrucción genera 2 accesos a memoria, porque se lee una palabra de una dirección no alineada
 La segunda instrucción genera 1 acceso, por se lee una palabra de una dirección alineada
 Sabemos si es una dirección alinea si es múltiplo de 4 (el número hexadeecimal acaba en 0, 4, 8 ó C)
