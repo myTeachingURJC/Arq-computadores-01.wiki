@@ -121,7 +121,7 @@ El resultado obtenido sólo será evaluado si hay una justificación. En caso de
 * Dato incorrecto (-0.2)
   
 
-## Solución explicada al problema
+## Solución al problema
 
 **a)** 
 
