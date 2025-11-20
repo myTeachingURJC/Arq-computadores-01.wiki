@@ -1,3 +1,5 @@
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2021-01-21-Examen-ASA2/Portada/Portada.png)
+
 # Examen Parcial 2: 2025-11-19. GISAM
 
 * **Tiempo**: 30 minutos
