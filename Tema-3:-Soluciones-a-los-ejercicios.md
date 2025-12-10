@@ -161,17 +161,17 @@ Soluciones correspondientes a la [Sesión 10: Computador NanoRisc-V](https://git
 
 * **Apartado c)**: Idem con la instrucción addi: tarda 30ns
 
-* **Apartado d)**: La instrucción ld accede a la memoria de datos en lectura por lo que requiere un tiempo adicional de 30ns. Su tiempo total será de 10ns para la lectura de la instrucción, 20ns para la ejecución dentro del procesador y 30ns para la lectura del dato. En total tarda 10 + 20 + 30 = 60ns
+* **Apartado d)**: La instrucción ld accede a la memoria de datos en lectura por lo que requiere un tiempo adicional de 20ns. Su tiempo total será de 10ns para la lectura de la instrucción, 20ns para la ejecución dentro del procesador y 20ns para la lectura del dato. En total tarda 10 + 20 + 20 = 50ns
 
-* **Apartado e)**: La instrucción sd realiza una escritura en la memoria de datos, que lleva un tiempo de 40ns. El cálculo es similar al de la instrucción ld: 10ns + 20ns + 40ns = 70ns
+* **Apartado e)**: La instrucción sd realiza una escritura en la memoria de datos, que lleva un tiempo de 25ns. PERO esta escritura se completa en el siguiente ciclo, y se hace en paralelo con la lectura de la siguiente instrucción. En el ciclo actual calculamos el tiempo que tarda que será el de lectura de la instrucción (10ns) más la ejecución (20ns): 10ns + 20ns = 30ns. Esto puede parecer extraño, pero no lo es. Tarda 30ns en ejecutarse en el ciclo actual, y luego tarda 25ns en guardar el valor en memoria, pero esto se hace en el ciclo siguiente
 
-* **Apartado f)**: El camino crítico de este circuito está determiando por el mayor de los retardos, que se corresponde con la instrucción de sd, con un retardo de 70ns. El resto de instrucciones tardan menos. Es nuestro caso peor
+* **Apartado f)**: El camino crítico de este circuito está determiando por el mayor de los retardos, que se corresponde con la instrucción de ld, con un retardo de 50ns. El resto de instrucciones tardan menos. Es nuestro caso peor
 
-* **Apartado g)**: La frecuencia máxima está determinada por el camino crítico, que tiene un retardo de 70ns. Por tanto, Fmax = 1 / 70ns = 14.3Mhz (aprox)
+* **Apartado g)**: La frecuencia máxima está determinada por el camino crítico, que tiene un retardo de 50ns. Por tanto, Fmax = 1 / 50ns = 20Mhz
 
 * **Apartado h)**: Este procesador tarda 1 ciclo por instrucción (CPI=1). El programa es un contador en t0 que cuenta 0,1 y 2. Al llegar a 3 se termina. El bucle se ejecuta 3 veces, y cada pasada del bucle son 4 ciclos (tiene 4 instrucciones): 4x3 = 12 ciclos. Además, hay dos instrucciones de inicialización, por lo que hay que añadir 2 ciclos más. Y un ciclo adicional que se pierde en el último salto, cuando t0 es 3. En total tarda: 2 + 12 + 1 = 15 ciclos
 
-* **Apartado i)**: El tiempo total que tarda el programa se obtiene multiplicando los 15 ciclos por el periodo de la frecuencia de reloj (70ns): 1050ns. Tarda aproximadamente 1ms
+* **Apartado i)**: El tiempo total que tarda el programa se obtiene multiplicando los 15 ciclos por el periodo del reloj (50ns): 15*50 = 750ns
 
 ## S11: Procesador NanoRisc-V monociclo
 
