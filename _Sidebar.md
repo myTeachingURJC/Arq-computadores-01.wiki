@@ -76,7 +76,7 @@ S8: Ejercicios
 [TELECO. Parcial 2. 2025-Nov-13](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-2:2025_11_13:Teleco)  
 [DATOS. Parcial 1. 2025-Oct-15](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-1:2025_10_15:DATOS)    
 [DATOS. Parcial 2. 2025-Nov-19](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-2:2025_11_19:Datos)  
-
+[DATOS. Parcial 3. 2025-Dic-17](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-3:2025_12_17:Datos)  
 
 
 
