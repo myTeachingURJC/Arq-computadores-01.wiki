@@ -161,7 +161,7 @@ sd x3, 0(x5)  ; Instrucción Store
 ld x4, 0(x5)  ; Instrucción Load que lee el dato que se acaba de guardar
 ```
 
-El dato que se guarda en memoria con la instrucción sd, se almacena en el sigwuiente ciclo de reloj con el nuevo flanco ascendente (la memoria es secuencial para la escritura), es decir, se almacena mientras se ejecuta la siguiente instrucción ld.
+El dato que se guarda en memoria con la instrucción sd, se almacena en el siguiente ciclo de reloj con el nuevo flanco ascendente (la memoria es secuencial para la escritura), es decir, se almacena mientras se ejecuta la siguiente instrucción ld.
 
 Para que ld lea el dato, tiene que haber dado tiempo a guardarse en memoria, antes de acceder a ella, es decir, tiene que guardarse mientras se ejecutan las fases de IF, ID y Ex.
 
