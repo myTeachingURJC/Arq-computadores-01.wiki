@@ -37,14 +37,14 @@ Tenemos un computador nRV como el estudiado.
 
 Debido a un fallo de fabricación, los cables de los buses de la salida de las memoria de código y de la entrada a data del banco de registros añaden un retardo de 10ps. En el esquemático se ha indicado con el componente rojo R. Los retardos introducidos por el resto de componentes se describen a continuación:
 
-Memoria de instrucciones (lectura): 325ps
-Sumador: 180ps
-ALU (Suma): 200ps
-ALU (Resta): 220ps
-ALU (AND OR): 200ps
-Memoria de datos (lectura): 350ps
-Banco de registros: 120ps
-Registro PC: 45ps
+- Memoria de instrucciones (lectura): 325ps
+- Sumador: 180ps
+- ALU (Suma): 200ps
+- ALU (Resta): 220ps
+- ALU (AND OR): 200ps
+- Memoria de datos (lectura): 350ps
+- Banco de registros: 120ps
+- Registro PC: 45ps
 
 El resto de retardos se consideran despreciables (0 ps).
 
