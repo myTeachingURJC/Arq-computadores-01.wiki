@@ -231,7 +231,7 @@ El ciclo comienza con el reloj disparando el PC. La instrucción debe atravesar 
 
 $$T_{Fetch} = T_{PC} + T_{IMem} + R$$
 
-$$T_{Fetch} = 45 + 325 + 10 = \mathbf{380 \text{ ps}}$$
+$$T_{Fetch} = 35 + 325 + 10 = \mathbf{370 \text{ ps}}$$
 
 **Fase de ID (Instruction Decode):**
 
@@ -239,7 +239,7 @@ La decodificación comienza una vez que la instrucción es válida (fin de Fetch
 
 $$T_{Decode} = T_{Reg}$$
 
-$$T_{Decode} = \mathbf{120 \text{ ps}}$$
+$$T_{Decode} = \mathbf{110 \text{ ps}}$$
 
 
 ---
@@ -248,12 +248,12 @@ $$T_{Decode} = \mathbf{120 \text{ ps}}$$
 
 Es importante notar que el fallo $R$ afecta también a la escritura en el banco de registros, y las instrucciones de tipo R guardan el resultado en el banco de registros.
 
-1.  **IF + ID:** $500 \text{ ps}$
+1.  **IF + ID:** $480 \text{ ps}$
 2.  **Ejecución (ALU Suma):** Se suma el retardo de la ALU: 200ps.
 3.  **Escritura (WriteBack):** El resultado va de la ALU al Banco de Registros pasando por el fallo $R$: 10ps.
 
 
-$$T_{add} = \mathbf{380 + 120 + 200 + 10 = 710 \text{ ps}}$$
+$$T_{add} = \mathbf{370 + 110 + 200 + 10 = 690 \text{ ps}}$$
 
 **Nota:** Considerar el retardo del fallo en la fase de ejecución también estaría bien.
 
@@ -263,12 +263,12 @@ $$T_{add} = \mathbf{380 + 120 + 200 + 10 = 710 \text{ ps}}$$
 
 La instrucción de carga (`ld`) es típicamente la más lenta (camino crítico) al involucrar la memoria de datos.
 
-1.  **IF + ID:** $500 \text{ ps}$
+1.  **IF + ID:** $480 \text{ ps}$
 2.  **Cálculo de Dirección (ALU Suma): 200ps.**
 3.  **Acceso a Memoria (Lectura): 350ps**
 4.  **WriteBack:** El dato sale de memoria y pasa por $R$ antes de entrar al banco de registros: 10ps
 
-$$T_{ld} = \mathbf{380 + 120 + 200 + 350 + 10 = 1060 \text{ ps}}$$
+$$T_{ld} = \mathbf{370 + 110 + 200 + 350 + 10 = 1040 \text{ ps}}$$
 
 ---
 
@@ -276,11 +276,11 @@ $$T_{ld} = \mathbf{380 + 120 + 200 + 350 + 10 = 1060 \text{ ps}}$$
 
 Para los saltos condicionales, no se almacena nada en el banco de registros, pero hay que considerar el retardo del incremento del PC desde que se hace la comparación (fase de ejecución).
 
-1.  **IF + ID:** $500 \text{ ps}$
-2.  **Ejecución: Comparación con la ALU (Resta): 220ps.**
+1.  **IF + ID:** $480 \text{ ps}$
+2.  **Ejecución: Comparación con la ALU (Resta): 210ps.**
 3.  **WriteBack:** Sumador: 180ps.
 
-$$T_{add} = \mathbf{380 + 120 + 220 + 180 = 900 \text{ ps}}$$
+$$T_{add} = \mathbf{370 + 110 + 210 + 180 = 870 \text{ ps}}$$
 
 ---
 
@@ -288,15 +288,15 @@ $$T_{add} = \mathbf{380 + 120 + 220 + 180 = 900 \text{ ps}}$$
 
 La frecuencia máxima está determinada por la instrucción más lenta (camino crítico) que debe completarse en un solo ciclo de reloj. Comparando los retardos calculados:
 
-* ADD: $710 \text{ ps}$
-* LD: $1060 \text{ ps}$
-* BEQ: $900 \text{ ps}$
+* ADD: $690 \text{ ps}$
+* LD: $1040 \text{ ps}$
+* BEQ: $870 \text{ ps}$
 
-El retardo crítico es $T_{crit} = 1060 \text{ ps}$.
+El retardo crítico es $T_{crit} = 1040 \text{ ps}$.
 
-$$f_{max} = \frac{1}{T_{crit}} = \frac{1}{1060 \times 10^{-12} \text{ s}}$$
+$$f_{max} = \frac{1}{T_{crit}} = \frac{1}{1040 \times 10^{-12} \text{ s}}$$
 
-$$f_{max} \approx 943,4 \times 10^6 \text{ Hz} = \mathbf{943,4 \text{ MHz}}$$
+$$f_{max} \approx 961, \times 10^6 \text{ Hz} = \mathbf{961,5 \text{ MHz}}$$
 
 ---
 
@@ -314,7 +314,7 @@ Para que ld lea el dato, tiene que haber dado tiempo a guardarse en memoria, ant
 
 Por lo tanto, el retado máximo tiene que ser de :
 
- $$R_{max} 380 + 120 + 200 = \mathbf{700 \text{ ps}}$$
+ $$R_{max} 370 + 110 + 200 = \mathbf{680 \text{ ps}}$$
 
 #### Version 3
 
@@ -373,7 +373,7 @@ El ciclo comienza con el reloj disparando el PC. La instrucción debe atravesar 
 
 $$T_{Fetch} = T_{PC} + T_{IMem} + R$$
 
-$$T_{Fetch} = 45 + 325 + 10 = \mathbf{380 \text{ ps}}$$
+$$T_{Fetch} = 45 + 325 + 5 = \mathbf{375 \text{ ps}}$$
 
 **Fase de ID (Instruction Decode):**
 
@@ -390,12 +390,12 @@ $$T_{Decode} = \mathbf{120 \text{ ps}}$$
 
 Es importante notar que el fallo $R$ afecta también a la escritura en el banco de registros, y las instrucciones de tipo R guardan el resultado en el banco de registros.
 
-1.  **IF + ID:** $500 \text{ ps}$
+1.  **IF + ID:** $495 \text{ ps}$
 2.  **Ejecución (ALU Suma):** Se suma el retardo de la ALU: 200ps.
-3.  **Escritura (WriteBack):** El resultado va de la ALU al Banco de Registros pasando por el fallo $R$: 10ps.
+3.  **Escritura (WriteBack):** El resultado va de la ALU al Banco de Registros pasando por el fallo $R$: 5ps.
 
 
-$$T_{add} = \mathbf{380 + 120 + 200 + 10 = 710 \text{ ps}}$$
+$$T_{add} = \mathbf{375 + 120 + 200 + 5 = 700 \text{ ps}}$$
 
 **Nota:** Considerar el retardo del fallo en la fase de ejecución también estaría bien.
 
@@ -405,12 +405,12 @@ $$T_{add} = \mathbf{380 + 120 + 200 + 10 = 710 \text{ ps}}$$
 
 La instrucción de carga (`ld`) es típicamente la más lenta (camino crítico) al involucrar la memoria de datos.
 
-1.  **IF + ID:** $500 \text{ ps}$
+1.  **IF + ID:** $495 \text{ ps}$
 2.  **Cálculo de Dirección (ALU Suma): 200ps.**
 3.  **Acceso a Memoria (Lectura): 350ps**
-4.  **WriteBack:** El dato sale de memoria y pasa por $R$ antes de entrar al banco de registros: 10ps
+4.  **WriteBack:** El dato sale de memoria y pasa por $R$ antes de entrar al banco de registros: 5ps
 
-$$T_{ld} = \mathbf{380 + 120 + 200 + 350 + 10 = 1060 \text{ ps}}$$
+$$T_{ld} = \mathbf{375 + 120 + 200 + 350 + 5 = 1050 \text{ ps}}$$
 
 ---
 
@@ -418,11 +418,11 @@ $$T_{ld} = \mathbf{380 + 120 + 200 + 350 + 10 = 1060 \text{ ps}}$$
 
 Para los saltos condicionales, no se almacena nada en el banco de registros, pero hay que considerar el retardo del incremento del PC desde que se hace la comparación (fase de ejecución).
 
-1.  **IF + ID:** $500 \text{ ps}$
-2.  **Ejecución: Comparación con la ALU (Resta): 220ps.**
+1.  **IF + ID:** $495 \text{ ps}$
+2.  **Ejecución: Comparación con la ALU (Resta): 210ps.**
 3.  **WriteBack:** Sumador: 180ps.
 
-$$T_{add} = \mathbf{380 + 120 + 220 + 180 = 900 \text{ ps}}$$
+$$T_{add} = \mathbf{375 + 120 + 210 + 180 = 885 \text{ ps}}$$
 
 ---
 
@@ -430,15 +430,15 @@ $$T_{add} = \mathbf{380 + 120 + 220 + 180 = 900 \text{ ps}}$$
 
 La frecuencia máxima está determinada por la instrucción más lenta (camino crítico) que debe completarse en un solo ciclo de reloj. Comparando los retardos calculados:
 
-* ADD: $710 \text{ ps}$
-* LD: $1060 \text{ ps}$
-* BEQ: $900 \text{ ps}$
+* ADD: $700 \text{ ps}$
+* LD: $1050 \text{ ps}$
+* BEQ: $885 \text{ ps}$
 
-El retardo crítico es $T_{crit} = 1060 \text{ ps}$.
+El retardo crítico es $T_{crit} = 1050 \text{ ps}$.
 
-$$f_{max} = \frac{1}{T_{crit}} = \frac{1}{1060 \times 10^{-12} \text{ s}}$$
+$$f_{max} = \frac{1}{T_{crit}} = \frac{1}{1050 \times 10^{-12} \text{ s}}$$
 
-$$f_{max} \approx 943,4 \times 10^6 \text{ Hz} = \mathbf{943,4 \text{ MHz}}$$
+$$f_{max} \approx 952.4 \times 10^6 \text{ Hz} = \mathbf{952,4 \text{ MHz}}$$
 
 ---
 
@@ -456,7 +456,7 @@ Para que ld lea el dato, tiene que haber dado tiempo a guardarse en memoria, ant
 
 Por lo tanto, el retado máximo tiene que ser de :
 
- $$R_{max} 380 + 120 + 200 = \mathbf{700 \text{ ps}}$$
+ $$R_{max} 375 + 120 + 200 = \mathbf{695 \text{ ps}}$$
 
 
 # Autores
