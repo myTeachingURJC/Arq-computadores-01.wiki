@@ -46,11 +46,11 @@ El resto de retardos se consideran despreciables (0 ns)
 
 Responde a las siguientes preguntas, justificando las respuestas
 
-**a)** (1 pto) Describe brevemente el computador construido, haciendo hincapié en sus diferencias con el nano-RISCV completo visto en la asignatura
-**b)** (1 pto) Calcula el retardo de la fase de Fetch  
-**c)** (1 pto) Calcula el tiempo que tarda la instrucción `ld t1, 0x100(zero)`
-**d)** (1 pto) Calcula la frecuencia máxima de funcionamiento
-**e)** (1 pto) Indica el valor de los registros t0, t1 y t2 tras la ejecución de este programa:
+**a)** (1 pto) Describe brevemente el computador construido, haciendo hincapié en sus diferencias con el nano-RISCV completo visto en la asignatura  
+**b)** (1 pto) Calcula el retardo de la fase de Fetch   
+**c)** (1 pto) Calcula el tiempo que tarda la instrucción `ld t1, 0x100(zero)`  
+**d)** (1 pto) Calcula la frecuencia máxima de funcionamiento  
+**e)** (1 pto) Indica el valor de los registros t0, t1 y t2 tras la ejecución de este programa:  
 
 ```asm
 li t0, 5
