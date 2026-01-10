@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2021-01-21-Examen-ASA2/Portada/Portada.png)
 
-# Examen Parcial 3: 2024-12-16. GISAM
+# Examen Parcial 3: 2026-1-9. GISAM
 
 * **Fecha**: 9-Enero-2026
 * **Tiempo**: 1 hora
@@ -28,48 +28,61 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 * Las respuesats incorrectas restan un 25% del valor de la pregunta
 * Solución disponible en Aula virtual
 
------------------
 
 ### Problema (5 ptos): Problema de Computador nanoRiscV
 
-Tenemos el siguiente circuito:
+Tenemos un computador nano-RISCV modificado, como el mostrado en la siguiente figura
 
-![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/Examenes/2024-12-16-Parcial3-GISAM/Problema-dibujo-01.svg)  
+![](Problema-dibujo.png)
 
-El retardo de la ALU (R) depende de la operación realizada. El fabricante nos proporciona la siguiente información:
+El fabricante nos proporciona los retardos de los siguientes elementos:
 
-| Operación (OP) |  R (ns)       | Descripción |
-|----------------|---------------|-------------|
-| 0000           |  10 ns        | AND         |
-| 0001           |  12 ns        | OR          |
-| 0010           |  15 ns        | ADD (suma)  |
-| 0110           |  14 ns        | SUB (resta) |
-| xxxx           |  10 ns        | Resto de operaciones |
+* **Memoria ROM**: 10ns
+* **Fase de decodificación**: Retardo de 5ns
+* **Fase de ejecución**: 5ns
+* **Fase de Write-back**: 0 ns
 
-Se pide:
+El resto de retardos se consideran despreciables (0 ns)
 
-**a)** (1 pto) Describe brevemente los elementos de este circuito, y de qué tipo son (combinacionales/secuenciales)
+Responde a las siguientes preguntas, justificando las respuestas
 
-**b)** (1 pto) Calcula su frecuencia máxima
+**a)** (1 pto) Describe brevemente el computador construido, haciendo hincapié en sus diferencias con el nano-RISCV completo visto en la asignatura
+**b)** (1 pto) Calcula el retardo de la fase de Fetch  
+**c)** (1 pto) Calcula el tiempo que tarda la instrucción `ld t1, 0x100(zero)`
+**d)** (1 pto) Calcula la frecuencia máxima de funcionamiento
+**e)** (1 pto) Indica el valor de los registros t0, t1 y t2 tras la ejecución de este programa:
 
-**c)** (1 pto) Suponiendo que por la entrada OP se introduce el valor constante 0x2, que el registro inicialmente tiene el valor 0 y que por la entrada OP1 llega el valor constante 0x10, indica la salida de registro (q) en los ciclos 0 (inicial), 1 y 2
-
-**d)** (1 pto) En las mismas condiciones del apartado c, indicar el valor de la salida **zero** en los ciclos 0, 1 y 2
-
-**e)** Si el ingeniero hardware optimiza la operación de suma bajando su retardo a 13 ns, ¿Cuál es la nueva frecuencia máxima de funcionamiento del circuito original (el usado para calcular el apartado b)?
-
+```asm
+li t0, 5
+sd t0, 0x100(zero)
+ld t1, 0x100(zero)
+ld t2, 0x200(t1)
+```
 
 ### Solución
 
-**a)** El circuito está formado por dos elementos: Un registro del sistema de 64 bits, que se actualiza en cada ciclo de reloj (es un circuito secuencial), y una unidad aritmético-lógica (ALU) de dos operandos de 64 bits, capaz de realizar un total de 16 operaciones. La ALU es un circuito combinacional. El circuito está formado por la conexión en cascada del registro con la ALU, realimentados a través de la señal Res 
+**a)** El computador nano-RV construido tiene la capacidad de ejecutar las instrucciones que están almacenadas en su memoria ROM, igual que el nano-RV completo. Sin embargo NO tiene ninguna memoria RAM conectada, por lo que no tiene la capacidad de utilizar variables
 
-**b)** El retardo del registro está dado en el esquemático: 5ns. El retardo de la ALU depende de la operación utilizada. Para calcular la frecuencia máxima utilizamos el caso peor: su retardo máximo, que lo tenemos para la operación de suma: 15 ns. Para que el circuito funcione en este caso peor, el registro debe capturar el siguiente dato no antes de 5 + 15 = 20 ns. Por tanto la frecuencia máxima es Fmax = 1 / Tmin = 1 / 20ns = 50Mhz
+Todas las instrucciones funcionarán de forma similar a la versión completa, salvo las que acceden a memoria: `ld` y `sd`. Una lectura de cualquier variable, con la instrucción `ld` siempre devolverá el valor 1. Las escrituras con `sd` NO tienen ningún efecto. Serán equivalentes a una instrucción `nop` (que no hace nada)
 
-**c)** Al introducir 0x2 por OP, la operación a realizar es una suma del valor del registro con el número que viene por OP1: 0x10. Por tanto, este circuito calcula el siguiente valor sumando 16 (0x10) al registro. En el ciclo 0 (inicialmente) la salida del registro es 0. En el ciclo 1 es 0 + 16 = 16 (0x10), y en el ciclo 2 es 16 + 16 = 32 (0x20)
+**b)** La fase de fetch ocurre desde que sale la dirección del registro PC hasta que se obtiene el código máquina de la instrucción. Su retardo es el del registro PC más el de la memoria ROM. Puesto que el retardo del PC es despreciable (0ns), la fase de fetch está determinada solo por el retardo de la memoria ROM: 10ns
 
-**d)** La salida zero se pone a 1 cuando res es 0. En los ciclos 0, 1 y 2 la señal rel vale 16, 32 y 48 respectivamente. Como este valor es siempre distinto de cero, la señal zero permanece a 0 durante estos tres ciclos
+* **Retardo de Fetch**:  **10 ns**
 
-**e)**  Con la mejora introducida, ahora el caso peor ya NO es la suma, sino la resta, que tiene un retardo de 14ns. Por ello la nueva frecuencia máxima de Fmax = 1 / Tmin = 1 / (5 + 14) = 1 / 19ns = 52.6 Mhz 
+**c)** Como NO hay una memoria RAM conectada, y la entrada de datos está cableada al valor '1' (de 64 bits), el retardo de la fase de acceso a memoria es de `0 ns`. El tiempo que tarda `ld` está determinado por la suma de los retardos de la fase fetch (10ns) + retardo decodificacion (5ns) + retardo ejecución (5ns) + acceso a memoria (0ns) + write-back (0ns). El tiempo total es de 20ns
+
+**Retardo de ld**: 20ns
+
+**d)** La frecuencia máxima la determina el caso peor, que es la instrucción más lenta. Sin embargo, dado que la fase de acceso a memoria es de 0ns, TODAS las instrucciones tardan el mismo tiempo: Tiempo de Fetch + Tiempo de decodificación + Tiempo de ejecución = 10 + 5 + 5 = 20. La frecuencia es por tanto 1/20ns = 50Mhz
+
+**Frecuencia máxima**: 50Mhz
+
+**e)** La primera instrucción asigna el valor 5 a t0, y esta valor no se modifica. t0=5
+  La segunda instrucción es equivalente a un 'nop', es decir, NO HACE NADA. Ni se escribe en memoria ni se modifica ningún registro diferente al PC
+  La tercera instrucción asigna el valor 1 a t1, con independencia de la dirección de memoria a la que se acceda. t1 = 1
+  Con la cuarta instrucción sucede lo mismo, por lo que t2 = 1
+
+  Tras la ejecución, los registros valen: **t0=5**, **t1=1**, **t2=1**
 
 
 # Autores
