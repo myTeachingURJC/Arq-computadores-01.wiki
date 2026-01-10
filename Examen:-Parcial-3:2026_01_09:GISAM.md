@@ -33,7 +33,7 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 Tenemos un computador nano-RISCV modificado, como el mostrado en la siguiente figura
 
-![](Problema-dibujo.png)
+![TODO:Esquema del computador](Problema-dibujo.png)
 
 El fabricante nos proporciona los retardos de los siguientes elementos:
 
