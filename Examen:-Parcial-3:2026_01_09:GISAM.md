@@ -33,7 +33,7 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 Tenemos un computador nano-RISCV modificado, como el mostrado en la siguiente figura
 
-![TODO:Esquema del computador](Problema-dibujo.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/Examenes/2026-01-09-Parcial3-GISAM/Problema-dibujo.svg)
 
 El fabricante nos proporciona los retardos de los siguientes elementos:
 
