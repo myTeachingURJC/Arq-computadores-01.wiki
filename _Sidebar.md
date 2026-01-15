@@ -33,6 +33,12 @@ S8: Ejercicios
 
 ### Tema 5: Jerarquía de memorias
 * TODO
+
+
+## Sesiones Pico2
+
+[P1: Introducción a la Pico2](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/P1:-Introducci%C3%B3n-a-la-RPi-Pico-2)
+
  
 ### Ejercicios de examen
 
