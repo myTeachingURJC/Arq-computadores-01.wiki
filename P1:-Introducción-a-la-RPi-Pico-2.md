@@ -151,3 +151,16 @@ Los LEDs deben contar en binario (00000001, 00000010, etc.).
 ### Ejercicio 2: Ampliación (Display 7 Segmentos)
 
 Modifica el ejercicio anterior para crear un contador decimal del 0 al 9. El valor debe mostrarse en el display de 7 segmentos que tenéis conectado al puerto de salida (GP0-GP7).
+
+# Autores
+
+* [Miguel Ángel de Miguel](https://github.com/midemig)
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Bitácora de Obijuan sobre la Pico2](https://github.com/Obijuan/Learn-raspberry-pico2/wiki)
