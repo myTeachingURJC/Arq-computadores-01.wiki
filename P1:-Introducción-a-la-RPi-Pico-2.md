@@ -43,14 +43,16 @@ Vamos a cargar nuestro primer programa ("Hola Mundo" en hardware) que encenderá
 2. **Compilación:** Abre una terminal en la carpeta descomprimida y ejecuta:
 ```bash
 ./build.sh template
-
 ```
-
-
 Este script ensambla el código de `template.s` y genera el archivo binario `template.uf2`.
+
 3. **Modo Bootloader:** Mantén pulsado el botón **BOOTSEL** de la Pico 2. Sin soltarlo, conéctala al PC mediante el USB.
 4. **Carga:** El PC reconocerá la placa como una unidad de almacenamiento externa (similar a un Pendrive). Arrastra el archivo `template.uf2` dentro de esa unidad.
 5. **Ejecución:** La placa se reiniciará automáticamente y ejecutará el código. Deberías ver los 8 primeros LEDs encendidos.
+
+Ahora ya puedes hacer tus propios programas en ensamblador, generar el binario y probarlos en la Pico.
+
+Cada vez que quieras cargar un nuevo programa, tendrás que desconectar y conectar la PICO manteniendo pulsado BOOTSEL.
 
 > [!WARNING]
 > **⚠️ PRECAUCIÓN HARDWARE ⚠️**
