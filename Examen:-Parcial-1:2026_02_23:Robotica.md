@@ -2,7 +2,7 @@
 
 # Examen Parcial 1: 2025-02-24. Robótica
 
-* **Tiempo**: 45 minutos
+* **Tiempo**: 55 minutos
 * **Tipo de examen**: Presencial. Realizado a través de Aula Virtual. Acceso a la wiki (Internet)
 * **Temario**: S1-S4
   
