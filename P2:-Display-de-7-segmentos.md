@@ -34,7 +34,9 @@ Nos debería quedar algo así:
 
 ![Display](https://github.com/user-attachments/assets/0ae0bcf5-b08a-4674-9268-9566a16553f0)
 
+Fíjate en que hay un cable con una sección roja más ancha. Este cable lleva soldada una resistencia y será el que utilicemas para conectarlo a GND.
 
+Cuando lo tengas todo conectado, llama al profesor para verificar que todo está bien, y podemos empezar con los siguientes ejercicios:
 
 ## 2. Ejercicios Propuestos
 
