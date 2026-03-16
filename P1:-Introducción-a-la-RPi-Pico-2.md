@@ -148,9 +148,9 @@ Los LEDs deben contar en binario (00000001, 00000010, etc.).
 
 ![WhatsApp Video 2026-01-15 at 13 12 13(1)](https://github.com/user-attachments/assets/134d107b-b611-495d-8b8d-58001d686a20)
 
-### Ejercicio 2: Ampliación (Display 7 Segmentos)
+### Ejercicio 2: Entradas
 
-Modifica el ejercicio anterior para crear un contador decimal del 0 al 9. El valor debe mostrarse en el display de 7 segmentos que tenéis conectado al puerto de salida (GP0-GP7).
+Prueba las entradas de los pines GP8-GP15. Crea un programa que encienda los leds GP0-GP7 en función de la entrada de GP8-GP15, es decir si la entrada es 1 en GP8, se enciende GP0, si la entrada es 1 en GP9, se enciende GP1, etc.
 
 # Autores
 
