@@ -36,7 +36,10 @@ Nos debería quedar algo así:
 
 Fíjate en que hay un cable con una sección roja más ancha. Este cable lleva soldada una resistencia y será el que utilicemas para conectarlo a GND.
 
-Cuando lo tengas todo conectado, llama al profesor para verificar que todo está bien, y podemos empezar con los siguientes ejercicios:
+> [!WARNING]
+> **⚠️ PRECAUCIÓN HARDWARE ⚠️**
+> Cuando lo tengas todo conectado, llama al profesor para verificar que todo está bien antes de encender la RPi y empezar los ejercicios.
+> Si lo has conectado mal, podrías quemar la placa.
 
 ## 2. Ejercicios Propuestos
 
