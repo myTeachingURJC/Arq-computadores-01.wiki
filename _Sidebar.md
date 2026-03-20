@@ -38,6 +38,10 @@ S8: Ejercicios
 ## Sesiones Pico2
 
 [P1: Introducción a la Pico2](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/P1:-Introducci%C3%B3n-a-la-RPi-Pico-2)
+[P2: Display de 7 segmentos](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/P2%3A-Display-de-7-segmentos/)
+[P3: Zumbador](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/P3:-Zumbador)
+
+ 
 
  
 ### Ejercicios de examen
