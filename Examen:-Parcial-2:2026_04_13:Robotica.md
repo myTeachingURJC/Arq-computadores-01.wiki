@@ -150,13 +150,13 @@ Si el procesador prohibiera el acceso a datos no alineados, las siguientes instr
 
   * Miguel Ángel de Miguel
   * Juan Ignacio Pérez
-  * [[Obijuan](https://github.com/obijuan)](https://github.com/obijuan)
+  * [Obijuan](https://github.com/obijuan)
 
 # Licencia
 
 # Enlaces
 
-  * [[Documentación de la ABI del RISCV](https://github.com/riscv/riscv-elf-psabi-doc/blob/master/riscv-elf.md)](https://github.com/riscv/riscv-elf-psabi-doc/blob/master/riscv-elf.md)
-  * [[Simulador RARS, en github](https://github.com/TheThirdOne/rars)](https://github.com/TheThirdOne/rars)
-  * [[Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)](https://www.urjc.es/)
-  * [[Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+  * [Documentación de la ABI del RISCV](https://github.com/riscv/riscv-elf-psabi-doc/blob/master/riscv-elf.md)
+  * [Simulador RARS, en github](https://github.com/TheThirdOne/rars)
+  * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+  * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
