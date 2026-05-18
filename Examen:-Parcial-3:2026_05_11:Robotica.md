@@ -66,7 +66,7 @@ En la fase Fetch (IF) se lee el registro PC (40ps) y se accede a la Memoria de I
 
 A continuación, en la fase Decode (ID), se accede al Banco de Registros para leer los operandos (120ps). 
 
-Retardo de IF = 40 + 300 = 460ps
+Retardo de IF = 40 + 300 = 340
 
 Retardo de ID = 120ps
 
@@ -78,19 +78,19 @@ Para la fase de ejecución (Ex), el retardo es el introducido por la ALU de 200p
 
 Como add no accede a memoria y no es una instrucción de tipo branch, la fase de acceso a memoria (Mem) y la de Writeback (Wb) no producen retardo.
 
-Retardo add = IF + ID + Ex + Mem + Wb = 460 + 120 + 200 + 0 + 0 = 660ps
+Retardo add = IF + ID + Ex + Mem + Wb = 340 + 120 + 200 + 0 + 0 = 660ps
 
 **c)** 
 
 La instrucción ld si que accede a memoria, por lo que ahora si que tendremos que tener en cuenta el retardo de leer la memoria de datos en la fase mem.
 
-Retardo ld = IF + ID + Ex + Mem + Wb = 460 + 120 + 200 + 340 + 0 = 1000ps
+Retardo ld = IF + ID + Ex + Mem + Wb = 340 + 120 + 200 + 340 + 0 = 1000ps
 
 **d)** 
 
 para la instrucción beq, la fase Mem no producirá retardo porque no se accede a memoria, mientras que en la fase Wb se tiene que calcular el siguiente estado del PC, por lo que se tiene que tener en cuenta el retardo del sumador (180ps)
 
-Retardo ld = IF + ID + Ex + Mem + Wb = 460 + 120 + 200 + 0 + 180 = 960ps
+Retardo ld = IF + ID + Ex + Mem + Wb = 340 + 120 + 200 + 0 + 180 = 840
 
 **e)** 
 
