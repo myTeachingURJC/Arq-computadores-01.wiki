@@ -102,9 +102,11 @@ Para calcular la frecuencia máxima, tenemos que considerar el camino crítico, 
 
 Freq = 1/1000ps = 1GHz
 
-# Autor
+# Autores
 
+* Juan Ignacio Pérez
 * Miguel Ángel de Miguel
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
 # Licencia
 
