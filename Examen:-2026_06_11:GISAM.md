@@ -136,11 +136,11 @@ Tenemos un computador nano-RISCV como el mostrado en la siguiente figura
 
 El cable de bus **Addr** que conecta con la memoria RAM añade un **retardo de 2ns**, debido a un defecto en su fabricación. En el esquemático se ha indicado con el componente rojo R. Los retardos introducidos por el resto de componentes se describen a continuación:
 
-* **Memoria ROM**: 20ns
-* **Memoria RAM**: 8ns de lectura, y 7ns de escritura
-* **Fase de decodificación**: Retardo de 6ns
-* **Fase de ejecución**: 10ns
-* **Fase de Write-back**: 0 ns
+* **Memoria ROM**: 20ns  
+* **Memoria RAM**: 8ns de lectura, y 7ns de escritura  
+* **Fase de decodificación**: Retardo de 6ns  
+* **Fase de ejecución**: 10ns  
+* **Fase de Write-back**: 0 ns  
 
 El resto de retardos se consideran despreciables (0 ns)
 
@@ -227,8 +227,6 @@ La instrucción lee una palabra (4 bytes). Pero como la dirección NO está alin
 
 
 
-
-
 ### Pregunta 3 (2.5 Puntos): Circuitos lógicos
 
 **a)** Este cicuito está formado por dos elementos: un registro de 8 bits (secuencial) y un sumador de 2 operandos de 8 bits (combinacional). La parte combinacional es este circuito sumador, que tiene un retardo de 4 ns
@@ -242,7 +240,6 @@ La instrucción lee una palabra (4 bytes). Pero como la dirección NO está alin
 **e)** En el ciclo 0, la señal Q vale 1, y el valor el registro es de 3 (situación inicial).  El valor en el siguiente ciclo (ciclo 1) será el valor del contador en el ciclo 0 (0) al que se le suma 3. Como write está a '1', este valor se captura en el siguiente ciclo. Esto se repite en el resto de ciclos obteniéndose una de cuenta de 3 en 3: 3, 6, 9, 12...
 
 Por tanto, en los ciclos 1,2 y 3, el valor de out será de 6, 9 y 12 respectivamente
-
 
 
 ### Problema 4 (2.5 ptos): Computador nanoRiscV
