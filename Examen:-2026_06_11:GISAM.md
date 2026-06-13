@@ -15,7 +15,7 @@
 * [Solución al examen](#soluci%C3%B3n-al-examen)  
   * [Pregunta 1](#problema-1-25-ptos-rendimiento-1)  
   * [Pregunta 2](#problema-2-25-ptos-ordenacionalineaientodireccionamiento)  
-  * [Pregunta 3](#pregunta-3-25-puntos-circuitos-l%C3%B3gicos-1)  
+  * [Pregunta 3](#pregunta-3-25-puntos-circuitos-l%C3%B3gicos)  
   * [Pregunta 4](#problema-4-25-ptos-computador-nanoriscv-1)  
 * [Autores](#autores)
 * [Licencia](#licencia)
