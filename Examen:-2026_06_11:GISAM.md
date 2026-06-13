@@ -244,6 +244,35 @@ Por tanto, en los ciclos 1,2 y 3, el valor de out será de 6, 9 y 12 respectivam
 
 ### Problema 4 (2.5 ptos): Computador nanoRiscV
 
+**a)** Puesto que el retardo del PC es despreciable (0ns), la fase de fetch está determinada por el retardo de la memoria ROM: 20ns
+
+* **Retardo de Fetch**:  **20 ns**
+
+**b)** La instrucción `and` NO accede a memoria por lo que el tiempo de la fase de acceso a memoria es de 0 ns. En la fase de ejecutación tarda 10ms (según especificaciones). Sumando los retardos de todas las fases obtenemos:
+
+* **Retardo de and**: Retardo Fetch + Retardo decodificación + retardo ejecución + retardo acceso memoria + retardo write back = 20 + 6 + 10 + 0 + 0 = 36ns
+
+**c)** La instrucción ld tarda los siguientes tiempos en las fases:
+
+* Fetch: 20
+* Decodificación: 6
+* Ejecución: 10
+* Acceso memoria: 8 (lectura ram) + 2ns (fallo cable) = 10ns
+* Write-back: 0ns
+
+El retardo del bus Addr influye sólo en el acceso a memoria, por lo que el retardo es el de la RAM + 2ns = 10ns
+
+* **Retardo de ld**: 20 + 6 + 10 + 10 + 0 = 46ns
+
+**d)** Para calcular la frecuencia máxima de funcionamiento hay que encontrar el caso peor. La fase de Fetch es la misma para todas las instrucciones. El retardo de la decodificación está fijado a 6ns. Y La fase de ejecución a 10.
+
+El caso pero, por tanto, es la instrucción de load (ld), que además de los tiempos anteriores añade el acceso a memoria: 10ns (contando con el fallo del cable)
+
+Por tanto, El periodo mínimo del reloj es de 46ns. Lo que nos da una frecuencia máxima de: 1 / 70ns = **21.7 Mhz (aprox)**
+
+**e)** En este caso se ve afectado sólo el ciclo de acceso a memoria, que pasaría a ser de 8 ns. El caso peor sigue siendo la instrucción de load que ahora tendrá un retardo de 20 + 6 + 10 + 8 + 0 = 44ns.
+
+La nueva frecuencia de funcionamiento es de 1 / 44ns = **22.7 Mhz (aprox)**
 
 
 # Autores
