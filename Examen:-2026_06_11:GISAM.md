@@ -112,7 +112,7 @@ lw a6, 0xF0000F00E
 
 Tenemos el siguiente circuito digital
 
-![](Problema-03-dibujo.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/Examenes/2026-06-11-Extra-GISAM/Problema-03-dibujo.svg)  
 
 Responde a las siguientes preguntas:
 
@@ -131,7 +131,7 @@ Responde a las siguientes preguntas:
 
 Tenemos un computador nano-RISCV como el mostrado en la siguiente figura
 
-![](Problema-04-dibujo.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/Examenes/2026-06-11-Extra-GISAM/Problema-04-dibujo.svg)
 
 
 El cable de bus **Addr** que conecta con la memoria RAM añade un **retardo de 2ns**, debido a un defecto en su fabricación. En el esquemático se ha indicado con el componente rojo R. Los retardos introducidos por el resto de componentes se describen a continuación:
