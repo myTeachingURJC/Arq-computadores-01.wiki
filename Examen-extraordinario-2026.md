@@ -1,6 +1,6 @@
 ![Portada](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/Examenes/2021-01-21-Examen-ASA2/Portada/Portada.png)
 
-# Examen convocatoria Extraordinaria: 2026-06-11. GISAM
+# Examen convocatoria Extraordinaria: 2026
 
 * **Tiempo**: 1.5h
 * **Tipo de examen**: Presencial. Realizado a través de Aula Virtual. Acceso a la wiki (internet)
