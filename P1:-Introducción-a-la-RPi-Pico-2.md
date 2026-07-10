@@ -56,9 +56,10 @@ Vamos a cargar nuestro primer programa ("Hola Mundo" en hardware) que hará parp
 ### Pasos para la compilación y carga:
 
 
+[Pico2.zip](https://github.com/user-attachments/files/29883029/Pico2.zip)
 
 
-1. **Preparación:** Descarga y descomprime el archivo [Pico2.zip](https://github.com/user-attachments/files/29881769/Pico2.zip) con el entorno de trabajo.
+1. **Preparación:** Descarga y descomprime el archivo [Pico2.zip](https://github.com/user-attachments/files/29883029/Pico2.zip) con el entorno de trabajo.
 2. **Compilación:** Abre una terminal en la carpeta descomprimida y ejecuta:
 ```bash
 ./build.sh holamundo
