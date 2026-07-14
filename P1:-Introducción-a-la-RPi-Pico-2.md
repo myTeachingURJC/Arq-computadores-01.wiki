@@ -53,22 +53,36 @@ A la hora de programar tu práctica, el código deberá evaluar estas caídas a 
 
 Vamos a cargar nuestro primer programa ("Hola Mundo" en hardware) que hará parpadear el led conectado a GP0 y nos imprimirá por el puerto serie "Hola mundo".
 
+### Configuración de Visual Studio Code
+
+Para editar, compilar y visualizar el puerto serie utilizaremos Visual Studio Code.
+
+Abre VS Code e instala las siguientes extensiones que necesitaremos:
+- Pulsa Ctrl + P
+- Pega los siguientes enlaces de las extensiones:
+
+```bash
+ext install zhwu95.riscv
+ext install ms-vscode.vscode-serial-monitor
+```
+
+Esto instalará una [extensión para resaltar la sintaxis del Risc-V](https://marketplace.visualstudio.com/items?itemName=zhwu95.riscv) y un [monitor serie](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-serial-monitor).
+
 ### Pasos para la compilación y carga:
 
 
-[Pico2.zip](https://github.com/user-attachments/files/29883029/Pico2.zip)
-
-
 1. **Preparación:** Descarga y descomprime el archivo [Pico2.zip](https://github.com/user-attachments/files/29883029/Pico2.zip) con el entorno de trabajo.
-2. **Compilación:** Abre una terminal en la carpeta descomprimida y ejecuta:
-```bash
-./build.sh holamundo
-```
-Este script ensambla el código de `holamundo.s` y genera el archivo binario `holamundo.uf2`. La primera vez que se ejecute tardará un poco más porque tiene que descargar algunos archivos extra para el ensamblado.
+2. **Compilación:** Abre en vscode la carpeta que acabas de descargar, y después abre el archivo holamundo.s. Para compilar pulsa Ctrl + Shift + B o Pulsa Terminal -> Run Build Task.
+
+Se ejecutará un script que ensambla el código de `holamundo.s` y genera el archivo binario `holamundo.uf2`.
 
 3. **Modo Bootloader:** Mantén pulsado el botón **BOOTSEL** de la Pico 2. Sin soltarlo, conéctala al PC mediante el USB.
 4. **Carga:** El PC reconocerá la placa como una unidad de almacenamiento externa (similar a un Pendrive). Arrastra el archivo `holamundo.uf2` dentro de esa unidad.
-5. **Ejecución:** La placa se reiniciará automáticamente y ejecutará el código. Deberías ver los 8 primeros LEDs encendidos.
+5. **Ejecución:** La placa se reiniciará automáticamente y ejecutará el código. Deberías ver 8 LEDs encendidos y uno parpadeando.
+6. **Puerto Serie:** Para ver los mensajes que envía la RPi por el usb, una vez cargado el programa, pulsa en *Serial Monitor* en la barra de abajo, donde salen los mensajes de compilación. Si no tienes la barra, pulsa Terminal -> New Terminal. Asegurate de seleccionar el puerto de tu placa, que debería ser */dev/ttyACM0*. Activa también la opcción de *Automatic Reconnection*.
+
+<img width="943" height="70" alt="Screenshot from 2026-07-10 11-32-04" src="https://github.com/user-attachments/assets/94ee24d4-7dd7-46c6-bc62-71e2404932e1" />
+
 
 Ahora ya puedes hacer tus propios programas en ensamblador, generar el binario y probarlos en la Pico.
 
@@ -171,11 +185,7 @@ Como no tenemos Sistema Operativo, no tenemos llamadas al sistema con *ecall*. S
 - **print_unsigned_int**: Imprime por terminal el entero que tengamos cargado en el registro **a0**
 - **sleep_ms**: Realiza una espera del tiempo en milisegundos que tengamos en el registro **a0**
 
-Para ver la salida de por terminal de las subrutinas *print y *print_unsigned_int*, utiliza el comando *tio*. Abre una terminal y escribe
-
-```bash
-tio /dev/ttyACM0
-```
+Para ver la salida de por terminal de las subrutinas *print y *print_unsigned_int*, metete en Serial Monitor
 
 Es recomendable no cerrar esa terminal, detecta las conexiones y desconexiones de la Pico automáticamente y así leeremos la salida desde que se inicia el programa.
 
@@ -183,7 +193,6 @@ Para cerrar el comando *tio* Pulsa ctrl + t, y después q, o simplemente cierra 
 
 
 **NOTA**: Recuerda que no son llamadas al sistema con *ecall*, sino subrutinas que se llaman con jal, por lo que tendrás que respetar el convenio ABI y por lo tanto los datos en registros temporales no se mantienen tras la llamada a estas subrutinas.
-
 
 
 ---
