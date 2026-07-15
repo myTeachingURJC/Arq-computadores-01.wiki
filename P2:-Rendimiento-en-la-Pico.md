@@ -154,17 +154,19 @@ De igual manera, con las siguientes instrucciones puedes obtener el tiempo que h
 
 
 ```asm
-#    #-- Leer temporizador (en us)
-#    li s10, TIMELR
-#    lw s11, 0(s10)
+    #-- Leer temporizador (en us)
+    li s10, TIMELR
+    lw s11, 0(s10)
 
     #-- BLOQUE 
     #-- DE CÓDIGO
     #-- A MEDIR
 
-#	#-- Leer temporizador (en us)
-#    lw t2, 0(s10)
-#    sub t2, t2, s11
+    #-- Leer temporizador (en us)
+    lw t2, 0(s10)
+    sub t2, t2, s11
+    mv a0, t2
+    jal print_unsigned_int  #-- Imprimimos el valor
 
 ```
 
