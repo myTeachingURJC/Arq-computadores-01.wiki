@@ -70,8 +70,7 @@ Esto instalará una [extensión para resaltar la sintaxis del Risc-V](https://ma
 
 ### Pasos para la compilación y carga:
 
-
-1. **Preparación:** Descarga y descomprime el archivo [Pico2.zip](https://github.com/user-attachments/files/29883029/Pico2.zip) con el entorno de trabajo. Si trabajas desde tu ordenador personal, descarga este de otro [enlace](https://github.com/user-attachments/files/30007223/Pico2_casa.zip).
+1. **Preparación:** Descarga y descomprime el archivo [Pico2.zip](https://github.com/user-attachments/files/30047134/Pico2.zip) con el entorno de trabajo. Si trabajas desde tu ordenador personal, descarga este de otro [enlace](https://github.com/user-attachments/files/30007223/Pico2_casa.zip).
  
 2. **Compilación:** Abre en vscode la carpeta que acabas de descargar, y después abre el archivo holamundo.s. Para compilar pulsa Ctrl + Shift + B o Pulsa Terminal -> Run Build Task.
 
@@ -110,6 +109,11 @@ El salto del simulador al mundo real implica considerar detalles que antes gesti
 .global asm_main   
 
 # -- Constants definitions
+
+.eqv MTIME_CTRL,   0xD00001A4  #-- Timer Control 
+.eqv MTIME,        0xD00001B0  #-- Temporizador del RISCV
+.eqv TIMELR,       0x400B000C  #-- Temporizador en microsegundos
+
 .eqv GPIO_BASE,       0xD0000001
 .eqv GPIO_IN_OFFSET,  0x5
 .eqv GPIO_OUT_OFFSET, 0x10
