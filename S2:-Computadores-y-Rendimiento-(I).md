@@ -103,7 +103,7 @@ Las computadoras no sólo tienen que ser rápidas, sino que **¡tienen que ser f
 
 ## Mirando debajo de tu programa
 
-Una **aplicación típica**, como un navegador, procesador de texto o una hoja de cálculo tiene **millones de líneas de código** y depende de unas **bibliotecas** donde están implementadas funciones fundamentales que dan soporte a esa aplicación
+Una **aplicación típica**, como un navegador, procesador de texto o una hoja de cálculo, tiene **millones de líneas de código** y depende de unas **bibliotecas** donde están implementadas funciones fundamentales que dan soporte a esa aplicación
 
 Sin embargo, el **hardware** de un ordenador (el procesador), sólo puede ejecutar unas **instrucciones extremadamente simples**: sumar registros, asignar valores, almacenar un registro en memoria... Pasar de una **aplicación compleja** a las **instrucciones primitivas** del procesador involucra varias **capas de software** que interpretan o traducen las operaciones de alto nivel a las instrucciones sencillas del ordenador. Es un gran ejemplo del potencial de la **abstracción**
 
