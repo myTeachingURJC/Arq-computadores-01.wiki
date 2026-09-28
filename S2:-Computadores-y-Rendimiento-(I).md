@@ -84,7 +84,7 @@ Un caso particular de **paralelismo** muy importante en la arquitectura de compu
 
 En algunos casos se consigue **mayor velocidad media** si se hace una **suposición** y se empieza a trabajar en ella que si simplemente se espera hasta tener la certeza. Es válido siempre y cuando el **mecanismos para recuperarse** de una **predicción incorrecta** no sea demasiado caro
 
-![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/prediccion.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/S02/prediccion.svg)
 
 ### Jerarquía de memorias
 
