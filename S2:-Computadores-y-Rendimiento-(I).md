@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S01/Portada/portada.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/S01/Portada/portada.svg)
 
 # Sesión de Teoría 2: Computadores y Rendimiento (Parte I)
 
