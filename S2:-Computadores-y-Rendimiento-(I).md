@@ -92,7 +92,7 @@ Como programadores queremos que la memoria sea **rápida**, **grande** y **barat
 
 Gracia a la **caché**, los programadores tenemos la ilusión de que la **memoria principal** es casi tan **rápida** como la que está en la **cima** de la jerarquía y casi tan **grande** y **barata** como la que está en su **base**
 
-![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/jerarquia.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/S02/jerarquia.svg)
 
 ### Fiabilidad mediante redundancia
 
