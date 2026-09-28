@@ -71,7 +71,7 @@ Un ejemplo muy sencillo de abstracción es el **bit**. El bit es la **unidad mí
 
 El rendimiento se incrementa realizando **operaciones en paralelo**
 
-![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/grifos.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/S02/grifo.svg)
 
 
 ### Rendimiento mediante segmentación
