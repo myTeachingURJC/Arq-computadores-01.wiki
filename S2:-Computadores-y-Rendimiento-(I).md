@@ -126,7 +126,7 @@ Ejemplos de sistemas operativos: GNU/Linux, iOS, Windows, Android
 
 ### Compiladores
 
-Los compiladores **traducen** un programa escrito en un lenguaje de alto nivel, como C, C++, Java, Python, Javascript en **instrucciones que el hardware puede ejecutar**. Dada la sofisticación de los lenguajes actuales y la simplicidad de las instrucciones del hardware, esta traducción es **compleja**. Aquí veremos una **panorámica general** y en el tema 2 profundizaremos más
+Los compiladores **traducen** un programa escrito en un lenguaje de alto nivel, como C, C++, Java, Python, Javascript,... en **instrucciones que el hardware puede ejecutar**. Dada la sofisticación de los lenguajes actuales y la simplicidad de las instrucciones del hardware, esta traducción es **compleja**. Aquí veremos una **panorámica general** y en el tema 2 profundizaremos más
 
 ###  Del lenguaje de alto nivel al código máquina
 
