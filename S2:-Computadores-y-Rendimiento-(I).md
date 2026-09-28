@@ -78,7 +78,7 @@ El rendimiento se incrementa realizando **operaciones en paralelo**
 
 Un caso particular de **paralelismo** muy importante en la arquitectura de computadores es la **segmentación**. Imagínate una cadena de personas que se pasan cubos de agua para apagar un fuego. En un extremo una persona los llena y los pasa. En el otro extremo otra persona echa el agua al fuego y devuelve el cubo vacío. La cantidad de agua que se echa (rendimiento) es mucho mayor que si los individuos de la cadena llevasen cada uno un cubo desde la fuente hasta el fuego
 
-![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/pipelining.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/S02/pipelining.svg)
 
 ### Rendimiento mediante predicción
 
