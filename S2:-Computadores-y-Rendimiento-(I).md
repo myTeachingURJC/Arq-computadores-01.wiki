@@ -38,7 +38,7 @@ Un aspecto muy importante de los procesadores es su **rendimiento**. No sólo qu
 
 Esta es la **recopilación** de las **8 mejores ideas** de los **últimos 60 años** del **diseño de computadores**. Se han obtenido de manera **empírica**, fruto de la experiencia del campo. Son ideas **muy potentes**, ya que han transcendido al computador en el que se utilizaron por primera vez. Son ideas que se han **imitado** y han **sobrevivido**
 
-![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/bombilla.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/bombilla.svg)
 
 Estas ideas estarán presentes durante todo el curso 
 
