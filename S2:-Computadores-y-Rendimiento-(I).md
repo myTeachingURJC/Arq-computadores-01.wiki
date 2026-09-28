@@ -108,7 +108,7 @@ Una **aplicación típica**, como un navegador, procesador de texto o una hoja d
 Sin embargo, el **hardware** de un ordenador (el procesador), sólo puede ejecutar unas **instrucciones extremadamente simples**: sumar registros, asignar valores, almacenar un registro en memoria... Pasar de una **aplicación compleja** a las **instrucciones primitivas** del procesador involucra varias **capas de software** que interpretan o traducen las operaciones de alto nivel a las instrucciones sencillas del ordenador. Es un gran ejemplo del potencial de la **abstracción**
 
 
-![](https://github.com/myTeachingURJC/Arq-computadores-01/raw/main/wiki/S02/hw-sw-hierarchical.png)
+![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/S02/hw-sw-hierarchical.svg)
 
 Las **capas de software** se organizan de una forma **jerárquica**, con las aplicaciones en el **anillo exterior** y el **software del sistema** situado entre el Hardware y el **software de aplicación**
 
