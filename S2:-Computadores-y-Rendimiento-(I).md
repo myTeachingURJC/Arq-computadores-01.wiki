@@ -96,7 +96,7 @@ Gracia a la **caché**, los programadores tenemos la ilusión de que la **memori
 
 ### Fiabilidad mediante redundancia
 
-Las computadoras no sólo tiene que ser rápidas, sino que **¡tienen que ser fiables!** Puesto que cualquier sistema físico puede fallar, podemos aumentar la fiabilidad añadiendo **componentes redundantes**. Si uno falla, actúa el otro
+Las computadoras no sólo tienen que ser rápidas, sino que **¡tienen que ser fiables!** Puesto que cualquier sistema físico puede fallar, podemos aumentar la fiabilidad añadiendo **componentes redundantes**. Si uno falla, actúa el otro
 
 ![](https://github.com/myTeachingURJC/Arq-computadores-01/blob/main/wiki/S02/redundancia.svg)
 
