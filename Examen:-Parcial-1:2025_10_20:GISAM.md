@@ -42,7 +42,7 @@ Analizando el programa ejecutable generador por el GCC, observamos que el progra
 
 Nos gustaría mejorar el rendimiento de la aplicación, sin tener que cambiar el computador. Por ello probamos la optimización O1 de GCC. Al usar esta optimización en la compilación, obtenemos un ejecutable con un **10% menos de instrucciones**. Además, el **50% de las instrucciones** obtenidas son de multiplicación
 
-En las especificaciones del procesador RISC-V encontramos que las **instrucciones de multiplicación*** tardan **3 ciclos**, mientras que el resto de instrucciones tardan **1.4 ciclos** de media
+En las especificaciones del procesador RISC-V encontramos que las **instrucciones de multiplicación** tardan **3 ciclos**, mientras que el resto de instrucciones tardan **1.4 ciclos** de media
 
 **c)** (1 pto) Calcula el CPI cuando utilizamos la optimizacion O1
 
