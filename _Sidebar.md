@@ -65,6 +65,7 @@ S8: Ejercicios
 [GISAM. Parcial 2: 2025-Nov-19](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-1:2025_11_19:GISAM)    
 [GISAM. Parcial 3: 2026-Ene-09](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-3:2026_01_09:GISAM)  
 [GISAM. Extra. 2026-Jun-11](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-2026_06_11:GISAM)  
+[GISAM. Parcial 1: 2026-Oct-21](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-1:2026_10_21:GISAM)  
 [ROBOTICA. Parcial 1. 2022-Feb-25](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-1:2022_02_25:Robotica)  
 [ROBOTICA. Parcial 2. 2022-Abr-1](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-2:2022_04_01:Robotica)  
 [ROBOTICA. Parcial 3. 2022-May-6](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-3:2022_05_06:Robotica)  
