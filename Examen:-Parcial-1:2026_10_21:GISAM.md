@@ -134,7 +134,7 @@ Para formalizarlo utilizamos el rendimiento relativo
 
 **n** = RA / RB = Tcpu_B / Tcpu_A = 2.8 / 2.4 = 1.17
 
-**El procesador A es 1.17 veces más rápido que C**
+**El procesador A es 1.17 veces más rápido que B**
 
 
 # Autores
