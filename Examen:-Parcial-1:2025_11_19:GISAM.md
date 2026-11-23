@@ -50,7 +50,7 @@ En esta tabla se muestra el volcado, en hexadecimal, de una parte del **segmento
 | 0x10010000     | 0A| 1B| 2C| 3D| 4E| 5F| 60| 71| 72| AA| BA| CB| DE| EF| F1| 10|
 | 0x10010010     | FA| 00| 2B| 01| 00| 40| 03| 4C| 10| 01| 01| 40| 00| 00| 2D| 01|
 
-Resuelve los siguientes apartados, aportando una justificación precisa, clara y concisa:
+Resuelve los siguientes apartados, aportando una justificación directa, precisa y concisa:
 
 **a)** (1 pto) Indica el valor del registro r1 al ejecutarse la instrucción:
 
