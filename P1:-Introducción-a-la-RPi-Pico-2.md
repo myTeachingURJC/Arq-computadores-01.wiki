@@ -194,8 +194,6 @@ Para ver la salida de por terminal de las subrutinas *print y *print_unsigned_in
 
 Es recomendable no cerrar esa terminal, detecta las conexiones y desconexiones de la Pico automáticamente y así leeremos la salida desde que se inicia el programa.
 
-Para cerrar el comando *tio* Pulsa ctrl + t, y después q, o simplemente cierra la terminal
-
 
 **NOTA**: Recuerda que no son llamadas al sistema con *ecall*, sino subrutinas que se llaman con jal, por lo que tendrás que respetar el convenio ABI y por lo tanto los datos en registros temporales no se mantienen tras la llamada a estas subrutinas.
 
