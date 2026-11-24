@@ -213,7 +213,7 @@ Los LEDs deben contar en binario (00000001, 00000010, etc.).
 
 ### Ejercicio 2: Entradas
 
-Prueba las entradas de los pines GP8-GP15. Crea un programa que encienda los leds GP0-GP7 en función de la entrada de GP8-GP15, es decir si la entrada es 1 en GP8, se enciende GP0, si la entrada es 1 en GP9, se enciende GP1, etc. Imprime además por terminal el valor leido por la entrada
+Prueba las entradas de los pines GP8-GP15. Crea un programa que encienda los leds GP0-GP7 en función de la entrada de GP8-GP15, es decir si la entrada es 1 en GP8, se enciende GP0, si la entrada es 1 en GP9, se enciende GP1, etc. Imprime además por terminal el valor leido por la entrada. Recuerda que en la Pico2, las entradas están por defecto a nivel alto (1), es decir, pulsarlas equivale a conectarlas a tierra (0).
 
 # Autores
 
