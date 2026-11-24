@@ -70,7 +70,8 @@ Esto instalará una [extensión para resaltar la sintaxis del Risc-V](https://ma
 
 ### Pasos para la compilación y carga:
 
-1. **Preparación:** Descarga y descomprime el archivo [Pico2.zip](https://github.com/user-attachments/files/35328604/Pico2.zip) con el entorno de trabajo. Si trabajas desde tu ordenador personal, descarga este de otro [enlace](https://github.com/user-attachments/files/30007223/Pico2_casa.zip).
+1. **Preparación:** Descarga y descomprime el archivo [Pico2.zip](https://github.com/user-attachments/files/35328604/Pico2.zip) con el entorno de trabajo. Si trabajas desde tu ordenador personal, descarga este de otro [Pico2_casa.zip](https://github.com/user-attachments/files/35358014/Pico2_casa.zip).
+
  
 2. **Compilación:** Abre en vscode la carpeta que acabas de descargar, y después abre el archivo holamundo.s. Para compilar pulsa Ctrl + Shift + B o Pulsa Terminal -> Run Build Task.
 
