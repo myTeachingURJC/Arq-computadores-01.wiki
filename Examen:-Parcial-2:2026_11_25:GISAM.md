@@ -151,8 +151,8 @@ Este es el volcado de memoria:
 **d)**  
 * sb x11, (x1)  --> Un acceso a memoria. Escritura simple de un byte. No aplica el alineamiento
 * sh x12, (x2) --> Un acceso a memoria. Escritura de una media palabra, sin cruzar la frontera entre dos palabras
-* sw x13, (x3) --> Dos accesos. Escritura de una palabra en una dirección no alineada. Cruza la frontera entre dos palabras
-* sw x14, (x4) --> Un acceso. Escritura de una palabra en una dirección alineada
+* sw x13, (x3) --> Un acceso. Escritura de una palabra en una dirección alineada
+* sw x14, (x4) --> Dos accesos. Escritura de una palabra en una dirección no alineada. Cruza la frontera entre dos palabras
 
 
 # Autores
