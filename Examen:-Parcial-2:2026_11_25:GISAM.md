@@ -139,14 +139,11 @@ Este es el volcado de memoria:
 
 | Dirección | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | A | B | C | D | E | F |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **0xFED0** | `22` | `00` | `20` | `23` | `00` | `00` | `00` | `00` | `CA` | `FE` | `BA` | `1A` | `2B` | `3C` | `4D` | `00` |
-
-> [!NOTE]
-> **NOTA**: En la dirección 0xFECB primero se escribre 'CA' pero luego se sobreescribe con '1A', por lo que en el volcado final aparece '1A'
+| **0xFED0** | `22` | `00` | `20` | `23` | `CA` | `FE` | `BA` | `CA` | `00` | `00` | `00` | `1A` | `2B` | `3C` | `4D` | `00` |
 
 * Escritura del byte 0x22 en 0xFED0. No aplica ordenación ni alineamiento
 * Escritura de la media palabra 0x2023 en 0xFED2. Ordenación big-endian
-* Escritura de la palabra 0xCAFEBACA en 0xFED8. Ordenación big-endian
+* Escritura de la palabra 0xCAFEBACA en 0xFED4. Ordenación big-endian
 * Escritura de la palabra 0x1A2B3C4D en 0xFEDB. Ordenación big-endian
 * El resto de posiciones contienen su valor original: 0x00
 
