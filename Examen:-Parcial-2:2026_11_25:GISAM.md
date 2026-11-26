@@ -108,6 +108,10 @@ La solución tiene que estar justificada de forma **directa**, **precisa** y **c
 
 La justificación indica de dónde ha salido el resultado final. Debes mencionar los datos de partida y qué ecuaciones o cálculos realizas para llegar a la solución
 
+Estos son algunos de los errores que restan puntos:
+
+* Redundancia. Enunciado repetido (-0.2). No debes volver a escribir el enunciado ni el apartado. Con indicar el número de apartado que se resuelve es suficiente
+
 ### Resultado numérico (0.5)
 
 El resultado obtenido sólo será evaluado si hay una justificación. En caso de no haberla, la puntuación es de 0
