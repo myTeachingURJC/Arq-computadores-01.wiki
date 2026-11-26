@@ -137,14 +137,15 @@ Como la ordenaci처n es big-endian, el primer byte que se lee o escribe (que est�
 
 **a)**
 
-x5 = 0xA3. Lectura del byte de la direcci처n 0xFEC6. No aplica ordenaci처n ni alineaci처n
+`x5 = 0xA3`. Lectura del byte de la direcci처n 0xFEC6. No aplica ordenaci처n ni alineaci처n
 
-x6 = 0x2C2D. Lectura de una media palabra de 0xFEC2. Big-endian
+`x6 = 0x2C2D`. Lectura de una media palabra de 0xFEC2. Big-endian
 
-**b)**
-x7 = 0xDDA01F1E. Lectura de una media palabra de 0xFECB. Big-endian
+**b)**  
 
-x8 = 0xAABBCCDD. Lectura de una media palabra de 0xFEC8. Big-endian
+`x7 = 0xDDA01F1E`. Lectura de una media palabra de 0xFECB. Big-endian
+
+`x8 = 0xAABBCCDD`. Lectura de una media palabra de 0xFEC8. Big-endian
 
 **c)** 
 
@@ -163,7 +164,7 @@ NOTA: En la direcci처n 0xFECB primero se escribre 'CA' pero luego se sobreescrib
 * El resto de posiciones contienen su valor original: 0x00
 
 
-**d)**
+**d)**  
 * sb x11, (x1)  --> Un acceso a memoria. Escritura simple de un byte. No aplica el alineamiento
 * sh x12, (x2) --> Un acceso a memoria. Escritura de una media palabra, sin cruzar la frontera entre dos palabras
 * sw x13, (x3) --> Dos accesos. Escritura de una palabra en una direcci처n no alineada. Cruza la frontera entre dos palabras
