@@ -137,7 +137,8 @@ Este es el volcado de memoria:
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **0xFED0** | `22` | `00` | `20` | `23` | `00` | `00` | `00` | `00` | `CA` | `FE` | `BA` | `1A` | `2B` | `3C` | `4D` | `00` |
 
-NOTA: En la dirección 0xFECB primero se escribre 'CA' pero luego se sobreescribe con '1A', por lo que en el volcado final aparece '1A'
+> [!NOTE]
+> **NOTA**: En la dirección 0xFECB primero se escribre 'CA' pero luego se sobreescribe con '1A', por lo que en el volcado final aparece '1A'
 
 * Escritura del byte 0x22 en 0xFED0. No aplica ordenación ni alineamiento
 * Escritura de la media palabra 0x2023 en 0xFED2. Ordenación big-endian
