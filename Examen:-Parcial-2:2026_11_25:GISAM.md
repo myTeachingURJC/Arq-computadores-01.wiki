@@ -111,10 +111,16 @@ La justificación indica de dónde ha salido el resultado final. Debes mencionar
 Estos son algunos de los errores que restan puntos:
 
 * Redundancia. Enunciado repetido (-0.2). No debes volver a escribir el enunciado ni el apartado. Con indicar el número de apartado que se resuelve es suficiente
-
-### Resultado numérico (0.5)
-
-El resultado obtenido sólo será evaluado si hay una justificación. En caso de no haberla, la puntuación es de 0
+* Incertidumbre o duda (-0.2). Los resultados y justificaciones son hechos objetivos. Afirmas o niegas, pero no usas condicionales
+* Notación incorrecta (-0.1). No usas la nomenclatura adecuada
+* Afirmación incorrecta (-0.1)
+* Explicación no directa (-0.1). Das un rodeo para dar la justificación. Existe una forma más directa
+* No hay justificación (Mitad de la puntuación). Si no aportas justificación, pierde la mitad de los puntos de ese apartado o subapartado
+* No mencionas nada sobre alineamiento (-0.1). La justificación está a medias. Debes incluir el concepto de alineamiento para que sea precisa
+* No comentas nada sobre la ordenación (-0.1). La justificación está a medias. Debes incluir el concepto de ordenación para que sea precisa
+* No comentas nada sobre los pesos (-0.1). La justificación está a medias. Debes precisar más utilizando el concepto de peso
+* Frase sin sentido (-0.2). Lo que indicas no se entiende, está mal expresado o es una frase ambigüa
+* Valor incorrecto (Mitad de la puntuación). El valor indicado no es correcto
   
 
 ## Solución al problema
