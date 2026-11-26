@@ -45,7 +45,7 @@ Este es un volcado de la memoria, correspondiente a las direcciones que comienza
 
 | Dirección | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | A | B | C | D | E | F |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **0xFEC0** | `2A` | `2B` | `2C` | `2D` | `A2` | `A2` | `A3` | `A4` | `AA` | `BB` | `CC` | `DD` | `A0` | `1F` | `1E` | `1A` |
+| **0xFEC0** | `2A` | `2B` | `2C` | `2D` | `A2` | `A2` | `A3` | `A4` | `A4` | `BB` | `CC` | `DD` | `A0` | `1F` | `1E` | `1A` |
 | **0xFED0** | `00` | `00` | `00` | `00` | `00` | `00` | `00` | `00` | `00` | `00` | `00` | `00` | `00` | `00` | `00` | `00` |
 
 **Se pide:**
@@ -131,7 +131,7 @@ Como la ordenación es big-endian, el primer byte que se lee o escribe (que est�
 
 `x7 = 0xDDA01F1E`. Lectura de una media palabra de 0xFECB. Big-endian
 
-`x8 = 0xAABBCCDD`. Lectura de una media palabra de 0xFEC8. Big-endian
+`x8 = 0xA4BBCCDD`. Lectura de una media palabra de 0xFEC8. Big-endian
 
 **c)** 
 
