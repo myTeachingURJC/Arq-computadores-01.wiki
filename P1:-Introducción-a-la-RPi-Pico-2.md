@@ -10,7 +10,9 @@ Esta placa integra un microprocesador con arquitectura dual: 2 núcleos ARM y 2 
 
 Para simplificar las conexiones y la visualización, la Pico 2 se encuentra montada sobre una *Breakout Board*. Esta placa adicional nos proporciona acceso sencillo a los pines y dispone de LEDs indicadores para el estado de los mismos.
 
-<img width="924" height="1200" alt="Pico2 Diagram" src="[https://github.com/user-attachments/assets/ae98bc5d-9463-40f3-86c7-dd142845b9a9](https://github.com/user-attachments/assets/ae98bc5d-9463-40f3-86c7-dd142845b9a9)" />
+<img width="462" height="600" alt="pico2 diagram" src="https://github.com/user-attachments/assets/da095e8a-7528-4e71-a1c4-4d919aad9f65" />
+
+
 
 ### Mapeo de Memoria (MMIO)
 
