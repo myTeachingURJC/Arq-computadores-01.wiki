@@ -33,7 +33,7 @@ El examen se ha realizado a través de Aula virtual. Tiene dos partes: **Test** 
 
 Tenemos un computador **nanoRISC-V monociclo** como el estudiado en clase:
 
-<img width="1121" height="672" alt="img7" src="https://github.com/user-attachments/assets/c8a570bd-39c0-4fd6-8580-f71af2e2759d" />
+<img alt="img7" src="https://github.com/user-attachments/assets/c8a570bd-39c0-4fd6-8580-f71af2e2759d" />
 
 Debido a un fallo de fabricación, el bus de salida **Result** de la **ALU** (la salida _zero_ y _addr_ no se ve afectada) añade un retardo de **12 ps**. Los retardos del resto de componentes son:
 
