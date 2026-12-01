@@ -95,7 +95,7 @@ El RARS en un simulador de RISC-V. El número de ciclos dependerá del procesado
 
 En primer lugar, vamos a probar el código anterior en la RPi. Como no tenemos Sistema Operativo (SO), tenemos que hacer algunas modificaciones. Copia y pega los bloques del código anterior (.data y .text) en la plantilla de la pico, y recuerda dejar la llamada *jal init* y todos los .eqv, .include y .global.
 
-Como no tenemos SO, las llamadas a ecall no funcionarán. Sustituye la llamada a PRINT_STRING (servicio 4) por la subrutina jal print, pasándole la dirección del string en a0, y la llamada a EXIT (servicio 10) por un bucle infinito.
+Como no tenemos SO, las llamadas a ecall no funcionarán. Sustituye la llamada a PRINT_STRING (li a7, 4;	ecall) por la subrutina jal print, pasándole la dirección del string en a0, y la llamada a EXIT (li a7, 10; ecall) por un bucle infinito.
 
 Ensambla y prueba que se imprime correctamente por la terminal el string en mayúsculas.
 
