@@ -102,7 +102,10 @@ En primer lugar, vamos a probar el código anterior en la RPi. Como no tenemos S
 
 Como no tenemos SO, las llamadas a ecall no funcionarán. Sustituye la llamada a PRINT_STRING (li a7, 4;	ecall) por la subrutina jal print, pasándole la dirección del string en a0, y la llamada a EXIT (li a7, 10; ecall) por un bucle infinito.
 
-Ensambla y prueba que se imprime correctamente por la terminal el string en mayúsculas.
+Ensambla y prueba que se imprime correctamente por la terminal el string en mayúsculas por el monitor serie. Recuerda activar la opción de reconexión automática.
+
+<img width="943" height="70" alt="rpi_reconnection" src="https://github.com/user-attachments/assets/59390dc3-ce91-4505-9dee-d98baba69de3" />
+
 
 Una vez funcione, vamos a contar el número de ciclos que se necesitan para convertir el string a mayúsculas.
 
