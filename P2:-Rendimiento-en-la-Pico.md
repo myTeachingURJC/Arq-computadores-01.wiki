@@ -16,6 +16,11 @@ Vamos a utilizar un programa de prueba, y calcular todos estos valores. Utilizar
 
 
 ```asm
+.eqv MTIME_CTRL,   0xD00001A4
+.eqv MTIME,        0xD00001B0
+.eqv TIMELR,        0x400B000C
+
+
 	.data 
 cad_mod:.space 100
 cad:	.string "\nCalculando el rendimiento en el RISC-V\n"	
@@ -109,6 +114,7 @@ Para ello, la RPi tiene un contador interno que se incrementa en cada ciclo de r
     li t1, 0x3
     sw t1, 0(t0)
 ```
+Copialas justo después de *jal init*
 
 Esto hará que el contador empiece a funcionar. El contador actualiza el número de ciclos que han pasado en un registro especial, al cual se puede acceder a través de la dirección de memoria MTIME. Por lo tanto, para medir el número de ciclos de un bloque de código, pondremos algo como esto:
 
