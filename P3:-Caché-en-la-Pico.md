@@ -82,7 +82,7 @@ Abre el monitor serie para ver lo que imprime la RPi. Recuerda activar la opció
 <img width="943" height="70" alt="rpi_reconnection" src="https://github.com/user-attachments/assets/59390dc3-ce91-4505-9dee-d98baba69de3" />
 
 
-Para ver los ciclos que se imprimen desde el principio, sin cerrar el monitor, desconecta y conecta el usb de la RPi.
+Para ver los ciclos que se imprimen desde el principio, sin cerrar el monitor, desconecta y conecta el usb de la RPi **sin apretar el botón**. Esto reiniciará la placa a su estado inicial.
 
 Observa los ciclos que indica que tarda en ejecutar *addi*.
 
