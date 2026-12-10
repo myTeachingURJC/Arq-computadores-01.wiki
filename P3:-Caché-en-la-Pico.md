@@ -88,6 +88,7 @@ Observa los ciclos que indica que tarda en ejecutar *addi*.
 
 **Pregunta 1**: ¿Hay alguna diferencia entre los ciclos en la primera ejecución y las siguientes?¿A qué puede deberse?
 
+NOTA: Si no consigues ver la diferencia, comenta la línea de *li s1, 0*, y vuelve a cargar el programa
 
 ### 2. Caché en la lectura de datos
 
