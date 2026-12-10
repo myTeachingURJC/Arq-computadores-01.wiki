@@ -134,6 +134,7 @@ asm_main:
     sw t1, 0(t0)
 
     la s0, cad
+    add s2, s0, 77
 
 loop:
 
@@ -170,8 +171,7 @@ loop:
     addi s0, s0, 4
 
     #-- Si no hemos llegado al final repetimos
-    li t2, 76
-    blt s0, t2, loop
+    blt s0, s2, loop
 
 fin:
     j fin
