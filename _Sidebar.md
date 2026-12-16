@@ -100,7 +100,7 @@ S8: Ejercicios
 [DATOS. Parcial 3. 2025-Dic-17](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-3:2025_12_17:Datos)  
 [Extra 2026](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen-extraordinario-2026)  
 [DATOS. Parcial 1. 2026-Oc7-28](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-1:2026_10_28:Datos)  
-[DATOS. Parcial 2. 2026-Nov-25](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-2:2026_11_25:Datos)  
+<!--[DATOS. Parcial 2. 2026-Nov-25](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/Examen:-Parcial-2:2026_11_25:Datos)  -->
 
 
 
