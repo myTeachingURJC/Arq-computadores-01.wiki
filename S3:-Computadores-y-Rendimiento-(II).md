@@ -275,7 +275,7 @@ Las **instrucciones** de una arquitectura de un procesador se pueden agrupar en 
 |  P1        |  1  |  2  |   3  | 3 |
 |  P2        |  2  |  2  |   2  | 2 |
 
-Por ejemplo, el procesador P1 ejecuta las instrucciones de la clase A en 1 ciclo de reloj, mientras que el procesador tarda 2 ciclos de reloj para estas mismas instrucciones.
+Por ejemplo, el procesador P1 ejecuta las instrucciones de la clase A en 1 ciclo de reloj, mientras que el procesador P2 tarda 2 ciclos de reloj para estas mismas instrucciones.
 
 La frecuencia del procesador **P1** es de **2.5Ghz** mientras que la de **P2** es de **3Ghz**
 
