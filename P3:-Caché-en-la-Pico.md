@@ -198,9 +198,9 @@ Observa cuánto tarda en leer de memoria los datos a partir de la segunda iterac
 
 **Pregunta 5**: ¿Cuál es la tasa de fallos y el tiempo medio de lectura a partir de la segunda iteración?
 
-### 4. Clase teórica caché, políticas de reemplazo, etc.
+### 4. Preguntas sobre caché de varios niveles, políticas de reemplazo, etc.
 
-Explicación o lectura del resto de la [sesión S4](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04#cach%C3%A9s-de-varios-niveles), a partir de **caché de varios niveles**
+Lectura del resto de la [sesión S4](https://github.com/myTeachingURJC/Arq-computadores-01/wiki/S04#cach%C3%A9s-de-varios-niveles), a partir de **caché de varios niveles**
 
 ---
 
